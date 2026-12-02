@@ -1,10 +1,51 @@
 import Link from "next/link";
-import { evidenceAnchor, type Study } from "@/lib/case-studies";
+import { evidenceAnchor, type Passage, type Study } from "@/lib/case-studies";
 import { getArchive } from "@/lib/archive";
 import { proofHref } from "@/lib/evidence-links";
 import { hadithHref } from "@/lib/hadith-query";
 import { ProofLink } from "./proof-link";
 import { CaseEvidencePreview } from "./case-evidence-preview";
+
+function ReviewSources({ sources }: { sources: { label: string; url: string }[] }) {
+  return <ul className="case-citations">{sources.map(source => (
+    <li key={source.label}><a className="text-link" href={source.url}>{source.label} ←</a></li>
+  ))}</ul>;
+}
+
+export function PassageChain({ passage }: { passage: Passage }) {
+  const review = passage.chainReview;
+  if (!review) return passage.chain;
+
+  return <>
+    <p>اضغط على اسم الراوي لقراءة ترجمته وأقوال النقاد فيه.</p>
+    <ol className="case-chain" aria-label="رواة الإسناد حسب ترتيبهم في المصدر">
+      {review.narrators.map(narrator => (
+        <li key={narrator.label}>
+          <details>
+            <summary>
+              {narrator.prefix && <span className="muted">{narrator.prefix} </span>}
+              {narrator.label}
+            </summary>
+            {narrator.name && <strong>{narrator.name}</strong>}
+            <p>{narrator.note}</p>
+            <ReviewSources sources={narrator.sources} />
+          </details>
+        </li>
+      ))}
+    </ol>
+  </>;
+}
+
+export function PassageChainReview({ passage }: { passage: Passage }) {
+  const review = passage.chainReview;
+  if (!review) return null;
+
+  return <div className="case-chain-review">
+    <p><strong>خلاصة فحص الإسناد</strong></p>
+    <p>{review.summary}</p>
+    <ReviewSources sources={review.sources} />
+  </div>;
+}
 
 export function CasePassages({ study }: { study: Study }) {
   return study.passages?.map((passage) => (
@@ -12,9 +53,10 @@ export function CasePassages({ study }: { study: Study }) {
       <h3>{passage.source}</h3>
       <p className="case-passage-status">{passage.status}</p>
       <dl>
-        <div><dt>الإسناد</dt><dd>{passage.chain}</dd></div>
+        <div><dt>الإسناد</dt><dd><PassageChain passage={passage} /></dd></div>
         <div><dt>المتن أو موضع الشاهد</dt><dd>{passage.text}</dd></div>
       </dl>
+      <PassageChainReview passage={passage} />
       {passage.corpus && <Link className="text-link" href={hadithHref(passage.corpus.collection, passage.corpus.number)}>النص الكامل في قاعدة الأحاديث ←</Link>}
       {passage.citation && <a className="text-link" href={passage.citation.url}
         target={passage.citation.url.startsWith("#") ? undefined : "_blank"}

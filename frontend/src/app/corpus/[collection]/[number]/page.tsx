@@ -6,6 +6,8 @@ import { readHadith } from "@/lib/corpus-search";
 import { collections } from "@/lib/research";
 import { hadithNumber, hadithHref } from "@/lib/hadith-query";
 import { HadithRecord } from "@/components/hadith-record";
+import { PassageChain, PassageChainReview } from "@/components/case-study";
+import { reviewedCasePassages } from "@/lib/case-studies";
 import { PageHeading } from "@/components/research-ui";
 export const dynamic="force-dynamic";
 type Params={params:Promise<{collection:string;number:string}>};
@@ -23,6 +25,13 @@ export default async function HadithReader({params}:Params) {
  return <><div className="breadcrumb"><Link href="/corpus">البحث في الأحاديث</Link><span>/</span><Link href={`/corpus?collection=${collection}`}>{collections[collection]}</Link><span>/</span><span>حديث {normalized}</span></div>
  <PageHeading eyebrow="نص الحديث ومرجعه" title={`${collections[collection]} — حديث ${normalized}`} description="اقرأ النص كما ورد في المجموعة المستوردة. حالة مراجعة الموسوعة منفصلة عن الأحكام المنقولة في المصدر." />
  <HadithRecord hadith={hadith} reader />
+ {reviewedCasePassages(collection, normalized).map(passage => (
+  <section className="article-section" key={passage.source}>
+   <h2>الإسناد وأقوال النقاد</h2>
+   <PassageChain passage={passage} />
+   <PassageChainReview passage={passage} />
+  </section>
+ ))}
  {draft&&<AiHadithReport draft={draft} />}
  <div className="related-actions"><Link className="button button-dark" href={`/corpus?collection=${collection}&id=${normalized}#corpus-results`}>الأحاديث بهذا الرقم في المجموعة</Link><Link className="button button-outline" href="/corpus#corpus-search">ابحث عن حديث آخر ←</Link></div></>;
 }

@@ -2534,7 +2534,7 @@ a, button, summary {
   margin-block: 8px 12px;
 }
 
-.case-passage dl div {
+.case-passage dl > div {
   margin-block: 12px;
 }
 
@@ -2544,6 +2544,36 @@ a, button, summary {
 
 .case-passage dd {
   line-height: 1.95;
+}
+
+.case-chain {
+  display: grid;
+  gap: 6px;
+  margin-block: 8px 14px;
+  padding: 0;
+  list-style: none;
+}
+
+.case-chain details {
+  padding: 4px 12px;
+  border-inline-start: 2px solid #d8dee6;
+}
+
+.case-chain summary {
+  min-height: 32px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.case-chain details[open] {
+  padding-block-end: 10px;
+}
+
+.case-chain-review {
+  margin-block: 14px;
+  padding: 10px 14px;
+  background: var(--surface-muted, #f2f5f8);
+  border-radius: 6px;
 }
 
 .case-argument {
