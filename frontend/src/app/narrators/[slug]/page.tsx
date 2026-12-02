@@ -16,14 +16,31 @@ export default async function NarratorPage({params}:Params){
  const catalogue=attachments.length?await getMediaCatalogue():{};
  const documents=await Promise.all(attachments.map(async item=>({...item,href:await proofHref(item.id),title:catalogue[String(item.id)]?.title||"وثيقة من المكتبة"})));
  const linkedDocuments=documents.filter((item,index,all)=>item.href&&all.findIndex(other=>other.href===item.href)===index);
+ const critical=person.evidence.flatMap(e=>e.findings.flatMap((finding,index)=>finding.critical?[{e,finding,index}]:[]));
  return <><div className="breadcrumb"><Link href="/narrators">الرواة وأقوال النقاد</Link><span>/</span><span>{person.name}</span></div>
  <PageHeading eyebrow="ترجمة موثقة بالنقول" title={person.name} description="أقوال منسوبة إلى نقادها، مع نصها وموضعها وسياقها. النقول المعروضة لا تمثل استقصاءً لجميع المصادر أو حكماً مستقلاً من الموسوعة." />
+ {critical.length>0&&<section id="critical-findings" className="article-section narrator-scrutiny" aria-labelledby="critical-title">
+ <h2 id="critical-title">أقوال النقاد في ضبط الراوي</h2>
+ {critical.map(({e,finding,index})=><div key={narratorEvidenceHref(person,e,index)} className="narrator-finding">
+ <h3>{finding.critic}</h3>
+ <blockquote><p><mark>{finding.quote}</mark></p></blockquote>
+ <Link className="text-link" href={narratorEvidenceHref(person,e,index)}>اقرأ الموضع المظلل من {referenceBooks.find(book=>book.id===e.book_id)?.title} — {e.locator} ←</Link>
+ </div>)}
+ {person.caseNotes?.map(note=><p key={note}>{note.split(/(«[^»]+»)/u).map((part,index)=>index%2===1?<mark key={index}>{part}</mark>:part)}</p>)}
+ {person.caseLinks?.length ? <ul className="case-citations">{person.caseLinks.map(source=><li key={source.href}><Link className="text-link" href={source.href}>{source.label} ←</Link></li>)}</ul> : null}
+ <Link className="text-link" href="/cases/adult-nursing#texts">موضع الراوي في قضية رضاع الكبير ←</Link>
+ </section>}
+ {critical.length===0&&person.caseNotes&&<section className="article-section">
+ <h2>موضع الراوي في قضية رضاع الكبير</h2>
+ {person.caseNotes.map(note=><p key={note}>{note}</p>)}
+ <Link className="text-link" href="/cases/adult-nursing#texts">اقرأ الإسناد في القضية ←</Link>
+ </section>}
  <section className="article-section"><h2>الأوصاف المفهرسة</h2><p><strong>في التشيع:</strong> <NarratorFindingLinks person={person} affiliation={true}/></p><p><strong>في النقد والتوثيق:</strong> <NarratorFindingLinks person={person} affiliation={false}/></p><p className="small muted">يبقى كل لفظ منسوباً إلى قائله؛ لا يجمع الفهرس الأقوال في درجة رقمية. هوية الراوي في أي إسناد تحتاج مقابلة مستقلة قبل تطبيق الحكم على الطريق.</p></section>
  {person.evidence.map(e=>{const book=referenceBooks.find(b=>b.id===e.book_id)!;return <section className="article-section" key={`${e.book_id}-${e.page_id}`} data-narrator-source={`${e.book_id}/${e.page_id}`}>
  <h2>{book.title} — {e.locator}</h2><dl className="metadata-list"><div><dt>المؤلف</dt><dd>{book.author}</dd></div><div><dt>الطبعة المنقول عنها</dt><dd>{book.edition}</dd></div><div><dt>رقم الترجمة</dt><dd>{e.entry_number}</dd></div></dl>
  {groupedFindings(e).map((f,index)=><div className="narrator-finding" key={index}><h3>{f.critic}</h3><blockquote><p><Link href={narratorEvidenceHref(person,e,e.findings.findIndex(item=>item.quote===f.quote&&item.critic===f.critic))}>{f.quote}</Link></p></blockquote><p><Link className="text-link" href={narratorEvidenceHref(person,e,e.findings.findIndex(item=>item.quote===f.quote&&item.critic===f.critic))}>تحقق من الاقتباس المظلل والصورة المطبوعة ←</Link></p><p className="small muted">الألفاظ المفهرسة: {[...new Set(f.labels)].join(" · ")}</p></div>)}
- <p><a className="button button-dark" href={e.url} target="_blank" rel="noopener noreferrer">افتح النص في موضعه بالشاملة ↗</a> <Link className="text-link" href={`/library/references/${book.id}`}>بطاقة الكتاب وطرق القراءة ←</Link></p>
- {e.continuation_pages?.map(page=><p key={page.page_id}><a className="text-link" href={page.url} target="_blank" rel="noopener noreferrer">تابع الترجمة في صفحة المصدر التالية ({page.page_id}) ↗</a></p>)}
+ <p><Link className="text-link" href={`/library/references/${book.id}`}>بطاقة الكتاب وطرق القراءة ←</Link> {!person.caseNotes&&<a className="button button-dark" href={e.url} target="_blank" rel="noopener noreferrer">افتح النص في موضعه بالشاملة ↗</a>}</p>
+ {!person.caseNotes&&e.continuation_pages?.map(page=><p key={page.page_id}><a className="text-link" href={page.url} target="_blank" rel="noopener noreferrer">تابع الترجمة في صفحة المصدر التالية ({page.page_id}) ↗</a></p>)}
  <details><summary>سياق الترجمة في الصفحة</summary><p className="source-context">{e.context}</p></details><p className="small muted">النقول مقابلة بالنص الإلكتروني. افتح «تحقق من الاقتباس» لرؤية موضعه المظلل في الصورة المطبوعة؛ وقد تمتد الترجمة إلى صفحات أخرى.</p>
  </section>;})}
  {linkedDocuments.length>0&&<section className="article-section" data-narrator-library-evidence={linkedDocuments.length}><h2>الوثائق والصور المرتبطة في مكتبتنا</h2><p>جُمعت الوثائق بحسب الراوي، مع إبقاء تعليقات المصدر في صفحاتها. ربط الوثيقة هنا لا يعني اعتماد كل ما ورد فيها أو مقابلة جميع صورها؛ تظهر ملاحظة المقابلة لكل ملف.</p>{linkedDocuments.map(item=><ProofLink key={item.id} href={item.href!} title={item.title} description={item.note} />)}</section>}

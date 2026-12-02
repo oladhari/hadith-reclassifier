@@ -12,11 +12,11 @@ type Evidence = {
   highlights?: EvidenceHighlight[];
 };
 type ChainNarrator = {
+  slug: string;
   label: string;
   name?: string;
   prefix?: string;
-  note: string;
-  sources: Citation[];
+  scrutiny?: string;
 };
 export type Passage = {
   source: string;

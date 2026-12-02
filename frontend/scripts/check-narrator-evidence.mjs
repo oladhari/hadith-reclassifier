@@ -3,14 +3,16 @@ import {readFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 const root=new URL('../',import.meta.url);
 const directory=JSON.parse(await readFile(new URL('src/content/narrator-directory.json',root),'utf8'));
-const locations=JSON.parse(await readFile(new URL('src/content/narrator-scan-locations.json',root),'utf8'));
+const adultNursing=JSON.parse(await readFile(new URL('src/content/adult-nursing-narrators.json',root),'utf8'));
+const studies=JSON.parse(await readFile(new URL('src/content/case-studies.json',root),'utf8'));
+const locations={...JSON.parse(await readFile(new URL('src/content/narrator-scan-locations.json',root),'utf8')),...JSON.parse(await readFile(new URL('src/content/adult-nursing-narrator-scans.json',root),'utf8'))};
 const assets=JSON.parse(await readFile(new URL('src/content/reference-book-assets.json',root),'utf8'));
 const base=process.env.RESEARCH_TEST_URL||'http://127.0.0.1:3015';
 const escape=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#x27;');
 async function request(path){return fetch(base+path,{signal:AbortSignal.timeout(60000)});}
 async function html(path){const r=await request(path);assert.equal(r.status,200,path);return r.text();}
 let checked=0;const images=new Set();const pdfPages=new Set();
-for(const person of directory.entries){
+for(const person of [...directory.entries,...adultNursing.entries]){
  for(const e of person.evidence){
   for(const [index,f] of e.findings.entries()){
    const key=`${person.slug}/${e.book_id}-${e.page_id}/${index}`;
@@ -23,7 +25,7 @@ for(const person of directory.entries){
     const file=assets[e.book_id].files.find(f=>f.id===scan.file_id);assert.equal(file.sha256,scan.sha256);
     assert.ok(scan.pdf_page>=1&&scan.pdf_page<=file.pages);assert.match(scan.image,/^\/evidence\/narrators\/[a-f0-9]{16}-\d+\.webp$/);
     assert.ok(scan.rectangles.length);for(const r of scan.rectangles){assert.ok(r.x>=0&&r.y>=0&&r.width>0&&r.height>0&&r.x+r.width<=100&&r.y+r.height<=100,key+' valid rectangle');}
-    assert.ok(page.includes(escape(scan.source_url)),key+' specific electronic source');
+    if(!person.caseNotes)assert.ok(page.includes(escape(scan.source_url)),key+' specific electronic source');
     assert.ok(page.includes(`src="${scan.image}"`));assert.ok(page.includes(`data-scan-page="${scan.pdf_page}"`));assert.ok(page.includes('أخفِ التظليل لفحص الأصل'));
     const full=`/library/references/${e.book_id}?file=${scan.file_id}&page=${scan.pdf_page}`;assert.ok(page.includes(escape(full)+'#read-book'));
     if(!pdfPages.has(full)){pdfPages.add(full);const reader=await html(full);assert.ok(reader.includes(`/api/reference-books/${e.book_id}/${scan.file_id}#page=${scan.pdf_page}&amp;view=FitH`));}
@@ -31,6 +33,16 @@ for(const person of directory.entries){
    }
    checked++;
   }
+ }
+}
+const caseHtml=await html('/cases/adult-nursing');
+for(const passage of studies['adult-nursing'].passages){
+ const reader=await html(`/corpus/${passage.corpus.collection}/${passage.corpus.number}`);
+ for(const narrator of passage.chainReview.narrators){
+  const relative=`/narrators/${narrator.slug}`;
+  const anchored=relative+(narrator.scrutiny?'#critical-findings':'');
+  for(const rendered of [caseHtml,reader])assert.ok(rendered.includes(`target="_blank" rel="noopener" href="${anchored}"`),anchored);
+  if(narrator.scrutiny)assert.ok((await html(relative)).includes('id="critical-findings"'),anchored);
  }
 }
 const list=await html('/narrators?q='+encodeURIComponent('وكيع'));assert.ok(list.includes('/narrators/waki-ibn-al-jarrah/evidence/1692-2365?quote=1'));

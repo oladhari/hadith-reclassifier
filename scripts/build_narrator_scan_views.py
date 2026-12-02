@@ -10,6 +10,7 @@ from PIL import Image
 ROOT=Path(__file__).resolve().parents[1]
 def main():
  manifests=json.loads((ROOT/'frontend/src/content/narrator-scan-locations.json').read_text())
+ manifests.update(json.loads((ROOT/'frontend/src/content/adult-nursing-narrator-scans.json').read_text()))
  editions=json.loads((ROOT/'frontend/src/content/reference-book-assets.json').read_text())
  local=json.loads((ROOT/'data/research/rijal-sources/full-books/download-assets.json').read_text())
  by_hash={a['sha256']:ROOT/a['local_path'] for a in local};seen=set();verified=set()

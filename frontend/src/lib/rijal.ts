@@ -1,10 +1,17 @@
 import data from "@/content/narrator-directory.json";
+import adultNursing from "@/content/adult-nursing-narrators.json";
 import references from "@/content/reference-books.json";
 export const referenceBooks=references;
-export const narrators=data.entries;
-export type Narrator=typeof narrators[number];
+type DirectoryNarrator=typeof data.entries[number];
+type DirectoryEvidence=DirectoryNarrator["evidence"][number];
+export type Finding=DirectoryEvidence["findings"][number] & { critical?: boolean };
+export type Narrator=Omit<DirectoryNarrator, "evidence"> & {
+ evidence: (Omit<DirectoryEvidence, "findings"> & { findings: Finding[] })[];
+ caseNotes?: string[];
+ caseLinks?: { label: string; href: string }[];
+};
+export const narrators:Narrator[]=[...data.entries,...adultNursing.entries];
 export type Evidence=Narrator["evidence"][number];
-export type Finding=Evidence["findings"][number];
 export const findingNames:Record<string,string>={mild:"تشيع يسير / خفيف",tashayyu:"وصف بالتشيع دون درجة محددة",shii_jald:"شيعي جلد",rafidi_jald:"رافضي جلد",ghulu:"غلو أو إفراط في التشيع",liar:"اتهام صريح بالكذب بلفظ كذاب",accused:"متهم بالكذب",abandoned:"متروك أو لا يكتب حديثه",weak:"تضعيف أو نكارة",unknown:"مجهول",reliability:"أقوال توثيق أو صدق",counterassessment:"تعقيب مخالف للجرح"};
 export const affiliationCategories=new Set(["mild","tashayyu","shii_jald","rafidi_jald","ghulu"]);
 export function findings(person:Narrator){return person.evidence.flatMap(e=>e.findings);}

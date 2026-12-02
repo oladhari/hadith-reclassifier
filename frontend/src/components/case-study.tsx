@@ -17,19 +17,16 @@ export function PassageChain({ passage }: { passage: Passage }) {
   if (!review) return passage.chain;
 
   return <>
-    <p>اضغط على اسم الراوي لقراءة ترجمته وأقوال النقاد فيه.</p>
+    <p>تفتح أسماء الرواة تراجمهم وأقوال النقاد في تبويب جديد. تظهر ملاحظات النقاد بجانب الأسماء المعنية.</p>
     <ol className="case-chain" aria-label="رواة الإسناد حسب ترتيبهم في المصدر">
       {review.narrators.map(narrator => (
-        <li key={narrator.label}>
-          <details>
-            <summary>
-              {narrator.prefix && <span className="muted">{narrator.prefix} </span>}
-              {narrator.label}
-            </summary>
-            {narrator.name && <strong>{narrator.name}</strong>}
-            <p>{narrator.note}</p>
-            <ReviewSources sources={narrator.sources} />
-          </details>
+        <li key={narrator.slug} className={narrator.scrutiny ? "case-chain-scrutiny" : undefined}>
+          {narrator.prefix && <span className="muted">{narrator.prefix} </span>}
+          <Link className="text-link" href={`/narrators/${narrator.slug}${narrator.scrutiny ? "#critical-findings" : ""}`}
+            target="_blank" rel="noopener" prefetch={false}>
+            {narrator.name ?? narrator.label}
+            {narrator.scrutiny && <span className="case-chain-note">{narrator.scrutiny}</span>}
+          </Link>
         </li>
       ))}
     </ol>
