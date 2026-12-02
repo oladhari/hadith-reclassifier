@@ -77,6 +77,29 @@ for(const document of abuUbayda.caseDocuments){
  assert.match(pdf.headers.get('content-type')??'',/^application\/pdf/);
  assert.equal(Buffer.from(await pdf.arrayBuffer()).subarray(0,5).toString(),'%PDF-');
 }
+for(const [slug,sourceId,index,printedPage] of [
+ ['amr-al-naqid','8609-352',0,426],
+ ['sufyan-ibn-uyayna','8609-171',1,245],
+]){
+ const person=adultNursing.entries.find(entry=>entry.slug===slug);
+ const evidence=person.evidence.find(entry=>`${entry.book_id}-${entry.page_id}`===sourceId);
+ const scan=locations[`${slug}/${sourceId}/${index}`][0];
+ const profile=await html('/narrators/'+slug);
+ const pdfPath=`/evidence/narrators/taqrib-p${printedPage}.pdf`;
+ assert.ok(profile.includes(`href="${pdfPath}" target="_blank" rel="noopener"`),slug);
+ assert.ok(profile.includes(`<mark>${escape(evidence.findings[index].quote)}</mark>`),slug);
+ assert.ok(profile.includes(`<summary>عاين العبارة مظللة في صورة الصفحة</summary>`),slug);
+ assert.ok(profile.includes(`src="${scan.image}"`),slug);
+ assert.ok(profile.includes(`href="/narrators/${slug}/evidence/${sourceId}?quote=${index}"`),slug);
+ const pdf=await request(pdfPath);
+ assert.equal(pdf.status,200,pdfPath);
+ assert.match(pdf.headers.get('content-type')??'',/^application\/pdf/);
+ assert.equal(Buffer.from(await pdf.arrayBuffer()).subarray(0,5).toString(),'%PDF-');
+}
+const multiPageProfile=await html('/narrators/ibn-abi-umar-al-adani');
+for(const page of [127,128]){
+ assert.ok(multiPageProfile.includes(`href="/api/reference-books/2170/part-08#page=${page}&amp;view=FitH"`));
+}
 const list=await html('/narrators?q='+encodeURIComponent('وكيع'));assert.ok(list.includes('/narrators/waki-ibn-al-jarrah/evidence/1692-2365?quote=1'));
 assert.equal(locations['waki-ibn-al-jarrah/1692-2365/1'][0].pdf_page,336);assert.equal(locations['waki-ibn-al-jarrah/1692-2365/1'][0].source_url,'https://shamela.ws/book/1692/2366');
 assert.equal(locations['jafar-ibn-ziyad/8609-66/0'][0].pdf_page,147);

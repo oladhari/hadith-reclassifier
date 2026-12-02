@@ -3,14 +3,26 @@ import libraryEvidence from "@/content/narrator-library-evidence.json";
 import { proofHref } from "@/lib/evidence-links";
 import { getMediaCatalogue } from "@/lib/media-catalogue";
 import { ProofLink } from "@/components/proof-link";
-import { HighlightedScan } from "@/components/highlighted-scan";
+import { NarratorQuoteCard } from "@/components/narrator-quote-card";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { narrators,referenceBooks,groupedFindings,narratorEvidenceHref,affiliationCategories } from "@/lib/rijal";
 import { casesForNarrator } from "@/lib/case-studies";
+import { narratorScans } from "@/lib/narrator-scans";
+import { referenceFile, referenceFileHref } from "@/lib/reference-assets";
 import { cases } from "@/lib/research";
 import { PageHeading } from "@/components/research-ui";
 export const dynamic="force-dynamic";
+const pageExcerpts: Record<string, string> = {
+ "8609/part-01/252": "/evidence/narrators/taqrib-p245.pdf",
+ "8609/part-01/433": "/evidence/narrators/taqrib-p426.pdf",
+};
+
+function quotePdfHref(bookId: number, fileId: string, page: number) {
+ return pageExcerpts[`${bookId}/${fileId}/${page}`]
+  ?? `${referenceFileHref(bookId,fileId)}#page=${page}&view=FitH`;
+}
+
 type Params={params:Promise<{slug:string}>};
 export async function generateMetadata({params}:Params){const {slug}=await params;return {title:narrators.find(n=>n.slug===slug)?.name||"الترجمة غير موجودة"};}
 export default async function NarratorPage({params}:Params){
@@ -28,23 +40,36 @@ export default async function NarratorPage({params}:Params){
  {critical.length>0&&<section id="critical-findings" className="article-section narrator-scrutiny" aria-labelledby="critical-title">
  <h2 id="critical-title">الأقوال التي نُبّه إليها في الإسناد</h2>
  {person.caseDocuments?.map(document=>(
-   <article className="narrator-finding" id={document.id} key={document.id}>
-     <h3>{document.critic} · {document.title} · {document.locator}</h3>
-     <blockquote><p><mark>{document.quote}</mark></p></blockquote>
-     <a className="button button-dark" href={document.pdf} target="_blank" rel="noopener">افتح صفحة {document.title} بصيغة PDF ↗</a>
-     <p className="small">{document.note}</p>
-     <details className="quote-context">
-       <summary>عاين العبارة مظللة في صورة الصفحة</summary>
-       <HighlightedScan src={document.image} width={document.width} height={document.height}
-         rectangles={document.rectangles} alt={`${document.title}، ${document.locator}، موضع قول ${document.critic}`} />
-     </details>
-   </article>
+   <NarratorQuoteCard key={document.id} id={document.id} critic={document.critic} title={document.title}
+     locator={document.locator} quote={document.quote} note={document.note} pages={[{
+       pdf: document.pdf, locator: document.locator,
+       scan: {
+         src: document.image, width: document.width, height: document.height, rectangles: document.rectangles,
+         alt: `${document.title}، ${document.locator}، موضع قول ${document.critic}`,
+       },
+     }]} />
  ))}
- {critical.map(({e,finding,index})=><div key={narratorEvidenceHref(person,e,index)} className="narrator-finding">
- <h3>{finding.critic}</h3>
- <blockquote><p><mark>{finding.quote}</mark></p></blockquote>
- <Link className="text-link" href={narratorEvidenceHref(person,e,index)}>اقرأ الموضع المظلل من {referenceBooks.find(book=>book.id===e.book_id)?.title} — {e.locator} ←</Link>
- </div>)}
+ {critical.map(({e,finding,index})=>{
+   const title=referenceBooks.find(book=>book.id===e.book_id)!.title;
+   const evidenceHref=narratorEvidenceHref(person,e,index);
+   const scans=narratorScans(slug,`${e.book_id}-${e.page_id}`,index,finding);
+   const printed=e.printedPage;
+   const printedFile=printed&&referenceFile(String(e.book_id),printed.file);
+   const pages=scans.length ? scans.map(scan=>({
+     pdf: quotePdfHref(scan.book_id,scan.file_id,scan.pdf_page), locator: scan.printed_locator,
+     scan: {
+       src: scan.image, width: scan.width, height: scan.height, rectangles: scan.rectangles,
+       alt: `${title}، ${scan.printed_locator}، موضع قول ${finding.critic}`,
+     },
+   })) : printed&&printedFile&&printed.page>=1&&printed.page<=printedFile.pages
+     ? [{pdf:quotePdfHref(e.book_id,printed.file,printed.page),locator:e.locator}] : [];
+   return (
+     <NarratorQuoteCard key={evidenceHref} critic={finding.critic} title={title} locator={e.locator}
+       quote={finding.quote} pages={pages}>
+       <p><Link className="text-link" href={evidenceHref}>اقرأ سياق الاقتباس في {title} ←</Link></p>
+     </NarratorQuoteCard>
+   );
+ })}
  {person.caseNotes?.map(note=><p key={note}>{note.split(/(«[^»]+»)/u).map((part,index)=>index%2===1?<mark key={index}>{part}</mark>:part)}</p>)}
  {contextLinks}
  </section>}
