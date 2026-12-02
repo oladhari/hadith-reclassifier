@@ -4,7 +4,7 @@ import { hadithHref } from "@/lib/hadith-query";
 import { stateNames } from "@/lib/corpus-progress";
 import type { CorpusResult } from "@/lib/live-corpus";
 export function HadithRecord({ hadith: h, reader=false }: { hadith:CorpusResult; reader?:boolean }) {
- return <article className="hadith-record" data-hadith-number={h.hadithnumber} data-hadith-collection={h.collection}>
+ return <article id={reader ? "hadith-text" : undefined} className="hadith-record" data-hadith-number={h.hadithnumber} data-hadith-collection={h.collection}>
   <div className="record-header"><span>{collections[h.collection]} <b>#{h.hadithnumber}</b></span><span className={`inline-status corpus-state-${h.progress.status}`}>{stateNames[h.progress.status]}</span></div>
   <p className="font-hadith">{h.text}</p>
   {!reader && <Link className="text-link" href={hadithHref(h.collection,h.hadithnumber)}>اقرأ الحديث كاملًا وافتح مرجعه ←</Link>}
