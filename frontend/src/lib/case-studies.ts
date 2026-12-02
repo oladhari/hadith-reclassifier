@@ -12,7 +12,7 @@ type Evidence = {
   highlights?: EvidenceHighlight[];
 };
 type ChainNarrator = {
-  slug: string;
+  slug?: string;
   label: string;
   name?: string;
   prefix?: string;
@@ -26,9 +26,9 @@ export type Passage = {
   corpus?: { collection: string; number: number };
   citation?: Citation;
   chainReview?: {
-    summary: string;
+    summary?: string;
     narrators: ChainNarrator[];
-    sources: Citation[];
+    sources?: Citation[];
   };
 };
 export type Study = {
@@ -45,8 +45,17 @@ export type Study = {
 export const caseStudies: Record<string, Study> = studies;
 
 export function reviewedCasePassages(collection: string, number: string) {
-  return Object.values(caseStudies).flatMap(study => study.passages ?? []).filter(passage =>
+  const matches = Object.values(caseStudies).flatMap(study => study.passages ?? []).filter(passage =>
     passage.chainReview && passage.corpus?.collection === collection && String(passage.corpus.number) === number,
+  );
+  return matches.filter((passage, index) => matches.findIndex(other => other.source === passage.source) === index);
+}
+
+export function casesForNarrator(narratorSlug: string) {
+  return Object.entries(caseStudies).flatMap(([slug, study]) =>
+    study.passages?.some(passage => passage.chainReview?.narrators.some(narrator => narrator.slug === narratorSlug))
+      ? [slug]
+      : [],
   );
 }
 

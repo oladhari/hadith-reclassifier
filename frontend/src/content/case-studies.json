@@ -10,6 +10,39 @@
         "citation": {
           "label": "صورة الحديث في مسند أحمد",
           "url": "#evidence-1316"
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "abd-al-quddus-ibn-al-hajjaj",
+              "label": "عبد القدوس بن الحجاج، أبو المغيرة"
+            },
+            {
+              "slug": "al-walid-ibn-sulayman",
+              "label": "الوليد بن سليمان بن أبي السائب",
+              "prefix": "عن"
+            },
+            {
+              "slug": "rabia-ibn-yazid",
+              "label": "ربيعة بن يزيد الدمشقي",
+              "prefix": "عن"
+            },
+            {
+              "slug": "abdallah-ibn-amir-al-yahsubi",
+              "label": "عبد الله بن عامر اليحصبي",
+              "prefix": "عن"
+            },
+            {
+              "slug": "al-numan-ibn-bashir",
+              "label": "النعمان بن بشير",
+              "prefix": "عن"
+            },
+            {
+              "slug": "aisha-bint-abi-bakr",
+              "label": "عائشة بنت أبي بكر الصديق",
+              "prefix": "عن"
+            }
+          ]
         }
       },
       {
@@ -20,6 +53,43 @@
         "citation": {
           "label": "صورة الحديث وحكم محققي المسند",
           "url": "#evidence-1000019"
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "muhammad-ibn-bakr-al-bursani",
+              "label": "محمد بن بكر البرساني",
+              "scrutiny": "ذكر ابن حجر احتمال الخطأ"
+            },
+            {
+              "slug": "wuhayb-ibn-khalid",
+              "label": "وهيب بن خالد",
+              "prefix": "عن",
+              "scrutiny": "تغيّر يسير بأخرة"
+            },
+            {
+              "slug": "ayyub-al-sakhtiyani",
+              "label": "أيوب السختياني",
+              "prefix": "عن"
+            },
+            {
+              "slug": "abu-qilaba-al-jarmi",
+              "label": "عبد الله بن زيد الجرمي، أبو قلابة",
+              "prefix": "عن",
+              "scrutiny": "وصفه ابن حجر بكثرة الإرسال"
+            },
+            {
+              "slug": "abu-al-ashath-al-sanani",
+              "label": "شراحيل بن آدة، أبو الأشعث الصنعاني",
+              "prefix": "عن"
+            },
+            {
+              "slug": "murra-ibn-kab",
+              "label": "مُرّة بن كعب السلمي",
+              "prefix": "عن"
+            }
+          ],
+          "summary": "ذكر ابن حجر تغيّر وهيب بأخرة وكثرة إرسال أبي قلابة. موضع البحث في هذا الطريق هو تعيين وقت الرواية ومقابلة صيغ الأداء، وتعرض صورة المسند حكم محققيه على هذا الإسناد."
         }
       }
     ],
@@ -98,6 +168,37 @@
         "corpus": {
           "collection": "bukhari",
           "number": 7100
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "abdallah-al-musnadi",
+              "label": "عبد الله بن محمد المسندي"
+            },
+            {
+              "slug": "yahya-ibn-adam",
+              "label": "يحيى بن آدم",
+              "prefix": "عن"
+            },
+            {
+              "slug": "abu-bakr-ibn-ayyash",
+              "label": "أبو بكر بن عياش",
+              "prefix": "عن",
+              "scrutiny": "تغيّر الحفظ عند الكبر"
+            },
+            {
+              "slug": "abu-hasin-al-asadi",
+              "label": "عثمان بن عاصم، أبو حصين",
+              "prefix": "عن",
+              "scrutiny": "ذكر ابن حجر أنه ربما دلّس"
+            },
+            {
+              "slug": "abu-maryam-al-asadi",
+              "label": "عبد الله بن زياد الأسدي، أبو مريم",
+              "prefix": "عن"
+            }
+          ],
+          "summary": "ينقل أبو مريم خبرًا سمعه من عمار. وذكر ابن حجر تغيّر حفظ أبي بكر بن عياش عند الكبر، ووصف أبا حصين بأنه ربما دلّس. وصيغة التحديث بينهما وفي رواية أبي حصين عن أبي مريم ظاهرة في نص البخاري."
         }
       }
     ],
@@ -234,12 +335,89 @@
         "corpus": {
           "collection": "abudawud",
           "number": 4666
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "ismail-abu-mamar",
+              "label": "إسماعيل بن إبراهيم، أبو معمر"
+            },
+            {
+              "slug": "ibn-ulayya",
+              "label": "إسماعيل بن إبراهيم بن مقسم، ابن عُلَيّة",
+              "prefix": "عن"
+            },
+            {
+              "slug": "yunus-ibn-ubayd",
+              "label": "يونس بن عبيد",
+              "prefix": "عن"
+            },
+            {
+              "slug": "al-hasan-al-basri",
+              "label": "الحسن بن أبي الحسن البصري",
+              "prefix": "عن",
+              "scrutiny": "الإرسال والتدليس"
+            },
+            {
+              "slug": "qays-ibn-abbad",
+              "label": "قيس بن عباد",
+              "prefix": "عن"
+            },
+            {
+              "slug": "ali-ibn-abi-talib",
+              "label": "علي بن أبي طالب",
+              "prefix": "عن"
+            }
+          ],
+          "summary": "وصف ابن حجر الحسن البصري بالإرسال والتدليس. وفي هذا النص جاءت روايته عن قيس بالعنعنة، وقيس يروي سؤالًا وجّهه بنفسه إلى علي."
         }
       }
     ]
   },
   "ali-and-killers": {
     "finding": "نبحث دلالة تولية رجال قيل إنهم شاركوا في الحصار. أوضح مثال معروض محمد بن أبي بكر. موضع التحقيق هو الفرق بين الحضور والإعانة والمباشرة، وبين ثبوت الولاية اللاحقة وعلم من ولاه بما وقع.",
+    "passages": [
+      {
+        "source": "أخبار المدينة لابن شبة، خبر طلق بن خشاف",
+        "status": "النص في الصفحة المصورة ص 277. حسّن محقق أخبار المدينة إسناد هذا الخبر.",
+        "chain": "موسى بن إسماعيل، عن حزم بن أبي حزم، عن مسلم بن مخراق، عن طلق بن خشاف، عن عائشة.",
+        "text": "قلت لعائشة فيم قتل أمير المؤمنين عثمان؟ قالت: قتل مظلومًا، لعن الله قتلته.",
+        "citation": {
+          "label": "موضع الخبر وإسناده في صفحة الكتاب",
+          "url": "#evidence-841"
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "musa-ibn-ismail",
+              "label": "موسى بن إسماعيل التبوذكي"
+            },
+            {
+              "slug": "hazm-ibn-abi-hazm",
+              "label": "حزم بن أبي حزم القطعي",
+              "prefix": "عن",
+              "scrutiny": "صدوق يهم، عند ابن حجر"
+            },
+            {
+              "slug": "muslim-ibn-mikhraq",
+              "label": "مسلم بن مخراق العبدي",
+              "prefix": "عن"
+            },
+            {
+              "slug": "talq-ibn-khushaf",
+              "label": "طلق بن خشاف",
+              "prefix": "عن"
+            },
+            {
+              "slug": "aisha-bint-abi-bakr",
+              "label": "عائشة بنت أبي بكر الصديق",
+              "prefix": "عن"
+            }
+          ],
+          "summary": "وصف ابن حجر حزم بن أبي حزم بأنه صدوق يهم. وتحسين محقق الكتاب منصب على هذا الإسناد. وموضع الشاهد قول عائشة كما نقله طلق بن خشاف."
+        }
+      }
+    ],
     "sections": [
       {
         "title": "ترجمة محمد بن أبي بكر: ما الفعل المنسوب إليه؟",
@@ -310,6 +488,37 @@
         "corpus": {
           "collection": "bukhari",
           "number": 2704
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "abdallah-al-musnadi",
+              "label": "عبد الله بن محمد المسندي"
+            },
+            {
+              "slug": "sufyan-ibn-uyayna",
+              "label": "سفيان بن عيينة",
+              "prefix": "عن",
+              "scrutiny": "تدليس عن الثقات وتغيّر الحفظ بأخرة"
+            },
+            {
+              "slug": "israil-ibn-musa",
+              "label": "إسرائيل بن موسى، أبو موسى",
+              "prefix": "عن"
+            },
+            {
+              "slug": "al-hasan-al-basri",
+              "label": "الحسن بن أبي الحسن البصري",
+              "prefix": "عن",
+              "scrutiny": "الإرسال والتدليس"
+            },
+            {
+              "slug": "abu-bakra-al-thaqafi",
+              "label": "نفيع بن الحارث، أبو بكرة",
+              "prefix": "سمع الحسن من"
+            }
+          ],
+          "summary": "ورد التصريح في صحيح البخاري بسماع أبي موسى من الحسن وسماع الحسن من أبي بكرة. تُقرأ أحكام التدليس العامة مع صيغ الأداء الثابتة في هذا الخبر."
         }
       }
     ],
@@ -380,6 +589,39 @@
         "citation": {
           "label": "صورة الحديث في مسند أحمد",
           "url": "#evidence-1316"
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "abd-al-quddus-ibn-al-hajjaj",
+              "label": "عبد القدوس بن الحجاج، أبو المغيرة"
+            },
+            {
+              "slug": "al-walid-ibn-sulayman",
+              "label": "الوليد بن سليمان بن أبي السائب",
+              "prefix": "عن"
+            },
+            {
+              "slug": "rabia-ibn-yazid",
+              "label": "ربيعة بن يزيد الدمشقي",
+              "prefix": "عن"
+            },
+            {
+              "slug": "abdallah-ibn-amir-al-yahsubi",
+              "label": "عبد الله بن عامر اليحصبي",
+              "prefix": "عن"
+            },
+            {
+              "slug": "al-numan-ibn-bashir",
+              "label": "النعمان بن بشير",
+              "prefix": "عن"
+            },
+            {
+              "slug": "aisha-bint-abi-bakr",
+              "label": "عائشة بنت أبي بكر الصديق",
+              "prefix": "عن"
+            }
+          ]
         }
       },
       {
@@ -390,6 +632,51 @@
         "corpus": {
           "collection": "tirmidhi",
           "number": 3705
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "mahmud-ibn-ghaylan",
+              "label": "محمود بن غيلان"
+            },
+            {
+              "slug": "hujayn-ibn-al-muthanna",
+              "label": "حُجين بن المثنى",
+              "prefix": "عن"
+            },
+            {
+              "slug": "al-layth-ibn-sad",
+              "label": "الليث بن سعد",
+              "prefix": "عن"
+            },
+            {
+              "slug": "muawiya-ibn-salih",
+              "label": "معاوية بن صالح الحضرمي",
+              "prefix": "عن",
+              "scrutiny": "له أوهام، عند ابن حجر"
+            },
+            {
+              "slug": "rabia-ibn-yazid",
+              "label": "ربيعة بن يزيد الدمشقي",
+              "prefix": "عن"
+            },
+            {
+              "slug": "abdallah-ibn-amir-al-yahsubi",
+              "label": "عبد الله بن عامر اليحصبي",
+              "prefix": "عن"
+            },
+            {
+              "slug": "al-numan-ibn-bashir",
+              "label": "النعمان بن بشير",
+              "prefix": "عن"
+            },
+            {
+              "slug": "aisha-bint-abi-bakr",
+              "label": "عائشة بنت أبي بكر الصديق",
+              "prefix": "عن"
+            }
+          ],
+          "summary": "وصف ابن حجر معاوية بن صالح بأنه صدوق له أوهام. ويُقارن طريقه برواية الوليد بن سليمان عن ربيعة في المسند."
         }
       },
       {
@@ -400,6 +687,42 @@
         "corpus": {
           "collection": "ibnmajah",
           "number": 112
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "ali-al-tanafisi",
+              "label": "علي بن محمد الطنافسي"
+            },
+            {
+              "slug": "abu-muawiya-al-darir",
+              "label": "محمد بن خازم، أبو معاوية الضرير",
+              "prefix": "عن",
+              "scrutiny": "وهم محتمل في روايته عن غير الأعمش"
+            },
+            {
+              "slug": "al-faraj-ibn-fadala",
+              "label": "الفرج بن فضالة التنوخي",
+              "prefix": "عن",
+              "scrutiny": "ضعّفه ابن حجر والنسائي"
+            },
+            {
+              "slug": "rabia-ibn-yazid",
+              "label": "ربيعة بن يزيد الدمشقي",
+              "prefix": "عن"
+            },
+            {
+              "slug": "al-numan-ibn-bashir",
+              "label": "النعمان بن بشير",
+              "prefix": "عن"
+            },
+            {
+              "slug": "aisha-bint-abi-bakr",
+              "label": "عائشة بنت أبي بكر الصديق",
+              "prefix": "عن"
+            }
+          ],
+          "summary": "ضعّف النسائي وابن حجر الفرج بن فضالة، وروى الدارمي عن ابن معين فيه قولًا أخف. يروي هنا عن ربيعة بن يزيد، وتسقط واسطة عبد الله بن عامر من هذا الطريق قياسًا بالطريقين المعروضين أعلاه."
         }
       }
     ],
@@ -452,6 +775,26 @@
         "citation": {
           "label": "متن مسند أحمد وحاشية التصحيح، ص 299",
           "url": "https://ablibrary.net/book_content/b/13321/299"
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "yahya-al-qattan",
+              "label": "يحيى بن سعيد القطان"
+            },
+            {
+              "slug": "ismail-ibn-abi-khalid",
+              "label": "إسماعيل بن أبي خالد الأحمسي",
+              "prefix": "عن"
+            },
+            {
+              "slug": "qays-ibn-abi-hazim",
+              "label": "قيس بن أبي حازم",
+              "prefix": "عن",
+              "scrutiny": "ذكر ابن حجر تغيره بأخرة"
+            }
+          ],
+          "summary": "ذكر ابن حجر تغيّر قيس بأخرة. وتعرض شواهد القضية اختلاف النقاد في هذا الخبر ومدى استقلال الطرق التي ترجع إلى قيس عن إسماعيل."
         }
       },
       {
@@ -462,6 +805,33 @@
         "citation": {
           "label": "صفحة المصنف المصوّرة",
           "url": "#evidence-1001529"
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "waki-ibn-al-jarrah",
+              "label": "وكيع بن الجراح",
+              "scrutiny": "نُقل وصف التشيع القليل مع التوثيق"
+            },
+            {
+              "slug": "isam-ibn-qudama",
+              "label": "عصام بن قدامة البجلي",
+              "prefix": "عن",
+              "scrutiny": "تكلّم أبو حاتم في هذا الطريق"
+            },
+            {
+              "slug": "ikrima-mawla-ibn-abbas",
+              "label": "عكرمة مولى ابن عباس",
+              "prefix": "عن",
+              "scrutiny": "دفع ابن حجر ما نُسب إليه"
+            },
+            {
+              "slug": "abdallah-ibn-abbas",
+              "label": "عبد الله بن عباس",
+              "prefix": "عن"
+            }
+          ],
+          "summary": "نقد أبو حاتم خبر ابن عباس من جهة تفرد عصام بن قدامة بهذا الطريق. ونُقل عن ابن معين والنسائي كلام في تعديله في ترجمته. يُبحث أثر التفرد في هذا الخبر مع اختلاف الطريق والمتن عن خبر عائشة."
         }
       }
     ],
@@ -667,23 +1037,146 @@
     "finding": "يدور اعتراضنا حول ثبوت عبارة «تقتله الفئة الباغية» في بعض روايات صحيح البخاري. تحرير المسألة يبدأ بمقارنة شواهد النص، ثم ينظر في طريق أم سلمة في صحيح مسلم، ثم في استدلال الفقهاء بالحديث على قتال صفين.",
     "passages": [
       {
-        "source": "صحيح البخاري 447 و2812، النص الرقمي",
+        "source": "صحيح البخاري 447، خبر أبي سعيد الخدري",
         "status": "ترد الجملة في النسخة الرقمية لكلا الموضعين. ناقش الشراح ثبوتها في بعض طرق نسخ الصحيح.",
-        "chain": "مسدد، عن عبد العزيز بن مختار، عن خالد الحذاء، عن عكرمة، عن أبي سعيد الخدري. وطريق 2812 يلتقي به عند خالد الحذاء.",
+        "chain": "مسدد، عن عبد العزيز بن مختار، عن خالد الحذاء، عن عكرمة، عن أبي سعيد الخدري.",
         "text": "ويح عمار تقتله الفئة الباغية، يدعوهم إلى الجنة ويدعونه إلى النار.",
         "corpus": {
           "collection": "bukhari",
           "number": 447
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "musaddad-ibn-musarhad",
+              "label": "مسدد بن مسرهد"
+            },
+            {
+              "slug": "abd-al-aziz-ibn-al-mukhtar",
+              "label": "عبد العزيز بن المختار",
+              "prefix": "عن"
+            },
+            {
+              "slug": "khalid-al-hadhdha",
+              "label": "خالد بن مهران الحذاء",
+              "prefix": "عن",
+              "scrutiny": "وصفه ابن حجر بالإرسال"
+            },
+            {
+              "slug": "ikrima-mawla-ibn-abbas",
+              "label": "عكرمة مولى ابن عباس",
+              "prefix": "عن",
+              "scrutiny": "دفع ابن حجر ما نُسب إليه"
+            },
+            {
+              "slug": "abu-said-al-khudri",
+              "label": "سعد بن مالك، أبو سعيد الخدري",
+              "prefix": "سمع عكرمة من"
+            }
+          ]
         }
       },
       {
         "source": "صحيح مسلم 2916، طريق أم سلمة",
         "status": "أخرجه مسلم في صحيحه. رقمه في قاعدة الموقع 7322 لهذا الطريق.",
-        "chain": "محمد بن جعفر، عن شعبة، عن خالد الحذاء، عن سعيد بن أبي الحسن، عن أمه، عن أم سلمة.",
+        "chain": "محمد بن عمرو بن جبلة، وعقبة بن مكرم، وأبو بكر بن نافع، عن محمد بن جعفر غندر، عن شعبة، عن خالد الحذاء، عن سعيد بن أبي الحسن، عن أمه، عن أم سلمة.",
         "text": "تقتلك الفئة الباغية.",
         "corpus": {
           "collection": "muslim",
           "number": 7322
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "muhammad-ibn-amr-ibn-jabala",
+              "label": "محمد بن عمرو بن جبلة"
+            },
+            {
+              "slug": "uqba-ibn-mukram",
+              "label": "عقبة بن مكرم العمي",
+              "prefix": "وشيخ مسلم في الطريق الآخر"
+            },
+            {
+              "slug": "abu-bakr-ibn-nafi",
+              "label": "محمد بن أحمد بن نافع، أبو بكر",
+              "prefix": "وشيخه"
+            },
+            {
+              "slug": "muhammad-ibn-jafar-ghundar",
+              "label": "محمد بن جعفر الهذلي، غندر",
+              "prefix": "ثلاثتهم عن",
+              "scrutiny": "وصفه ابن حجر بالغفلة مع صحة كتابه"
+            },
+            {
+              "slug": "shuba-ibn-al-hajjaj",
+              "label": "شعبة بن الحجاج",
+              "prefix": "عن"
+            },
+            {
+              "slug": "khalid-al-hadhdha",
+              "label": "خالد بن مهران الحذاء",
+              "prefix": "سمع شعبة من",
+              "scrutiny": "وصفه ابن حجر بالإرسال"
+            },
+            {
+              "slug": "said-ibn-abi-al-hasan",
+              "label": "سعيد بن أبي الحسن البصري",
+              "prefix": "عن"
+            },
+            {
+              "slug": "khayra-umm-al-hasan",
+              "label": "خَيْرة مولاة أم سلمة",
+              "prefix": "عن",
+              "scrutiny": "مقبولة عند المتابعة في اصطلاح ابن حجر"
+            },
+            {
+              "slug": "umm-salama",
+              "label": "هند بنت أبي أمية المخزومية",
+              "prefix": "عن"
+            }
+          ],
+          "summary": "خيْرة أم سعيد وصفها ابن حجر بأنها مقبولة. ويأتي اللفظ عن أبي سعيد من طريق عكرمة في البخاري. وفي هذا الطريق يصرّح شعبة بالسماع من خالد الحذاء."
+        }
+      },
+      {
+        "source": "صحيح البخاري 2812، طريق آخر لخبر أبي سعيد",
+        "status": "أخرجه البخاري في كتاب الجهاد والسير، ويجتمع مع الطريق الأول عند خالد الحذاء.",
+        "chain": "إبراهيم بن موسى، عن عبد الوهاب الثقفي، عن خالد الحذاء، عن عكرمة، عن أبي سعيد الخدري.",
+        "text": "ويح عمار، تقتله الفئة الباغية، عمار يدعوهم إلى الله ويدعونه إلى النار.",
+        "corpus": {
+          "collection": "bukhari",
+          "number": 2812
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "ibrahim-ibn-musa-al-razi",
+              "label": "إبراهيم بن موسى التميمي الرازي"
+            },
+            {
+              "slug": "abd-al-wahhab-al-thaqafi",
+              "label": "عبد الوهاب بن عبد المجيد الثقفي",
+              "prefix": "عن",
+              "scrutiny": "تغيّر قبل وفاته"
+            },
+            {
+              "slug": "khalid-al-hadhdha",
+              "label": "خالد بن مهران الحذاء",
+              "prefix": "عن",
+              "scrutiny": "وصفه ابن حجر بالإرسال"
+            },
+            {
+              "slug": "ikrima-mawla-ibn-abbas",
+              "label": "عكرمة مولى ابن عباس",
+              "prefix": "عن",
+              "scrutiny": "دفع ابن حجر ما نُسب إليه"
+            },
+            {
+              "slug": "abu-said-al-khudri",
+              "label": "سعد بن مالك، أبو سعيد الخدري",
+              "prefix": "سمع عكرمة من"
+            }
+          ]
         }
       }
     ],
@@ -744,6 +1237,47 @@
         "corpus": {
           "collection": "tirmidhi",
           "number": 3713
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "muhammad-ibn-bashshar",
+              "label": "محمد بن بشار، بُندار"
+            },
+            {
+              "slug": "muhammad-ibn-jafar-ghundar",
+              "label": "محمد بن جعفر الهذلي، غندر",
+              "prefix": "عن",
+              "scrutiny": "وصفه ابن حجر بالغفلة مع صحة كتابه"
+            },
+            {
+              "slug": "shuba-ibn-al-hajjaj",
+              "label": "شعبة بن الحجاج",
+              "prefix": "عن"
+            },
+            {
+              "slug": "salama-ibn-kuhayl",
+              "label": "سلمة بن كهيل",
+              "prefix": "عن",
+              "scrutiny": "ورد وصف التشيع في بعض النقول"
+            },
+            {
+              "slug": "abu-al-tufayl",
+              "label": "عامر بن واثلة، أبو الطفيل",
+              "prefix": "سمع سلمة من"
+            },
+            {
+              "slug": "abu-sariha",
+              "label": "حذيفة بن أسيد، أبو سريحة",
+              "prefix": "عن"
+            },
+            {
+              "slug": "zayd-ibn-arqam",
+              "label": "زيد بن أرقم",
+              "prefix": "أو، والشك من شعبة"
+            }
+          ],
+          "summary": "وقع الشك من شعبة في تسمية الصحابي بين أبي سريحة وزيد بن أرقم. ويروي سلمة بن كهيل عن أبي الطفيل بصيغة السماع."
         }
       }
     ],
@@ -816,6 +1350,48 @@
         "corpus": {
           "collection": "muslim",
           "number": 6261
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "abu-bakr-ibn-abi-shayba",
+              "label": "أبو بكر بن أبي شيبة"
+            },
+            {
+              "slug": "muhammad-ibn-abdallah-ibn-numayr",
+              "label": "محمد بن عبد الله بن نمير",
+              "prefix": "وشيخ مسلم"
+            },
+            {
+              "slug": "muhammad-ibn-bishr-al-abdi",
+              "label": "محمد بن بشر العبدي",
+              "prefix": "كلاهما عن"
+            },
+            {
+              "slug": "zakariyya-ibn-abi-zaida",
+              "label": "زكرياء بن أبي زائدة",
+              "prefix": "عن",
+              "scrutiny": "وصفه ابن حجر بالتدليس"
+            },
+            {
+              "slug": "musab-ibn-shayba",
+              "label": "مصعب بن شيبة",
+              "prefix": "عن",
+              "scrutiny": "اختلف فيه النقاد، وليّنه ابن حجر"
+            },
+            {
+              "slug": "safiyya-bint-shayba",
+              "label": "صفية بنت شيبة",
+              "prefix": "عن",
+              "scrutiny": "خلاف في إدراكها للنبي ﷺ"
+            },
+            {
+              "slug": "aisha-bint-abi-bakr",
+              "label": "عائشة بنت أبي بكر الصديق",
+              "prefix": "عن"
+            }
+          ],
+          "summary": "ليّن ابن حجر مصعب بن شيبة، ونقل عن أحمد وأبي حاتم والنسائي كلامًا في ضبطه، وعن ابن معين توثيقه. والكلام على إدراك صفية للنبي لا يتناول بذاته روايتها هنا عن عائشة."
         }
       }
     ],
@@ -879,6 +1455,41 @@
         "corpus": {
           "collection": "muslim",
           "number": 6225
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "zuhayr-ibn-harb",
+              "label": "زهير بن حرب"
+            },
+            {
+              "slug": "shuja-ibn-makhlad",
+              "label": "شجاع بن مخلد",
+              "prefix": "وشيخ مسلم",
+              "scrutiny": "ذكر ابن حجر وهمًا في حديث واحد"
+            },
+            {
+              "slug": "ibn-ulayya",
+              "label": "إسماعيل بن إبراهيم بن مقسم، ابن عُلَيّة",
+              "prefix": "كلاهما عن"
+            },
+            {
+              "slug": "abu-hayyan-al-taymi",
+              "label": "يحيى بن سعيد التيمي، أبو حيّان",
+              "prefix": "عن"
+            },
+            {
+              "slug": "yazid-ibn-hayyan",
+              "label": "يزيد بن حيان التيمي",
+              "prefix": "عن"
+            },
+            {
+              "slug": "zayd-ibn-arqam",
+              "label": "زيد بن أرقم",
+              "prefix": "عن"
+            }
+          ],
+          "summary": "روى زهير وشجاع هذا الطريق عن ابن علية. وذكر ابن حجر لشجاع وهمًا في حديث واحد، وله هنا رواية زهير الموافقة في أصل الطريق."
         }
       },
       {
@@ -889,6 +1500,36 @@
         "corpus": {
           "collection": "tirmidhi",
           "number": 3786
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "nasr-ibn-abd-al-rahman",
+              "label": "نصر بن عبد الرحمن الكوفي"
+            },
+            {
+              "slug": "zayd-al-anmati",
+              "label": "زيد بن الحسن الأنماطي",
+              "prefix": "عن",
+              "scrutiny": "أبو حاتم وصفه بمنكر الحديث"
+            },
+            {
+              "slug": "jafar-al-sadiq",
+              "label": "جعفر بن محمد الصادق",
+              "prefix": "عن"
+            },
+            {
+              "slug": "muhammad-al-baqir",
+              "label": "محمد بن علي الباقر",
+              "prefix": "عن"
+            },
+            {
+              "slug": "jabir-ibn-abdallah",
+              "label": "جابر بن عبد الله الأنصاري",
+              "prefix": "عن"
+            }
+          ],
+          "summary": "موضع التضعيف في هذا السند زيد بن الحسن الأنماطي. قال أبو حاتم إنه منكر الحديث، وذكره ابن حبان في الثقات. وهذه رواية جابر في يوم عرفة، وتقابل في القضية بطريق زيد بن أرقم."
         }
       }
     ],
@@ -953,6 +1594,53 @@
         "corpus": {
           "collection": "muslim",
           "number": 240
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "abu-bakr-ibn-abi-shayba",
+              "label": "أبو بكر بن أبي شيبة"
+            },
+            {
+              "slug": "waki-ibn-al-jarrah",
+              "label": "وكيع بن الجراح",
+              "prefix": "عن أبي بكر، الراوي الأول",
+              "scrutiny": "نُقل وصف التشيع القليل مع التوثيق"
+            },
+            {
+              "slug": "abu-muawiya-al-darir",
+              "label": "محمد بن خازم، أبو معاوية الضرير",
+              "prefix": "وعنه، الراوي الثاني"
+            },
+            {
+              "slug": "yahya-ibn-yahya-al-tamimi",
+              "label": "يحيى بن يحيى التميمي",
+              "prefix": "وشيخ مسلم في الطريق الآخر عن أبي معاوية"
+            },
+            {
+              "slug": "sulayman-al-amash",
+              "label": "سليمان بن مهران الأعمش",
+              "prefix": "ومدار الطريقين على",
+              "scrutiny": "نُقل وصف التشيع مع التوثيق"
+            },
+            {
+              "slug": "adi-ibn-thabit",
+              "label": "عدي بن ثابت الأنصاري",
+              "prefix": "عن",
+              "scrutiny": "رُمي بالتشيع ووثّقه ابن حجر"
+            },
+            {
+              "slug": "zirr-ibn-hubaysh",
+              "label": "زِرّ بن حبيش",
+              "prefix": "عن"
+            },
+            {
+              "slug": "ali-ibn-abi-talib",
+              "label": "علي بن أبي طالب",
+              "prefix": "عن"
+            }
+          ],
+          "summary": "تلتقي الطرق عند الأعمش عن عدي بن ثابت. وتضم تراجم الرواة أقوال النقاد في حفظهم، وما نُقل في وصف التشيع عن بعضهم."
         }
       }
     ],
@@ -992,6 +1680,45 @@
   },
   "innovation": {
     "finding": "نستدل بكلام نقاد الحديث على أثر البدعة حين تروي الطريق خبرًا يقوّي القول الذي نُسب إلى راوٍ. يتوقف التطبيق على ثبوت الوصف، وضبط الراوي، وتعيين وجه التقوية، ووجود متابع مستقل.",
+    "passages": [
+      {
+        "source": "مصنف ابن أبي شيبة 40589، كتاب الجمل",
+        "status": "صحّحه محقق المصنف في حاشية الصفحة المصوّرة. أنكر أبو حاتم وأبو زرعة خبر عصام في «العلل».",
+        "chain": "حدثنا وكيع، عن عصام بن قدامة، عن عكرمة، عن ابن عباس.",
+        "text": "أيتكن صاحبة الجمل الأدبب، يقتل حولها قتلى كثيرة، تنجو بعد ما كادت.",
+        "citation": {
+          "label": "صورة طريق ابن عباس في قضية الحوأب",
+          "url": "/cases/hawab#evidence-1001529"
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "waki-ibn-al-jarrah",
+              "label": "وكيع بن الجراح",
+              "scrutiny": "نُقل وصف التشيع القليل مع التوثيق"
+            },
+            {
+              "slug": "isam-ibn-qudama",
+              "label": "عصام بن قدامة البجلي",
+              "prefix": "عن",
+              "scrutiny": "تكلّم أبو حاتم في هذا الطريق"
+            },
+            {
+              "slug": "ikrima-mawla-ibn-abbas",
+              "label": "عكرمة مولى ابن عباس",
+              "prefix": "عن",
+              "scrutiny": "دفع ابن حجر ما نُسب إليه"
+            },
+            {
+              "slug": "abdallah-ibn-abbas",
+              "label": "عبد الله بن عباس",
+              "prefix": "عن"
+            }
+          ],
+          "summary": "في ترجمة وكيع يُقرأ وصف التشيع مع ما نُقل في حفظه. ونقد أبي حاتم لخبر ابن عباس يتعلّق بطريق عصام بن قدامة."
+        }
+      }
+    ],
     "sections": [
       {
         "title": "قول ابن حجر ومحل تطبيقه",
@@ -1044,6 +1771,54 @@
   },
   "kufan": {
     "finding": "كيف تعامل الشافعي ومالك وسائر النقّاد مع روايات أهل العراق والكوفة؟ تجمع هذه القضية نصوص التوقّي والرد، ونقول قبول ما ثبت، وتبيّن موضع الأصل الحجازي في كلام الشافعي.",
+    "passages": [
+      {
+        "source": "آداب الشافعي ومناقبه، سماع يونس من الشافعي",
+        "status": "رواه ابن أبي حاتم، ص 153 من الصفحة المصورة.",
+        "chain": "يونس بن عبد الأعلى، قال سمعت الشافعي.",
+        "text": "ثم لم أجد له أصلًا عندنا (يعني بالمدينة ومكة).",
+        "citation": {
+          "label": "صورة الكتاب وفيها الطريقان",
+          "url": "#evidence-2311"
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "yunus-ibn-abd-al-ala",
+              "label": "يونس بن عبد الأعلى"
+            },
+            {
+              "slug": "al-shafii",
+              "label": "محمد بن إدريس الشافعي",
+              "prefix": "سمع من"
+            }
+          ]
+        }
+      },
+      {
+        "source": "آداب الشافعي ومناقبه، سماع الربيع من الشافعي",
+        "status": "رواه ابن أبي حاتم، ص 153 من الصفحة المصورة.",
+        "chain": "الربيع بن سليمان، قال سمعت الشافعي.",
+        "text": "إذا جاوز الحديث الحرمين فقد ضعف نخاعه.",
+        "citation": {
+          "label": "صورة الكتاب وفيها لفظ الربيع",
+          "url": "#evidence-2311"
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "al-rabi-ibn-sulayman",
+              "label": "الربيع بن سليمان المرادي"
+            },
+            {
+              "slug": "al-shafii",
+              "label": "محمد بن إدريس الشافعي",
+              "prefix": "سمع من"
+            }
+          ]
+        }
+      }
+    ],
     "sections": [
       {
         "title": "الشافعي وأصل الحديث في المدينة ومكة",
@@ -1564,6 +2339,103 @@
   },
   "manuscripts": {
     "finding": "في مثال الفروع والإنصاف يظهر أثر اختلاف كلمة واحدة في فهم العبارة. وفي صحيح البخاري نناقش لفظ «الفئة الباغية» ومواضع أخرى. الحكم على سبب اختلاف النص يحتاج إلى تعيين الشواهد وقراءة الموضع كاملًا.",
+    "passages": [
+      {
+        "source": "صحيح البخاري 4481، قول عمر في قراءة أُبيّ وقضاء علي",
+        "status": "أخرجه البخاري في باب «ما ننسخ من آية أو ننسها» من كتاب التفسير.",
+        "chain": "عمرو بن علي، عن يحيى، عن سفيان، عن حبيب، عن سعيد بن جبير، عن ابن عباس، عن عمر.",
+        "text": "أقرؤنا أُبيّ، وأقضانا عليّ، وإنّا لندع من قول أُبيّ.",
+        "corpus": {
+          "collection": "bukhari",
+          "number": 4481
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "amr-ibn-ali-al-fallas",
+              "label": "عمرو بن علي الفلاس"
+            },
+            {
+              "slug": "yahya-al-qattan",
+              "label": "يحيى بن سعيد القطان",
+              "prefix": "عن"
+            },
+            {
+              "slug": "sufyan-al-thawri",
+              "label": "سفيان الثوري",
+              "prefix": "عن",
+              "scrutiny": "ذكر ابن حجر أنه ربما دلّس"
+            },
+            {
+              "slug": "habib-ibn-abi-thabit",
+              "label": "حبيب بن أبي ثابت",
+              "prefix": "عن",
+              "scrutiny": "كثرة الإرسال والتدليس"
+            },
+            {
+              "slug": "said-ibn-jubayr",
+              "label": "سعيد بن جبير",
+              "prefix": "عن"
+            },
+            {
+              "slug": "abdallah-ibn-abbas",
+              "label": "عبد الله بن عباس",
+              "prefix": "عن"
+            },
+            {
+              "slug": "umar-ibn-al-khattab",
+              "label": "عمر بن الخطاب",
+              "prefix": "عن"
+            }
+          ],
+          "summary": "يروي ابن عباس هنا قول عمر. ووصف ابن حجر حبيب بن أبي ثابت بكثرة الإرسال والتدليس. ويُبحث اختلاف صيغ النص في مواضع النقل التي تناقشها القضية."
+        }
+      },
+      {
+        "source": "صحيح البخاري 447، خبر أبي سعيد الخدري",
+        "status": "ترد الجملة في النسخة الرقمية لكلا الموضعين. ناقش الشراح ثبوتها في بعض طرق نسخ الصحيح.",
+        "chain": "مسدد، عن عبد العزيز بن مختار، عن خالد الحذاء، عن عكرمة، عن أبي سعيد الخدري.",
+        "text": "ويح عمار تقتله الفئة الباغية، يدعوهم إلى الجنة ويدعونه إلى النار.",
+        "corpus": {
+          "collection": "bukhari",
+          "number": 447
+        },
+        "citation": {
+          "label": "عرض اختلاف اللفظ في قضية عمار",
+          "url": "/cases/ammar#texts"
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "musaddad-ibn-musarhad",
+              "label": "مسدد بن مسرهد"
+            },
+            {
+              "slug": "abd-al-aziz-ibn-al-mukhtar",
+              "label": "عبد العزيز بن المختار",
+              "prefix": "عن"
+            },
+            {
+              "slug": "khalid-al-hadhdha",
+              "label": "خالد بن مهران الحذاء",
+              "prefix": "عن",
+              "scrutiny": "وصفه ابن حجر بالإرسال"
+            },
+            {
+              "slug": "ikrima-mawla-ibn-abbas",
+              "label": "عكرمة مولى ابن عباس",
+              "prefix": "عن",
+              "scrutiny": "دفع ابن حجر ما نُسب إليه"
+            },
+            {
+              "slug": "abu-said-al-khudri",
+              "label": "سعد بن مالك، أبو سعيد الخدري",
+              "prefix": "سمع عكرمة من"
+            }
+          ]
+        }
+      }
+    ],
     "sections": [
       {
         "title": "«لا أن عليًا» في المخطوط و«لأن عليًا» في المطبوع",
@@ -1623,6 +2495,36 @@
         "corpus": {
           "collection": "bukhari",
           "number": 3748
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "muhammad-ibn-al-husayn-ibn-ishkab",
+              "label": "محمد بن الحسين بن إبراهيم، ابن إشكاب"
+            },
+            {
+              "slug": "husayn-ibn-muhammad-al-marwazi",
+              "label": "حسين بن محمد بن بهرام المروذي",
+              "prefix": "عن"
+            },
+            {
+              "slug": "jarir-ibn-hazim",
+              "label": "جرير بن حازم",
+              "prefix": "عن",
+              "scrutiny": "أوهام من حفظه وضعف في حديثه عن قتادة"
+            },
+            {
+              "slug": "muhammad-ibn-sirin",
+              "label": "محمد بن سيرين",
+              "prefix": "عن"
+            },
+            {
+              "slug": "anas-ibn-malik",
+              "label": "أنس بن مالك الأنصاري",
+              "prefix": "عن"
+            }
+          ],
+          "summary": "ذكر ابن حجر أن في حديث جرير بن حازم عن قتادة ضعفًا، وأن له أوهامًا إذا حدّث من حفظه. وفي هذا الطريق يروي عن محمد بن سيرين."
         }
       }
     ],
@@ -1697,6 +2599,35 @@
         "corpus": {
           "collection": "bukhari",
           "number": 692
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "ibrahim-ibn-al-mundhir",
+              "label": "إبراهيم بن المنذر الحزامي",
+              "scrutiny": "تكلّم فيه أحمد لأجل القرآن"
+            },
+            {
+              "slug": "anas-ibn-iyad",
+              "label": "أنس بن عياض الليثي",
+              "prefix": "عن"
+            },
+            {
+              "slug": "ubaydallah-ibn-umar-al-umari",
+              "label": "عبيد الله بن عمر العمري",
+              "prefix": "عن"
+            },
+            {
+              "slug": "nafi-mawla-ibn-umar",
+              "label": "نافع مولى ابن عمر",
+              "prefix": "عن"
+            },
+            {
+              "slug": "abdallah-ibn-umar",
+              "label": "عبد الله بن عمر بن الخطاب",
+              "prefix": "عن"
+            }
+          ]
         }
       },
       {
@@ -1707,6 +2638,36 @@
         "corpus": {
           "collection": "bukhari",
           "number": 7175
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "uthman-ibn-salih-al-sahmi",
+              "label": "عثمان بن صالح السهمي"
+            },
+            {
+              "slug": "abdallah-ibn-wahb",
+              "label": "عبد الله بن وهب المصري",
+              "prefix": "عن"
+            },
+            {
+              "slug": "ibn-jurayj",
+              "label": "عبد الملك بن عبد العزيز، ابن جُريج",
+              "prefix": "عن",
+              "scrutiny": "التدليس والإرسال"
+            },
+            {
+              "slug": "nafi-mawla-ibn-umar",
+              "label": "نافع مولى ابن عمر",
+              "prefix": "أخبر ابن جريج"
+            },
+            {
+              "slug": "abdallah-ibn-umar",
+              "label": "عبد الله بن عمر بن الخطاب",
+              "prefix": "أخبر نافعًا"
+            }
+          ],
+          "summary": "وصف ابن حجر ابن جريج بالتدليس والإرسال. وفي نص البخاري صرّح بأن نافعًا أخبره، وبأن ابن عمر أخبر نافعًا."
         }
       },
       {
@@ -1717,6 +2678,42 @@
         "corpus": {
           "collection": "bukhari",
           "number": 3905
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "yahya-ibn-bukayr",
+              "label": "يحيى بن عبد الله بن بُكير",
+              "scrutiny": "الكلام في سماعه من مالك"
+            },
+            {
+              "slug": "al-layth-ibn-sad",
+              "label": "الليث بن سعد",
+              "prefix": "عن"
+            },
+            {
+              "slug": "uqayl-ibn-khalid",
+              "label": "عقيل بن خالد الأيلي",
+              "prefix": "عن",
+              "scrutiny": "حكاية تضعيف وتعقيب أحمد"
+            },
+            {
+              "slug": "ibn-shihab-al-zuhri",
+              "label": "محمد بن مسلم بن شهاب الزهري",
+              "prefix": "عن"
+            },
+            {
+              "slug": "urwa-ibn-al-zubayr",
+              "label": "عروة بن الزبير",
+              "prefix": "عن"
+            },
+            {
+              "slug": "aisha-bint-abi-bakr",
+              "label": "عائشة بنت أبي بكر الصديق",
+              "prefix": "عن"
+            }
+          ],
+          "summary": "وثّق ابن حجر يحيى بن بكير في روايته عن الليث. وتتعلق الملاحظة التي نقلها في ترجمته بسماعه من مالك."
         }
       },
       {
@@ -1727,6 +2724,35 @@
         "citation": {
           "label": "السنن الكبرى، باب رد الوديعة",
           "url": "https://ablibrary.net/book_content/b/5634/289"
+        },
+        "chainReview": {
+          "narrators": [
+            {
+              "slug": "muhammad-ibn-ishaq",
+              "label": "محمد بن إسحاق بن يسار",
+              "scrutiny": "التدليس ووصف التشيع والقدر"
+            },
+            {
+              "slug": "muhammad-ibn-jafar-ibn-al-zubayr",
+              "label": "محمد بن جعفر بن الزبير",
+              "prefix": "أخبره"
+            },
+            {
+              "slug": "urwa-ibn-al-zubayr",
+              "label": "عروة بن الزبير",
+              "prefix": "عن"
+            },
+            {
+              "slug": "abd-al-rahman-ibn-uwaym",
+              "label": "عبد الرحمن بن عويم بن ساعدة",
+              "prefix": "عن"
+            },
+            {
+              "label": "رجال من قومه من أصحاب النبي ﷺ، لم يُسمَّوا في هذا الخبر",
+              "prefix": "حدّثوه"
+            }
+          ],
+          "summary": "صرّح ابن إسحاق بالإخبار عن محمد بن جعفر بن الزبير، وذكر عبد الرحمن أن رجالًا من قومه من الصحابة حدّثوه، وورد ذكرهم من غير تسمية."
         }
       }
     ],

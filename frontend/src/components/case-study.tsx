@@ -19,14 +19,14 @@ export function PassageChain({ passage }: { passage: Passage }) {
   return <>
     <p>تفتح أسماء الرواة تراجمهم وأقوال النقاد في تبويب جديد. تظهر ملاحظات النقاد بجانب الأسماء المعنية.</p>
     <ol className="case-chain" aria-label="رواة الإسناد حسب ترتيبهم في المصدر">
-      {review.narrators.map(narrator => (
-        <li key={narrator.slug} className={narrator.scrutiny ? "case-chain-scrutiny" : undefined}>
+      {review.narrators.map((narrator, index) => (
+        <li key={`${narrator.slug ?? narrator.label}-${index}`} className={narrator.scrutiny ? "case-chain-scrutiny" : undefined}>
           {narrator.prefix && <span className="muted">{narrator.prefix} </span>}
-          <Link className="text-link" href={`/narrators/${narrator.slug}${narrator.scrutiny ? "#critical-findings" : ""}`}
+          {narrator.slug ? <Link className="text-link" href={`/narrators/${narrator.slug}${narrator.scrutiny ? "#critical-findings" : ""}`}
             target="_blank" rel="noopener" prefetch={false}>
             {narrator.name ?? narrator.label}
             {narrator.scrutiny && <span className="case-chain-note">{narrator.scrutiny}</span>}
-          </Link>
+          </Link> : <span>{narrator.label}</span>}
         </li>
       ))}
     </ol>
@@ -35,12 +35,12 @@ export function PassageChain({ passage }: { passage: Passage }) {
 
 export function PassageChainReview({ passage }: { passage: Passage }) {
   const review = passage.chainReview;
-  if (!review) return null;
+  if (!review?.summary) return null;
 
   return <div className="case-chain-review">
     <p><strong>خلاصة فحص الإسناد</strong></p>
     <p>{review.summary}</p>
-    <ReviewSources sources={review.sources} />
+    {review.sources?.length ? <ReviewSources sources={review.sources} /> : null}
   </div>;
 }
 

@@ -2,7 +2,9 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 const directory=JSON.parse(await readFile(new URL('../src/content/narrator-directory.json',import.meta.url),'utf8'));
 const adultNursing=JSON.parse(await readFile(new URL('../src/content/adult-nursing-narrators.json',import.meta.url),'utf8'));
-const entries=[...directory.entries,...adultNursing.entries];
+const cases=JSON.parse(await readFile(new URL('../src/content/case-narrators.json',import.meta.url),'utf8'));
+const entries=[...directory.entries,...adultNursing.entries,...cases.entries];
+assert.equal(new Set(entries.map(person=>person.slug)).size,entries.length);
 const books=JSON.parse(await readFile(new URL('../src/content/reference-books.json',import.meta.url),'utf8'));
 const themes=JSON.parse(await readFile(new URL('../src/content/book-themes.json',import.meta.url),'utf8'));
 const base=process.env.RESEARCH_TEST_URL||'http://127.0.0.1:3015';
@@ -19,8 +21,12 @@ for(const person of entries){
   for(const f of e.findings){assert.ok(e.context.includes(f.quote),person.slug+' quote boundary');assert.ok(page.includes(escape(f.quote)),person.slug+' displayed quote');assert.ok(page.includes(escape(f.critic)));}
  }
 }
-for(const [finding,count] of [['mild',2],['rafidi_jald',2],['shii_jald',3],['liar',3],['accused',3],['unknown',1]])assert.ok((await html('/narrators?finding='+finding)).includes(`data-narrator-result-count="${count}"`),finding);
-assert.ok((await html('/narrators?source_book=2170')).includes('data-narrator-result-count="1"'));
+for(const finding of ['mild','rafidi_jald','shii_jald','liar','accused','unknown']){
+ const count=entries.filter(person=>person.categories.includes(finding)).length;
+ assert.ok((await html('/narrators?finding='+finding)).includes(`data-narrator-result-count="${count}"`),finding);
+}
+const jarhCount=entries.filter(person=>person.evidence.some(e=>e.book_id===2170)).length;
+assert.ok((await html('/narrators?source_book=2170')).includes(`data-narrator-result-count="${jarhCount}"`));
 assert.ok((await html('/narrators?q='+encodeURIComponent('زبيد'))).includes('data-narrator-result-count="1"'));
 const contrary=await html('/narrators/abd-al-rahman-ibn-hatim');assert.ok(contrary.includes('متروك الحديث'));assert.ok(contrary.includes('ما علمت به بأسا'));
 const library=await html('/library?section=books');assert.equal((library.match(/data-reference-index-id=/g)||[]).length,7);assert.equal((library.match(/data-book-index-id=/g)||[]).length,18);

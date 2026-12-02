@@ -4,22 +4,33 @@ import {createHash} from 'node:crypto';
 const root=new URL('../',import.meta.url);
 const directory=JSON.parse(await readFile(new URL('src/content/narrator-directory.json',root),'utf8'));
 const adultNursing=JSON.parse(await readFile(new URL('src/content/adult-nursing-narrators.json',root),'utf8'));
+const caseNarrators=JSON.parse(await readFile(new URL('src/content/case-narrators.json',root),'utf8'));
 const studies=JSON.parse(await readFile(new URL('src/content/case-studies.json',root),'utf8'));
-const locations={...JSON.parse(await readFile(new URL('src/content/narrator-scan-locations.json',root),'utf8')),...JSON.parse(await readFile(new URL('src/content/adult-nursing-narrator-scans.json',root),'utf8'))};
+const locations={...JSON.parse(await readFile(new URL('src/content/narrator-scan-locations.json',root),'utf8')),...JSON.parse(await readFile(new URL('src/content/adult-nursing-narrator-scans.json',root),'utf8')),...JSON.parse(await readFile(new URL('src/content/case-narrator-scans.json',root),'utf8'))};
 const assets=JSON.parse(await readFile(new URL('src/content/reference-book-assets.json',root),'utf8'));
 const base=process.env.RESEARCH_TEST_URL||'http://127.0.0.1:3015';
 const escape=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#x27;');
 async function request(path){return fetch(base+path,{signal:AbortSignal.timeout(60000)});}
 async function html(path){const r=await request(path);assert.equal(r.status,200,path);return r.text();}
 let checked=0;const images=new Set();const pdfPages=new Set();
-for(const person of [...directory.entries,...adultNursing.entries]){
+const caseSlugs=new Set(caseNarrators.entries.map(person=>person.slug));
+for(const person of [...directory.entries,...adultNursing.entries,...caseNarrators.entries]){
  for(const e of person.evidence){
   for(const [index,f] of e.findings.entries()){
    const key=`${person.slug}/${e.book_id}-${e.page_id}/${index}`;
    const path=`/narrators/${person.slug}/evidence/${e.book_id}-${e.page_id}?quote=${index}`;
    assert.ok(e.context.includes(f.quote),key);
    const page=await html(path);assert.ok(page.includes(`<mark>${escape(f.quote)}</mark>`),key+' exact highlight');assert.ok(page.includes(escape(f.critic)),key+' attributed critic');
-   const scans=locations[key];assert.ok(scans?.length,key+' mapped scan');
+   const scans=locations[key];
+   if(!scans?.length){
+    assert.ok(caseSlugs.has(person.slug),key+' mapped scan');
+    if(e.printedPage){
+     const reader=`/library/references/${e.book_id}?file=${e.printedPage.file}&page=${e.printedPage.page}#read-book`;
+     assert.ok(page.includes(escape(reader)),key+' exact printed page');
+    }
+    checked++;
+    continue;
+   }
    for(const scan of scans){
     assert.equal(scan.quote_sha256,createHash('sha256').update(f.critic+'\n'+f.quote).digest('hex'));
     const file=assets[e.book_id].files.find(f=>f.id===scan.file_id);assert.equal(file.sha256,scan.sha256);
@@ -35,15 +46,36 @@ for(const person of [...directory.entries,...adultNursing.entries]){
   }
  }
 }
-const caseHtml=await html('/cases/adult-nursing');
-for(const passage of studies['adult-nursing'].passages){
- const reader=await html(`/corpus/${passage.corpus.collection}/${passage.corpus.number}`);
- for(const narrator of passage.chainReview.narrators){
-  const relative=`/narrators/${narrator.slug}`;
-  const anchored=relative+(narrator.scrutiny?'#critical-findings':'');
-  for(const rendered of [caseHtml,reader])assert.ok(rendered.includes(`target="_blank" rel="noopener" href="${anchored}"`),anchored);
-  if(narrator.scrutiny)assert.ok((await html(relative)).includes('id="critical-findings"'),anchored);
+const anchorChecks=new Set();
+for(const [slug,study] of Object.entries(studies)){
+ assert.ok(study.passages?.length,slug+' reviewed passages');
+ const caseHtml=await html('/cases/'+slug);
+ for(const passage of study.passages){
+  const reader=passage.corpus?await html(`/corpus/${passage.corpus.collection}/${passage.corpus.number}`):null;
+  assert.ok(passage.chainReview?.narrators.length,passage.source);
+  for(const narrator of passage.chainReview.narrators){
+   if(!narrator.slug)continue;
+   const relative=`/narrators/${narrator.slug}`;
+   const anchored=relative+(narrator.scrutiny?'#critical-findings':'');
+   for(const rendered of [caseHtml,reader].filter(Boolean))assert.ok(rendered.includes(`target="_blank" rel="noopener" href="${anchored}"`),anchored);
+   if(narrator.scrutiny&&!anchorChecks.has(relative)){
+    assert.ok((await html(relative)).includes('id="critical-findings"'),anchored);
+    anchorChecks.add(relative);
+   }
+  }
  }
+}
+const abuUbayda=adultNursing.entries.find(person=>person.slug==='abu-ubayda-ibn-abd-allah-ibn-zama');
+const abuUbaydaPage=await html('/narrators/'+abuUbayda.slug);
+assert.equal(abuUbayda.caseDocuments.length,2);
+for(const document of abuUbayda.caseDocuments){
+ assert.ok(abuUbaydaPage.includes(`id="${document.id}"`));
+ assert.ok(abuUbaydaPage.includes(`<mark>${escape(document.quote)}</mark>`));
+ assert.ok(abuUbaydaPage.includes(`href="${document.pdf}"`));
+ const pdf=await request(document.pdf);
+ assert.equal(pdf.status,200,document.title);
+ assert.match(pdf.headers.get('content-type')??'',/^application\/pdf/);
+ assert.equal(Buffer.from(await pdf.arrayBuffer()).subarray(0,5).toString(),'%PDF-');
 }
 const list=await html('/narrators?q='+encodeURIComponent('وكيع'));assert.ok(list.includes('/narrators/waki-ibn-al-jarrah/evidence/1692-2365?quote=1'));
 assert.equal(locations['waki-ibn-al-jarrah/1692-2365/1'][0].pdf_page,336);assert.equal(locations['waki-ibn-al-jarrah/1692-2365/1'][0].source_url,'https://shamela.ws/book/1692/2366');

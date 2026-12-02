@@ -1,0 +1,3944 @@
+{
+  "entries": [
+    {
+      "slug": "abd-al-quddus-ibn-al-hajjaj",
+      "name": "عبد القدوس بن الحجاج، أبو المغيرة",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 286,
+          "entry_number": 4145,
+          "locator": "ص 360",
+          "url": "https://shamela.ws/book/8609/286",
+          "source_text_sha256": "08f3f51539c8410a7618701f400450cd10684b044cb3f20b7e45117d758adda9",
+          "continuation_pages": [],
+          "context": "٤١٤٥- عبد القدوس ابن الحجاج الخولاني أبو المغيرة الحمصي ثقة من التاسعة مات سنة اثنتي عشرة ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة",
+              "category": "reliability",
+              "label": "ثقة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 367
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "al-walid-ibn-sulayman",
+      "name": "الوليد بن سليمان بن أبي السائب",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 508,
+          "entry_number": 7427,
+          "locator": "ص 582",
+          "url": "https://shamela.ws/book/8609/508",
+          "source_text_sha256": "5472740bad116f770d07208d3e9c194fd0a7f9b11db15a7c4589c06fa5b3bfd7",
+          "continuation_pages": [],
+          "context": "٧٤٢٧- الوليد ابن سليمان ابن أبي السائب القرشي ثقة من السادسة صد س ق",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة",
+              "category": "reliability",
+              "label": "ثقة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 589
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "rabia-ibn-yazid",
+      "name": "ربيعة بن يزيد الدمشقي",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 134,
+          "entry_number": 1919,
+          "locator": "ص 208",
+          "url": "https://shamela.ws/book/8609/134",
+          "source_text_sha256": "633207ceb1e9e3bacc1fea59e16d0819e36e47e8356efb42a64d8e648e3c720f",
+          "continuation_pages": [],
+          "context": "١٩١٩- ربيعة ابن يزيد الدمشقي أبو شعيب الإيادي القصير ثقة عابد من الرابعة مات سنة إحدى أو ثلاث وعشرين ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة عابد",
+              "category": "reliability",
+              "label": "ثقة عابد"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 215
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "abdallah-ibn-amir-al-yahsubi",
+      "name": "عبد الله بن عامر اليحصبي",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 235,
+          "entry_number": 3405,
+          "locator": "ص 309",
+          "url": "https://shamela.ws/book/8609/235",
+          "source_text_sha256": "993ee66511ada52994d4eccdea419a2cf77c3ac7123e1dbe413a5335aeb31d1d",
+          "continuation_pages": [],
+          "context": "٣٤٠٥- عبد الله ابن عامر ابن يزيد ابن تميم اليحصبي بفتح التحتانية وسكون المهملة وفتح المهملة بعدها موحدة الدمشقي المقرىء أبو عمران وقيل غير ذلك في كنيته ثقة من الثالثة مات سنة ثماني عشرة وله سبع وتسعون سنة على الصحيح م ت",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة",
+              "category": "reliability",
+              "label": "ثقة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 316
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "al-numan-ibn-bashir",
+      "name": "النعمان بن بشير",
+      "aliases": [],
+      "categories": [
+        "identity"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 489,
+          "entry_number": 7152,
+          "locator": "ص 563",
+          "url": "https://shamela.ws/book/8609/489",
+          "source_text_sha256": "44d79e9823b60f307c2321a45100ffd251f740d503e145f3a4f889f313c29cff",
+          "continuation_pages": [],
+          "context": "٧١٥٢- النعمان ابن بشير ابن سعد ابن ثعلبة الأنصاري الخزرجي له ولأبويه صحبة ثم سكن الشام ثم ولي إمرة الكوفة ثم قتل بحمص سنة خمس وستين وله أربع وستون سنة ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "له ولأبويه صحبة",
+              "category": "identity",
+              "label": "له ولأبويه صحبة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 570
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "muhammad-ibn-bakr-al-bursani",
+      "name": "محمد بن بكر البرساني",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 396,
+          "entry_number": 5760,
+          "locator": "ص 470",
+          "url": "https://shamela.ws/book/8609/396",
+          "source_text_sha256": "8a2843bfb74ac39103be65d87f6c2c338a872ab390aa9fbcb4cfbbd36a3c76ee",
+          "continuation_pages": [],
+          "context": "٥٧٦٠- محمد ابن بكر ابن عثمان البرساني بضم الموحدة وسكون الراء ثم مهملة أبو عثمان البصري صدوق قد يخطىء من التاسعة مات سنة أربع ومائتين ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "صدوق قد يخطىء",
+              "category": "reliability",
+              "label": "ذكر ابن حجر احتمال الخطأ",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 477
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "wuhayb-ibn-khalid",
+      "name": "وهيب بن خالد",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 512,
+          "entry_number": 7487,
+          "locator": "ص 586",
+          "url": "https://shamela.ws/book/8609/512",
+          "source_text_sha256": "0355d1787e11dcd39c32a6064cbdc5ccc69274c129bbdecbab1d55e00c37fd6a",
+          "continuation_pages": [],
+          "context": "٧٤٨٧- وهيب بالتصغير ابن خالد ابن عجلان الباهلي مولاهم أبو بكر البصري ثقة ثبت لكنه تغير قليلا بأخرة من السابعة مات سنة خمس وستين وقيل بعدها ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة ثبت لكنه تغير قليلا بأخرة",
+              "category": "reliability",
+              "label": "تغيّر يسير بأخرة",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": true,
+          "printedPage": {
+            "file": "part-01",
+            "page": 593
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "ayyub-al-sakhtiyani",
+      "name": "أيوب السختياني",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 43,
+          "entry_number": 605,
+          "locator": "ص 117",
+          "url": "https://shamela.ws/book/8609/43",
+          "source_text_sha256": "83a44a5d8f8f69a1755e217afe85b62eb723c285f1b31cba84d3b5657b9cc662",
+          "continuation_pages": [],
+          "context": "٦٠٥- أيوب ابن أبي تميمة كيسان السختياني بفتح المهملة بعدها معجمة ثم مثناة ثم تحتانية وبعد الألف نون أبو بكر البصري ثقة ثبت حجة من كبار الفقهاء العباد من الخامسة مات سنة إحدى وثلاثين ومائة وله خمس وستون ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة ثبت حجة",
+              "category": "reliability",
+              "label": "ثقة ثبت حجة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 124
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "abu-qilaba-al-jarmi",
+      "name": "عبد الله بن زيد الجرمي، أبو قلابة",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 230,
+          "entry_number": 3333,
+          "locator": "ص 304",
+          "url": "https://shamela.ws/book/8609/230",
+          "source_text_sha256": "dcd9b28159e7131d6f60c311e840aa7b56c735105687761e706dc13110feb465",
+          "continuation_pages": [],
+          "context": "٣٣٣٣- عبد الله ابن زيد ابن عمرو أو عامر الجرمي أبو قلابة البصري ثقة فاضل كثير الإرسال قال العجلي فيه نصب يسير من الثالثة مات بالشام هاربا من القضاء سنة أربع ومائة وقيل بعدها ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة فاضل كثير الإرسال",
+              "category": "reliability",
+              "label": "وصفه ابن حجر بكثرة الإرسال",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": true,
+          "printedPage": {
+            "file": "part-01",
+            "page": 311
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "abu-al-ashath-al-sanani",
+      "name": "شراحيل بن آدة، أبو الأشعث الصنعاني",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 190,
+          "entry_number": 2761,
+          "locator": "ص 264",
+          "url": "https://shamela.ws/book/8609/190",
+          "source_text_sha256": "03ed5fe333bb29d6699c3d3d7fbee775415244959cbe56c73c2b19ada09438ac",
+          "continuation_pages": [],
+          "context": "٢٧٦١- شراحيل ابن آدة بالمد وتخفيف الدال أبو الأشعث الصنعاني [الجرمي] ويقال آدة جد أبيه وهو ابن شرحبيل ابن كليب ثقة من الثانية شهد فتح دمشق بخ م ٤",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة",
+              "category": "reliability",
+              "label": "ثقة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 271
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "murra-ibn-kab",
+      "name": "مُرّة بن كعب السلمي",
+      "aliases": [],
+      "categories": [
+        "identity"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 388,
+          "entry_number": 5650,
+          "locator": "ص 462",
+          "url": "https://shamela.ws/book/8609/388",
+          "source_text_sha256": "3cd7942508cd1e8a552fa2436c46dbb7bd8cf3fc6ce45a18b7eb72ba80a85a87",
+          "continuation_pages": [],
+          "context": "٥٦٥٠- كعب ابن مرة ويقال مرة ابن كعب السلمي صحابي سكن البصرة ثم الأردن مات سنة بضع وخمسين ٤",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "صحابي",
+              "category": "identity",
+              "label": "صحابي"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 469
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "abdallah-al-musnadi",
+      "name": "عبد الله بن محمد المسندي",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 247,
+          "entry_number": 3585,
+          "locator": "ص 321",
+          "url": "https://shamela.ws/book/8609/247",
+          "source_text_sha256": "df7714e73109d24a3abac6b891bc29c650d21a3df3a9818cc8a9196c1d3fbe8d",
+          "continuation_pages": [],
+          "context": "٣٥٨٥- عبد الله ابن محمد ابن عبد الله ابن جعفر الجعفي أبو جعفر البخاري المعروف بالمسندي بفتح النون ثقة حافظ جمع المسند من العاشرة مات سنة تسع وعشرين خ ت",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة حافظ",
+              "category": "reliability",
+              "label": "ثقة حافظ"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 328
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "yahya-ibn-adam",
+      "name": "يحيى بن آدم",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 513,
+          "entry_number": 7496,
+          "locator": "ص 587",
+          "url": "https://shamela.ws/book/8609/513",
+          "source_text_sha256": "2571caa599b423c370fb8d998b3b70013f2e74448b768648bd4d5aafb0f925df",
+          "continuation_pages": [],
+          "context": "٧٤٩٦- يحيى ابن آدم ابن سليمان الكوفي أبو زكريا مولى بني أمية ثقة حافظ فاضل من كبار التاسعة مات سنة ثلاث ومائتين ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة حافظ فاضل",
+              "category": "reliability",
+              "label": "ثقة حافظ فاضل"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 594
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "abu-bakr-ibn-ayyash",
+      "name": "أبو بكر بن عياش",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 549,
+          "entry_number": 7985,
+          "locator": "ص 624",
+          "url": "https://shamela.ws/book/8609/549",
+          "source_text_sha256": "408e3d5ceb12ac97b2c97860b4e33aec629395beba6c82f45b181ec03c829de4",
+          "continuation_pages": [],
+          "context": "٧٩٨٥- أبو بكر ابن عياش بتحتانية ومعجمة ابن سالم الأسدي الكوفي المقرىء الحناط بمهملة ونون مشهور بكنيته والأصح أنها اسمه وقيل اسمه محمد أو عبد الله أو سالم أو شعبة أو رؤبة أو مسلم أو خداش أو مطرف أو حماد أو حبيب عشرة أقوال ثقة عابد إلا أنه لما كبر ساء حفظه وكتابه صحيح من السابعة مات سنة أربع وتسعين وقيل قبل ذلك بسنة أو سنتين وقد قارب المائة وروايته في مقدمة مسلم ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة عابد إلا أنه لما كبر ساء حفظه",
+              "category": "reliability",
+              "label": "تغيّر الحفظ عند الكبر",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 631
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "abu-hasin-al-asadi",
+      "name": "عثمان بن عاصم، أبو حصين",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 310,
+          "entry_number": 4484,
+          "locator": "ص 384",
+          "url": "https://shamela.ws/book/8609/310",
+          "source_text_sha256": "c7126d39b9686c9832e9df87f14b089c15e335afa3b0593775a937c71105d551",
+          "continuation_pages": [],
+          "context": "٤٤٨٤- عثمان ابن عاصم ابن حصين الأسدي الكوفي أبو حصين بفتح المهملة ثقة ثبت سني وربما دلس من الرابعة مات سنة سبع وعشرين ويقال بعدها وكان يقول إن عاصم ابن بهدلة أكبر منه بسنة واحدة ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة ثبت سني وربما دلس",
+              "category": "reliability",
+              "label": "ذكر ابن حجر أنه ربما دلّس",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": true,
+          "printedPage": {
+            "file": "part-01",
+            "page": 391
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "abu-maryam-al-asadi",
+      "name": "عبد الله بن زياد الأسدي، أبو مريم",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 229,
+          "entry_number": 3327,
+          "locator": "ص 303",
+          "url": "https://shamela.ws/book/8609/229",
+          "source_text_sha256": "17c5d843eaf7d064c0f2299980914b91cff9559df826b48a7c4b1034d1487c6b",
+          "continuation_pages": [],
+          "context": "٣٣٢٧- عبد الله ابن زياد أبو مريم الأسدي الكوفي ثقة من الثالثة خ ل ت",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة",
+              "category": "reliability",
+              "label": "ثقة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 310
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "ali-ibn-abi-talib",
+      "name": "علي بن أبي طالب",
+      "aliases": [],
+      "categories": [
+        "identity"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 328,
+          "entry_number": 4753,
+          "locator": "ص 402",
+          "url": "https://shamela.ws/book/8609/328",
+          "source_text_sha256": "ff046ee7b3b3499586f96222b8fb270b7609213ef8e542998a3d7ac28cda4278",
+          "continuation_pages": [],
+          "context": "٤٧٥٣- علي ابن أبي طالب ابن عبد المطلب ابن هاشم الهاشمي [حيدرة، أبو تراب، وأبو الحسنين] ابن عم رسول الله صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وزوج ابنته من السابقين الأولين ورجح جمع أنه أول من أسلم [فهو سابق العرب] وهو أحد العشرة مات في رمضان سنة أربعين وهو يومئذ أفضل الأحياء من بني آدم بالأرض بإجماع أهل السنة وله ثلاث وستون [سنة] على الأرجح ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "وهو أحد العشرة",
+              "category": "identity",
+              "label": "وهو أحد العشرة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 409
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "ismail-abu-mamar",
+      "name": "إسماعيل بن إبراهيم، أبو معمر",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 31,
+          "entry_number": 415,
+          "locator": "ص 105",
+          "url": "https://shamela.ws/book/8609/31",
+          "source_text_sha256": "187b4bd49c56d9cff1e7d1956a29e2d31bb6a3bd924b7308658385c46e92d629",
+          "continuation_pages": [],
+          "context": "٤١٥- إسماعيل ابن إبراهيم ابن معمر ابن الحسن الهلالي [الهذلي] أبو معمر القطيعي أصله هروي ثقة مأمون من العاشرة مات سنة ست وثلاثين خ م س",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة مأمون",
+              "category": "reliability",
+              "label": "ثقة مأمون"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 112
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "ibn-ulayya",
+      "name": "إسماعيل بن إبراهيم بن مقسم، ابن عُلَيّة",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 31,
+          "entry_number": 416,
+          "locator": "ص 105",
+          "url": "https://shamela.ws/book/8609/31",
+          "source_text_sha256": "187b4bd49c56d9cff1e7d1956a29e2d31bb6a3bd924b7308658385c46e92d629",
+          "continuation_pages": [],
+          "context": "٤١٦- إسماعيل ابن إبراهيم ابن مقسم الأسدي مولاهم أبو بشر البصري المعروف بابن علية ثقة حافظ من الثامنة مات سنة ثلاث وتسعين وهو ابن ثلاث وثمانين ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة حافظ",
+              "category": "reliability",
+              "label": "ثقة حافظ"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 112
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "yunus-ibn-ubayd",
+      "name": "يونس بن عبيد",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 539,
+          "entry_number": 7909,
+          "locator": "ص 613",
+          "url": "https://shamela.ws/book/8609/539",
+          "source_text_sha256": "c1f4914e1a5f0c26c7197bc6473796dd9f1f23b88d16818191fcb579712d1ab8",
+          "continuation_pages": [],
+          "context": "٧٩٠٩- يونس ابن عبيد ابن دينار العبدي أبو عبيد البصري ثقة ثبت فاضل ورع من الخامسة مات سنة تسع وثلاثين ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة ثبت فاضل ورع",
+              "category": "reliability",
+              "label": "ثقة ثبت فاضل ورع"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 620
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "al-hasan-al-basri",
+      "name": "الحسن بن أبي الحسن البصري",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 86,
+          "entry_number": 1227,
+          "locator": "ص 160",
+          "url": "https://shamela.ws/book/8609/86",
+          "source_text_sha256": "132de0841e095ef0c1c17c21e173e751144eb8200185eabfe12618e7c7abb6f7",
+          "continuation_pages": [],
+          "context": "١٢٢٧- الحسن ابن أبي الحسن البصري واسم أبيه يسار بالتحتانية والمهملة الأنصاري مولاهم ثقة فقيه فاضل مشهور وكان يرسل كثيرا ويدلس قال البزار كان يروي عن جماعة لم يسمع منهم فيتجوز ويقول حدثنا وخطبنا يعني قومه الذين حُدِّثوا وخُطبوا بالبصرة هو رأس أهل الطبقة الثالثة مات سنة عشر ومائة وقد قارب التسعين ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة فقيه فاضل مشهور وكان يرسل كثيرا ويدلس",
+              "category": "reliability",
+              "label": "الإرسال والتدليس",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": true,
+          "printedPage": {
+            "file": "part-01",
+            "page": 167
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "qays-ibn-abbad",
+      "name": "قيس بن عباد",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 383,
+          "entry_number": 5582,
+          "locator": "ص 457",
+          "url": "https://shamela.ws/book/8609/383",
+          "source_text_sha256": "d76cdfa4f4dba263fc8da0744e45f692a1cf4e82bf86ca43dafacae536181b98",
+          "continuation_pages": [],
+          "context": "٥٥٨٢- قيس ابن عباد بضم المهملة وتخفيف الموحدة الضبعي بضم المعجمة وفتح الموحدة أبو عبد الله البصري ثقة من الثانية مخضرم مات بعد الثمانين ووهم من عده في الصحابة خ م د س ق",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة من الثانية مخضرم",
+              "category": "reliability",
+              "label": "ثقة من الثانية مخضرم"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 464
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "israil-ibn-musa",
+      "name": "إسرائيل بن موسى، أبو موسى",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 30,
+          "entry_number": 400,
+          "locator": "ص 104",
+          "url": "https://shamela.ws/book/8609/30",
+          "source_text_sha256": "e3d7cac72c2c2a2df57e3a392fad49f7cbe905c7a567332a231aff4027c00935",
+          "continuation_pages": [],
+          "context": "٤٠٠- إسرائيل ابن موسى أبو موسى البصري نزيل الهند ثقة من السادسة خ د ت س",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة",
+              "category": "reliability",
+              "label": "ثقة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 111
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "abu-bakra-al-thaqafi",
+      "name": "نفيع بن الحارث، أبو بكرة",
+      "aliases": [],
+      "categories": [
+        "identity"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 491,
+          "entry_number": 7180,
+          "locator": "ص 565",
+          "url": "https://shamela.ws/book/8609/491",
+          "source_text_sha256": "71386db2c00ff94dd5b3a954bab79c6f911191e352e7093d475f564c2271c89a",
+          "continuation_pages": [],
+          "context": "٧١٨٠- نفيع ابن الحارث ابن كلدة بفتحتين ابن عمرو الثقفي أبو بكرة صحابي مشهور بكنيته وقيل اسمه مسروح بمهملات أسلم بالطائف ثم نزل البصرة ومات بها سنة إحدى أو اثنتين وخمسين ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "صحابي مشهور بكنيته",
+              "category": "identity",
+              "label": "صحابي مشهور بكنيته"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 572
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "mahmud-ibn-ghaylan",
+      "name": "محمود بن غيلان",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 448,
+          "entry_number": 6516,
+          "locator": "ص 522",
+          "url": "https://shamela.ws/book/8609/448",
+          "source_text_sha256": "ead91e4acc296364be1546505505ce324d0af28eccef82e2f3524917945b0394",
+          "continuation_pages": [],
+          "context": "٦٥١٦- محمود ابن غيلان العدوي مولاهم أبو أحمد المروزي نزيل بغداد ثقة من العاشرة مات سنة تسع وثلاثين وقيل بعد ذلك خ م ت س ق",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة",
+              "category": "reliability",
+              "label": "ثقة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 529
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "hujayn-ibn-al-muthanna",
+      "name": "حُجين بن المثنى",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 80,
+          "entry_number": 1149,
+          "locator": "ص 154",
+          "url": "https://shamela.ws/book/8609/80",
+          "source_text_sha256": "448c68eced49357d477b35056c5e202e14ba78e79fbf8f920c090e05559cff3d",
+          "continuation_pages": [],
+          "context": "١١٤٩- حجين كالذي قبله لكن آخره نون ابن المثنى اليمامي أبو عمر سكن بغداد وولي قضاء خراسان ثقة من التاسعة مات ببغداد سنة خمس ومائتين وقيل بعد ذلك خ م د ت س",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة",
+              "category": "reliability",
+              "label": "ثقة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 161
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "muawiya-ibn-salih",
+      "name": "معاوية بن صالح الحضرمي",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 464,
+          "entry_number": 6762,
+          "locator": "ص 538",
+          "url": "https://shamela.ws/book/8609/464",
+          "source_text_sha256": "61482a0b767e27a49df8d304880605bd22718b7697a550e6fe502155eec726ee",
+          "continuation_pages": [],
+          "context": "٦٧٦٢- معاوية ابن صالح ابن حدير بالمهملة مصغر الحضرمي أبو عمرو وأبو عبد الرحمن الحمصي قاضي الأندلس صدوق له أوهام من السابعة مات سنة ثمان وخمسين وقيل بعد السبعين ر م ٤",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "صدوق له أوهام",
+              "category": "reliability",
+              "label": "له أوهام، عند ابن حجر",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": true,
+          "printedPage": {
+            "file": "part-01",
+            "page": 545
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "ali-al-tanafisi",
+      "name": "علي بن محمد الطنافسي",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 331,
+          "entry_number": 4791,
+          "locator": "ص 405",
+          "url": "https://shamela.ws/book/8609/331",
+          "source_text_sha256": "e9778bafaf557f2b40e41a0efd426bcb1b6b9a670d5b0cbb319fda1e2f566d42",
+          "continuation_pages": [],
+          "context": "٤٧٩١- علي ابن محمد ابن إسحاق الطنافسي بفتح المهملة وتخفيف النون وبعد الألف فاء ثم مهملة ثقة عابد من العاشرة مات سنة ثلاث وقيل خمس وثلاثين عس ق",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة عابد",
+              "category": "reliability",
+              "label": "ثقة عابد"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 412
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "abu-muawiya-al-darir",
+      "name": "محمد بن خازم، أبو معاوية الضرير",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 401,
+          "entry_number": 5841,
+          "locator": "ص 475",
+          "url": "https://shamela.ws/book/8609/401",
+          "source_text_sha256": "190a2ca6d7f61106e9f2a70e0f6bc95e10a4e718094cef306fdf79346e12b939",
+          "continuation_pages": [],
+          "context": "٥٨٤١- محمد ابن خازم بمعجمتين أبو معاوية الضرير الكوفي [لقبه فافاه] عمي وهو صغير ثقة أحفظ الناس لحديث الأعمش وقد يهم في حديث غيره من كبار التاسعة مات سنة خمس وتسعين [ومائة] وله اثنتان وثمانون سنة وقد رمي بالإرجاء ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة أحفظ الناس لحديث الأعمش وقد يهم في حديث غيره",
+              "category": "reliability",
+              "label": "وهم محتمل في روايته عن غير الأعمش",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 482
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "al-faraj-ibn-fadala",
+      "name": "الفرج بن فضالة التنوخي",
+      "aliases": [],
+      "categories": [
+        "weak",
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 3722,
+          "page_id": 12044,
+          "entry_number": 4714,
+          "locator": "23/ 156–159",
+          "url": "https://shamela.ws/book/3722/12044",
+          "source_text_sha256": "4ed7bffd031557fee57deb8fc1249f0fd3c5647ef05d47f0ec48720c51cd0ce9",
+          "continuation_pages": [
+            {
+              "page_id": 12045,
+              "url": "https://shamela.ws/book/3722/12045",
+              "locator": "23/ 157"
+            },
+            {
+              "page_id": 12046,
+              "url": "https://shamela.ws/book/3722/12046",
+              "locator": "23/ 158"
+            },
+            {
+              "page_id": 12047,
+              "url": "https://shamela.ws/book/3722/12047",
+              "locator": "23/ 159"
+            }
+          ],
+          "context": "٤٧١٤ - د ت ق: فرج بن فضالة بن النعمان بن نعيم التنوخي القضاعي (٣) ، أَبُو فضالة الشامي الحمصي، ويُقال: الدمشقي.\nرَوَى عَن: إِبْرَاهِيم بْن عَبْدِ الرَّحْمَنِ بْنِ رَافِعٍ التَّنُّوخِيِّ، وأسد\nابن وداعة، وإسماعيل بْن عياش وهو من أقرانه، وربيعة بْن يزيد (ق) ، وعبد اللَّه بْن عَامِر الأَسلميّ، وعبد الله بن عُمَر العُمَري، وعبد الخبير بْن قيس بْن ثابت بْن قيس بْن شماس (د) ، وعبد الرحمن ابن زياد بْن أنعم الإفْرِيقيّ (فق) ، وعلي بْن طلحة، والعلاء بْن الحارث، ولقمان بْن عامر (فق) ، ومُحَمَّد بْن الوليد الزبيدي، ومسافر (فق) وهشام بْن عروة، ويحيى بْن سَعِيد الأَنْصارِيّ (ت) ، وأَبِي راشد التنوخي، وأبي سعد صاحب واثلة بْن الأسقع (د) .\nرَوَى عَنه: إِبْرَاهِيم بْن زياد سبلان، وإبراهيم بْن مهدي المصيصي، وأحمد بْن إِبْرَاهِيم الموصلي (فق) ، وآدم بْن أَبي إياس، وإسحاق بْن أَبي إسرائيل، وإِسْمَاعِيل بْن عَمْرو البجلي، وبقية بْن الوليد، وحجاج بْن مُحَمَّد المصيصي (د) ، والربيع بْن ثعلب، وزيد بْن أَبي الزرقاء الموصلي، وسريج بْن يونس، وسَعِيد ابن سُلَيْمان الواسطي، وسَعِيد بْن مُحَمَّد الجرمي، وأبو الربيع سُلَيْمان بْن دَاوُدَ الزهراني، وسويد بْن سَعِيد الحدثاني، وشعبة بْن الحجاج وهو أكبر منه، وصالح بْن عَبد الله التِّرْمِذِيّ (ت) ، وعامر ابن إبراهيم الا بناوي، وعبد الله بْن رجاء الغداني، وأبو صالح عَبد الله بْن صالح المِصْرِي كاتب الليث، وعلي بْن الجعد الجوهري، وعلي بْن حجر السعدي، والفضل بْن مُوسَى السيناني، وقتيبة بْن سَعِيد (د) ، وليث بْن خالد البلخي، وأبو ذر مُحَمَّد بْن أَحْمَد بْن شداد التِّرْمِذِيّ، ومُحَمَّد بْن بكار بْن الريان، وأبو معاوية مُحَمَّد بْن خازم الضرير (ق) ، ومحمد بْن سُلَيْمان لوين، ومحمد بْن عيسى\nابن الطباع، وابنه مُحَمَّد بْن الفرج بْن فضالة، ومعاذ بْن معاذ العنبري (قد) ، والنضر بْن شميل، ووكيع بْن الجراح (فق) ، ويزيد ابن هارون، ويسرة بْن صفوان اللخمي.\nقال معاوية (١) بْن صالح، عن أحمد بْن حنبل: ثقة.\nوَقَال النَّسَائي، عَن أَبِي دَاوُدَ (٢) ، عَنْ أَحْمَد بْن حنبل: إذا حدث عَنِ الشاميين فليس بِهِ بأس، ولكنه حدث عَنْ يحيى بْن سَعِيد مناكير.\nوَقَال الحسين (٣) بْن إدريس الأَنْصارِيّ، عَن أبي داود: سمعت أَحْمَد بْن حنبل سئل عَنْ إِسْمَاعِيل بْن عياش: هو أثبت أو أَبُو فضالة؟ قال: أَبُو فضالة يحدث عَنْ ثقات أحاديث مناكير.\nوَقَال أَبُو بَكْرِ بْن أَبي خيثمة (٤) عَن يحيى بْن مَعِين: ضعيف الْحَدِيث (٥) .\nوَقَال إِبْرَاهِيم بْن عَبد اللَّهِ بْن الجنيد (٦) : قال رجل ليحيى بن مَعِين وأنا أسمع: أيما أعجب إليك: إِسْمَاعِيل بْن عياش أو فرج ابن فضالة؟ قال: لا، بل إِسْمَاعِيل ثم قال: فرج ضعيف الحديث،\nوأيش عند فرج؟ !\nوَقَال عثمان بْن سَعِيد الدارمي (١) ، عَن يحيى بْن مَعِين: ليس به بأس.\nوَقَال المفضل بْن غسان الغلابي (٢) ، عَن يحيى بْن مَعِين: صالح.\nوَقَال مُحَمَّد بْن عثمان بْن أَبي شَيْبَة (٣) ، عن علي بْن المديني: هو وسط وليس بالقوي.\nوَقَال عَبد الله (٤) بْن علي بن المديني، عَن أَبِيهِ: ضعيف لا أحدث عنه.\nوقَال البُخارِيُّ (٥) ، ومسلم (٦) : فرج بْن فضالة عَنْ يَحْيَى بْن سَعِيد: منكر الحديث.\nوَقَال النَّسَائي (٧) : ضعيف.\nوَقَال أبو حاتم (٨) : صدوق، يكتب حديثه، ولا يحتج به،",
+          "findings": [
+            {
+              "critic": "أحمد بن حنبل، بنقل المزي",
+              "quote": "إذا حدث عَنِ الشاميين فليس بِهِ بأس، ولكنه حدث عَنْ يحيى بْن سَعِيد مناكير.",
+              "category": "weak",
+              "label": "فصّل في حديثه عن الشاميين ويحيى بن سعيد",
+              "critical": true
+            },
+            {
+              "critic": "النسائي، بنقل المزي",
+              "quote": "وَقَال النَّسَائي (٧) : ضعيف.",
+              "category": "weak",
+              "label": "ضعيف",
+              "critical": true
+            },
+            {
+              "critic": "يحيى بن معين، برواية عثمان الدارمي",
+              "quote": "ليس به بأس.",
+              "category": "reliability",
+              "label": "ليس به بأس"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": true,
+          "printedPage": {
+            "file": "part-23",
+            "page": 158
+          }
+        },
+        {
+          "book_id": 8609,
+          "page_id": 370,
+          "entry_number": 5383,
+          "locator": "ص 444",
+          "url": "https://shamela.ws/book/8609/370",
+          "source_text_sha256": "e5790117a1fc6592139b1a4a433850e184c8d79e4b0822fbd7410305909e759d",
+          "continuation_pages": [],
+          "context": "٥٣٨٣- فرج ابن فضالة ابن النعمان التنوخي [أبو فضالة] الشامي ضعيف من الثامنة مات سنة سبع وسبعين د ت ق",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ضعيف",
+              "category": "weak",
+              "label": "ضعيف",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": true,
+          "printedPage": {
+            "file": "part-01",
+            "page": 451
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "yahya-al-qattan",
+      "name": "يحيى بن سعيد القطان",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 517,
+          "entry_number": 7557,
+          "locator": "ص 591",
+          "url": "https://shamela.ws/book/8609/517",
+          "source_text_sha256": "685a3b4656452edf7d5a08c25e768fc23b8b6538e6176fe4c3e40c1973fe2956",
+          "continuation_pages": [],
+          "context": "٧٥٥٧- يحيى ابن سعيد ابن فروخ بفتح الفاء وتشديد الراء المضمومة وسكون الواو ثم معجمة التميمي أبو سعيد القطان البصري ثقة متقن حافظ إمام قدوة من كبار التاسعة مات سنة ثمان وتسعين [ومائة] وله ثمان وسبعون ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة متقن حافظ إمام قدوة",
+              "category": "reliability",
+              "label": "ثقة متقن حافظ إمام قدوة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 598
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "ismail-ibn-abi-khalid",
+      "name": "إسماعيل بن أبي خالد الأحمسي",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 33,
+          "entry_number": 438,
+          "locator": "ص 107",
+          "url": "https://shamela.ws/book/8609/33",
+          "source_text_sha256": "3c03b1d1e1bc1daf530c701388fa753a202258180338e26dfc604681f8d0c315",
+          "continuation_pages": [],
+          "context": "٤٣٨- إسماعيل ابن أبي خالد الأحمسي مولاهم البجلي ثقة ثبت من الرابعة مات سنة ست وأربعين ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة ثبت",
+              "category": "reliability",
+              "label": "ثقة ثبت"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 114
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "qays-ibn-abi-hazim",
+      "name": "قيس بن أبي حازم",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 382,
+          "entry_number": 5566,
+          "locator": "ص 456",
+          "url": "https://shamela.ws/book/8609/382",
+          "source_text_sha256": "143011be97f44a43ad55f29ef5f945412d19067681e82b806b5f6f098de58efd",
+          "continuation_pages": [],
+          "context": "٥٥٦٦- قيس ابن أبي حازم البجلي أبو عبد الله الكوفي ثقة من الثانية مخضرم ويقال له رؤية وهو الذي يقال إنه اجتمع له أن يروي عن العشرة مات بعد التسعين أو قبلها وقد جاز المائة وتغير ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "وقد جاز المائة وتغير",
+              "category": "reliability",
+              "label": "ذكر ابن حجر تغيره بأخرة",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": true,
+          "printedPage": {
+            "file": "part-01",
+            "page": 463
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "isam-ibn-qudama",
+      "name": "عصام بن قدامة البجلي",
+      "aliases": [],
+      "categories": [
+        "weak",
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 3310,
+          "page_id": 2966,
+          "entry_number": 374,
+          "locator": "7/ 196",
+          "url": "https://shamela.ws/book/3310/2966",
+          "source_text_sha256": "fa8fdaae9743e35ddec1c03b97c10244359de46c353439df371f394bf6c39303",
+          "continuation_pages": [],
+          "context": "(٣٧٤) (د س ق-عصام)\nبن قدامة البجلي ويقال الجدلي (١) أبو محمد الكوفي روى عن ابن عمر مرسلا وعطية العوفي وقيل عن عبيد الله بن الوليد الوصافي عنه ومالك بن نمير الخزاعي وعكرمة. روى عنه وكيع والمعافى بن عمران الموصلي وعلي بن مسهر وأبو خالد الأحمر وعبد الله بن داود الخريبي وأبو أسامة وأبو نعيم وغيرهم. قال ابن معين صالح وقال أبو زرعة وأبو حاتم لا بأس به وقال أبو داود ليس به بأس وقال النسائي ثقة وذكره ابن حبان في الثقات. أخرجوا له حديث نمير الخزاعي حسب. قلت. قال الذهبي لم يثبته ابن القطان*",
+          "findings": [
+            {
+              "critic": "الذهبي، بنقل ابن حجر",
+              "quote": "لم يثبته ابن القطان",
+              "category": "weak",
+              "label": "لم يثبته ابن القطان",
+              "critical": true
+            },
+            {
+              "critic": "ابن معين، بنقل ابن حجر",
+              "quote": "قال ابن معين صالح",
+              "category": "reliability",
+              "label": "صالح"
+            },
+            {
+              "critic": "أبو زرعة وأبو حاتم، بنقل ابن حجر",
+              "quote": "وقال أبو زرعة وأبو حاتم لا بأس به",
+              "category": "reliability",
+              "label": "لا بأس به"
+            },
+            {
+              "critic": "النسائي، بنقل ابن حجر",
+              "quote": "وقال النسائي ثقة",
+              "category": "reliability",
+              "label": "ثقة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": true,
+          "printedPage": {
+            "file": "part-07",
+            "page": 196
+          }
+        },
+        {
+          "book_id": 8609,
+          "page_id": 316,
+          "entry_number": 4583,
+          "locator": "ص 390",
+          "url": "https://shamela.ws/book/8609/316",
+          "source_text_sha256": "5c27b41ad8cf353c0fe3d3da77c0f674a678347316b8cb59e2a1f4c615f47336",
+          "continuation_pages": [],
+          "context": "٤٥٨٣- عصام ابن قدامة البجلي أو الجدلي بالجيم أبو محمد الكوفي صدوق من السابعة د س ق [] عصام ابن النعمان في قيس [وهو مجهول، من السادسة]",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "صدوق",
+              "category": "reliability",
+              "label": "تكلّم أبو حاتم في هذا الطريق"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 397
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": [
+        "نقد أبو حاتم في «العلل» خبر الحوأب عن ابن عباس من جهة تفرد عصام بن قدامة، مع نقل قوله في الراوي «لا بأس به» في ترجمته."
+      ],
+      "caseLinks": [
+        {
+          "label": "موضع قول أبي حاتم في علل ابن أبي حاتم",
+          "href": "/cases/hawab#evidence-1001074"
+        }
+      ]
+    },
+    {
+      "slug": "ikrima-mawla-ibn-abbas",
+      "name": "عكرمة مولى ابن عباس",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 323,
+          "entry_number": 4673,
+          "locator": "ص 397",
+          "url": "https://shamela.ws/book/8609/323",
+          "source_text_sha256": "6a2ab99ba690dcc42394f24556077c37f6fc7179087a9ea875138f2632226953",
+          "continuation_pages": [],
+          "context": "٤٦٧٣- عكرمة أبو عبد الله مولى ابن عباس أصله بربري ثقة ثبت عالم بالتفسير لم يثبت تكذيبه عن ابن عمر ولا تثبت عنه بدعة من الثالثة مات سنة أربع ومائة وقيل بعد ذلك ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة ثبت عالم بالتفسير لم يثبت تكذيبه عن ابن عمر ولا تثبت عنه بدعة",
+              "category": "reliability",
+              "label": "دفع ابن حجر ما نُسب إليه",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 404
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "abdallah-ibn-abbas",
+      "name": "عبد الله بن عباس",
+      "aliases": [],
+      "categories": [
+        "identity"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 235,
+          "entry_number": 3409,
+          "locator": "ص 309",
+          "url": "https://shamela.ws/book/8609/235",
+          "source_text_sha256": "993ee66511ada52994d4eccdea419a2cf77c3ac7123e1dbe413a5335aeb31d1d",
+          "continuation_pages": [],
+          "context": "٣٤٠٩- عبد الله ابن عباس ابن عبد المطلب ابن هاشم ابن عبد مناف ابن عم رسول الله صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ ولد قبل الهجرة بثلاث سنين ودعا له رسول الله صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بالفهم في القرآن فكان يسمى البحر والحبر لسعة علمه وقال عمر لو أدرك ابن عباس أسناننا ما عشره منا أحد مات سنة ثمان وستين بالطائف وهو أحد المكثرين من الصحابة وأحد العبادلة من فقهاء الصحابة ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "فكان يسمى البحر والحبر",
+              "category": "identity",
+              "label": "فكان يسمى البحر والحبر"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 316
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "musaddad-ibn-musarhad",
+      "name": "مسدد بن مسرهد",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 454,
+          "entry_number": 6598,
+          "locator": "ص 528",
+          "url": "https://shamela.ws/book/8609/454",
+          "source_text_sha256": "ec141bdc5a45940f84c9ca078c1c26333a8c6f5cd142cdf89ed64d532a3c88b6",
+          "continuation_pages": [],
+          "context": "٦٥٩٨- مسدد ابن مسرهد ابن مسربل ابن مستورد الأسدي البصري أبو الحسن ثقة حافظ يقال إنه أول من صنف المسند بالبصرة من العاشرة مات سنة ثمان وعشرين ويقال اسمه عبد الملك ابن عبد العزيز ومسدد لقب خ د ت س",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة حافظ",
+              "category": "reliability",
+              "label": "ثقة حافظ"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 535
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "abd-al-aziz-ibn-al-mukhtar",
+      "name": "عبد العزيز بن المختار",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 285,
+          "entry_number": 4120,
+          "locator": "ص 359",
+          "url": "https://shamela.ws/book/8609/285",
+          "source_text_sha256": "32feed87a5a9672544764b7fc68db5dcdec191fba2bdad3f281b2ee1caf31118",
+          "continuation_pages": [],
+          "context": "٤١٢٠- عبد العزيز ابن المختار الدباغ البصري مولى حفصة بنت سيرين ثقة من السابعة ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة",
+              "category": "reliability",
+              "label": "ثقة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 366
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "khalid-al-hadhdha",
+      "name": "خالد بن مهران الحذاء",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 117,
+          "entry_number": 1680,
+          "locator": "ص 191",
+          "url": "https://shamela.ws/book/8609/117",
+          "source_text_sha256": "fd37a7136f53086b87e81d482ab5a8a5c38e83c9db8d5705410d14d415cce742",
+          "continuation_pages": [],
+          "context": "١٦٨٠- خالد ابن مهران أبو المنازل بفتح الميم وقيل بضمها وكسر الزاي البصري الحذاء بفتح المهملة وتشديد الذال المعجمة قيل له ذلك لأنه كان يجلس عندهم وقيل لأنه كان يقول أحذ على هذا النحو وهو ثقة يرسل من الخامسة [وقد] أشار حماد ابن زيد إلى أن حفظه تغير لما قدم من الشام وعاب عليه بعضهم دخوله في عمل السلطان ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "وهو ثقة يرسل",
+              "category": "reliability",
+              "label": "وصفه ابن حجر بالإرسال",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": true,
+          "printedPage": {
+            "file": "part-01",
+            "page": 198
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "abu-said-al-khudri",
+      "name": "سعد بن مالك، أبو سعيد الخدري",
+      "aliases": [],
+      "categories": [
+        "identity"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 158,
+          "entry_number": 2253,
+          "locator": "ص 232",
+          "url": "https://shamela.ws/book/8609/158",
+          "source_text_sha256": "8a1da5bdc8a305139ded3cb6d90cf85c6ff32af13de8c11ef4eef89529f0d59d",
+          "continuation_pages": [],
+          "context": "٢٢٥٣- سعد ابن مالك ابن سنان ابن عبيد الأنصاري أبو سعيد الخدري له ولأبيه صحبة واستصغر بأحد ثم شهد ما بعدها وروى الكثير مات بالمدينة سنة ثلاث أو أربع أو خمس وستين وقيل سنة أربع وسبعين ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "له ولأبيه صحبة",
+              "category": "identity",
+              "label": "له ولأبيه صحبة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 239
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "muhammad-ibn-jafar-ghundar",
+      "name": "محمد بن جعفر الهذلي، غندر",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 398,
+          "entry_number": 5787,
+          "locator": "ص 472",
+          "url": "https://shamela.ws/book/8609/398",
+          "source_text_sha256": "eb27abdfd7a608f20d57e7afdc056a6effa02ee3c761854a6eb259d090ff1084",
+          "continuation_pages": [],
+          "context": "٥٧٨٧- محمد ابن جعفر الهذلي البصري المعروف بغندر ثقة صحيح الكتاب إلا أن فيه غفلة من التاسعة مات سنة ثلاث أو أربع وتسعين [ومائة] ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة صحيح الكتاب إلا أن فيه غفلة",
+              "category": "reliability",
+              "label": "وصفه ابن حجر بالغفلة مع صحة كتابه",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 479
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "said-ibn-abi-al-hasan",
+      "name": "سعيد بن أبي الحسن البصري",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 160,
+          "entry_number": 2284,
+          "locator": "ص 234",
+          "url": "https://shamela.ws/book/8609/160",
+          "source_text_sha256": "0fdd7a7aa72a5b0e0e51388213732f48f50896187ef2319e11a05dd9a15cf966",
+          "continuation_pages": [],
+          "context": "٢٢٨٤- سعيد ابن أبي الحسن البصري أخو الحسن ثقة من الثالثة مات سنة مائة ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة",
+              "category": "reliability",
+              "label": "ثقة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 241
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "khayra-umm-al-hasan",
+      "name": "خَيْرة مولاة أم سلمة",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 669,
+          "entry_number": 8578,
+          "locator": "ص 746",
+          "url": "https://shamela.ws/book/8609/669",
+          "source_text_sha256": "fc0ae8fbed2b87ca2a70bbe0b01b43bfffbcd2840b92ce2ff42b57239b6e1ecf",
+          "continuation_pages": [],
+          "context": "٨٥٧٨- خيرة أم الحسن البصري مولاة أم سلمة مقبولة من الثانية م ٤",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "مقبولة",
+              "category": "reliability",
+              "label": "مقبولة عند المتابعة في اصطلاح ابن حجر",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": true,
+          "printedPage": {
+            "file": "part-01",
+            "page": 753
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "muhammad-ibn-bashshar",
+      "name": "محمد بن بشار، بُندار",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 395,
+          "entry_number": 5754,
+          "locator": "ص 469",
+          "url": "https://shamela.ws/book/8609/395",
+          "source_text_sha256": "4f7c87dac86fae2762f3cac0c9ff9242aef040126b6c53916f77574a8fa54840",
+          "continuation_pages": [],
+          "context": "٥٧٥٤- محمد ابن بشار ابن عثمان العبدي البصري أبو بكر بندار ثقة من العاشرة مات سنة اثنتين وخمسين وله بضع وثمانون سنة ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة",
+              "category": "reliability",
+              "label": "ثقة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 476
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "salama-ibn-kuhayl",
+      "name": "سلمة بن كهيل",
+      "aliases": [],
+      "categories": [
+        "mild",
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 3310,
+          "page_id": 1610,
+          "entry_number": 269,
+          "locator": "4/ 155",
+          "url": "https://shamela.ws/book/3310/1610",
+          "source_text_sha256": "ad9d32eb4186d6d992d2d3554f6f832099215d0df977f85e4aa95428106a7ba1",
+          "continuation_pages": [
+            {
+              "page_id": 1611,
+              "url": "https://shamela.ws/book/3310/1611",
+              "locator": "4/ 156"
+            }
+          ],
+          "context": "(٢٦٩) (ع-سلمة)\nبن كهيل بن حصين الحضرمي التنعي (١) أبو يحيى الكوفي. دخل على ابن عمرو زيد بن أرقم وروى عن أبي جحيفة وجندب بن عبد الله وابن أبي أوفى وأبي الطفيل وزيد بن وهب وسويد بن غفلة وإبراهيم التيمي وعبد الرحمن بن يزيد النخعي وذر بن\nعبد الله المرهبي وسعيد بن عبد الرحمن بن أبزى وسعيد بن جبير والشعبي وأبيه كهيل وخاله أبي الزعراء وكريب مولى ابن عباس ومجاهد ومسلم البطين وأبي سلمة بن عبد الرحمن وجماعة. وعنه سعيد بن مسروق الثوري وابنه سفيان بن سعيد والأعمش وشعبة والحسن وعلي وصالح بنو صالح بن حي وزيد بن أبي أنيسة وإسماعيل بن أبي خالد وابناه يحيى ومحمد ابنا سلمة وعقيل بن خالد وأبو المحياة يحيى بن يعلى التيمي ومنصور ومسعر وحماد بن سلمة وجماعة. قال أبو طالب عن أحمد سلمة بن كهيل متقن للحديث وقيس بن مسلم متقن للحديث ما نبالي إذا أخذت عنهما حديثهما وقال إسحاق ابن منصور عن ابن معين ثقة وقال العجلي كوفي تابعي ثقة ثبت في الحديث وكان فيه تشيع قليل وهو من ثقات الكوفيين وقال ابن سعد كان ثقة كثير الحديث وقال أبو زرعة ثقة مأمون ذكي وقال أبو حاتم ثقة متقن وقال يعقوب ابن شيبة ثقة ثبت على تشيعه وقال النسائي ثقة ثبت وقال ابن المبارك عن سفيان ثنا سلمة بن كهيل وكان ركنا من الأركان وشد قبضته وقال ابن مهدي لم يكن بالكوفة أثبت من أربعة منصور وسلمة وعمرو بن مرة وأبي حصين وقال أيضا أربعة في الكوفة لا يختلف في حديثهم فمن اختلف عليهم فهو مخطئ فذكره منهم وقال جرير لما قدم شعبة البصرة قالوا له حدثنا عن ثقات أصحابك فقال إن حدثتكم عن ثقات أصحابي فإنما أحدثكم عن نفر يسير من هذه الشيعة الحكم بن عتيبة وسلمة بن كهيل وحبيب بن أبي ثابت ومنصور قال يحيى بن سلمة بن كهيل ولد أبي سنة سبع وأربعين ومات يوم عاشوراء سنة",
+          "findings": [
+            {
+              "critic": "العجلي، بنقل ابن حجر",
+              "quote": "وكان فيه تشيع قليل",
+              "category": "mild",
+              "label": "وكان فيه تشيع قليل",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": true,
+          "printedPage": {
+            "file": "part-04",
+            "page": 156
+          }
+        },
+        {
+          "book_id": 8609,
+          "page_id": 174,
+          "entry_number": 2508,
+          "locator": "ص 248",
+          "url": "https://shamela.ws/book/8609/174",
+          "source_text_sha256": "f35e49701b95084e1e063f3db2600c6e43d06eb307e44630aa953a3c14ff70d4",
+          "continuation_pages": [],
+          "context": "٢٥٠٨- سلمة ابن كهيل الحضرمي أبو يحيى الكوفي ثقة [يتشيع] من الرابعة ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة",
+              "category": "reliability",
+              "label": "ورد وصف التشيع في بعض النقول"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 255
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "abu-al-tufayl",
+      "name": "عامر بن واثلة، أبو الطفيل",
+      "aliases": [],
+      "categories": [
+        "identity"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 214,
+          "entry_number": 3111,
+          "locator": "ص 288",
+          "url": "https://shamela.ws/book/8609/214",
+          "source_text_sha256": "ff4d22f123ef6aa2ce9361ebf7d07571f52913b863d81ebcd5b9263b66436d2e",
+          "continuation_pages": [],
+          "context": "٣١١١- عامر ابن واثلة ابن عبد الله ابن عمرو ابن جحش الليثي أبو الطفيل وربما سمي عمرا ولد عام أحد ورأى النبي صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وروى عن أبي بكر فمن بعده وعمر إلى أن مات سنة عشر ومائة على الصحيح وهو آخر من مات من الصحابة قاله مسلم وغيره ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "وهو آخر من مات من الصحابة",
+              "category": "identity",
+              "label": "وهو آخر من مات من الصحابة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 295
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "abu-sariha",
+      "name": "حذيفة بن أسيد، أبو سريحة",
+      "aliases": [],
+      "categories": [
+        "identity"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 80,
+          "entry_number": 1154,
+          "locator": "ص 154",
+          "url": "https://shamela.ws/book/8609/80",
+          "source_text_sha256": "448c68eced49357d477b35056c5e202e14ba78e79fbf8f920c090e05559cff3d",
+          "continuation_pages": [],
+          "context": "١١٥٤- حذيفة ابن أسيد بفتح الهمزة الغفاري أبو سريحة بمهملتين مفتوح الأول صحابي من أصحاب الشجرة مات سنة اثنتين وأربعين م ٤",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "صحابي من أصحاب الشجرة",
+              "category": "identity",
+              "label": "صحابي من أصحاب الشجرة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 161
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "zayd-ibn-arqam",
+      "name": "زيد بن أرقم",
+      "aliases": [],
+      "categories": [
+        "identity"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 148,
+          "entry_number": 2116,
+          "locator": "ص 222",
+          "url": "https://shamela.ws/book/8609/148",
+          "source_text_sha256": "4315c5a823b8a1e379ba9d300fd0f297efae6c09e9a5c353da35f9adce7bc444",
+          "continuation_pages": [],
+          "context": "٢١١٦- زيد ابن أرقم ابن زيد ابن قيس الأنصاري الخزرجي صحابي مشهور أول مشاهده الخندق وأنزل الله تصديقه في سورة المنافقين مات سنة ست أو ثمان وستين ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "صحابي مشهور",
+              "category": "identity",
+              "label": "صحابي مشهور"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 229
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "abu-bakr-ibn-abi-shayba",
+      "name": "أبو بكر بن أبي شيبة",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 246,
+          "entry_number": 3575,
+          "locator": "ص 320",
+          "url": "https://shamela.ws/book/8609/246",
+          "source_text_sha256": "60db893043592cd779f548b7f3fcf24f2b9ae0c5f7e3903a407756f62a47aa56",
+          "continuation_pages": [],
+          "context": "٣٥٧٥- عبد الله ابن محمد ابن أبي شيبة إبراهيم ابن عثمان الواسطي الأصل أبو بكر ابن أبي شيبة الكوفي ثقة حافظ صاحب تصانيف من العاشرة مات سنة خمس وثلاثين [ومائتين] خ م د س ق",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة حافظ صاحب تصانيف",
+              "category": "reliability",
+              "label": "ثقة حافظ صاحب تصانيف"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 327
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "muhammad-ibn-abdallah-ibn-numayr",
+      "name": "محمد بن عبد الله بن نمير",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 416,
+          "entry_number": 6053,
+          "locator": "ص 490",
+          "url": "https://shamela.ws/book/8609/416",
+          "source_text_sha256": "593f39a90f0017b249589119e51d089ac8004ec6d7388a69bab604d744f0b3cd",
+          "continuation_pages": [],
+          "context": "٦٠٥٣- محمد ابن عبد الله ابن نمير الهمداني بسكون الميم الكوفي أبو عبد الرحمن [لقبه درة العراق] ثقة حافظ فاضل من العاشرة مات سنة أربع وثلاثين ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة حافظ فاضل",
+              "category": "reliability",
+              "label": "ثقة حافظ فاضل"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 497
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "muhammad-ibn-bishr-al-abdi",
+      "name": "محمد بن بشر العبدي",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 395,
+          "entry_number": 5756,
+          "locator": "ص 469",
+          "url": "https://shamela.ws/book/8609/395",
+          "source_text_sha256": "4f7c87dac86fae2762f3cac0c9ff9242aef040126b6c53916f77574a8fa54840",
+          "continuation_pages": [],
+          "context": "٥٧٥٦- محمد ابن بشر العبدي أبو عبد الله الكوفي ثقة حافظ من التاسعة مات سنة ثلاث ومائتين ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة حافظ",
+              "category": "reliability",
+              "label": "ثقة حافظ"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 476
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "zakariyya-ibn-abi-zaida",
+      "name": "زكرياء بن أبي زائدة",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 142,
+          "entry_number": 2022,
+          "locator": "ص 216",
+          "url": "https://shamela.ws/book/8609/142",
+          "source_text_sha256": "47ab43ee4e65021235abeb81d399335ac5bb07cefa6db96f71b16bdefc5828d9",
+          "continuation_pages": [],
+          "context": "٢٠٢٢- زكريا ابن أبي زائدة خالد ويقال هبيرة ابن ميمون ابن فيروز الهمداني الوادعي أبو يحيى الكوفي ثقة وكان يدلس وسماعه من أبي إسحاق بأخرة من السادسة مات سنة سبع أو ثمان أو تسع وأربعين ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة وكان يدلس",
+              "category": "reliability",
+              "label": "وصفه ابن حجر بالتدليس",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": true,
+          "printedPage": {
+            "file": "part-01",
+            "page": 223
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "musab-ibn-shayba",
+      "name": "مصعب بن شيبة",
+      "aliases": [],
+      "categories": [
+        "weak",
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 3310,
+          "page_id": 4452,
+          "entry_number": 307,
+          "locator": "10/ 162",
+          "url": "https://shamela.ws/book/3310/4452",
+          "source_text_sha256": "07bd7edb79ce49fb5e9114c904336a4aa0d81a94f34a403334a609e586b0e6fb",
+          "continuation_pages": [],
+          "context": "(٣٠٧) (م ٤ - مصعب) بن شيبة بن جبير بن شيبة\nبن عثمان بن أبي طلحة ابن عبد العزى بن عثمان بن عبد الدار العبدري المكي الحجبي. روى عن أبيه وعمة أبيه صفية بنت شيبة وقريبه مسافع وطلق بن حبيب وعبيد ابن محمد بن الحارث وأبي حبيب يعلى بن منية. وعنه ابنه زرارة وحفيده عبد الله بن زرارة وقريبه عبد الله بن مسافع بن شيبة وابن جريج ومسعر وزكرياء بن أبي زائدة وعبد الله بن أبي السفر وغيرهم. قال الأثرم عن أحمد روى أحاديث مناكير وقال إسحاق بن منصور عن يحيى بن معين ثقة وقال أبو حاتم لا يحمدونه وليس بقوي وقال ابن سعد كان قليل الحديث وقال النسائي منكر الحديث وقال في موضع آخر في حديثه شيء. قلت. وقال الدارقطني ليس بالقوي ولا بالحافظ وروى عن طلق بن حبيب عن أبي الزبير عن عائشة عن النبي ﵌ أنه كان يأمر بالغسل من الجنابة والحجامة وعن غسل الميت ويوم الجمعة. قال أبو داود بعد تخريجه ضعيف وقال ابن عدي تكلموا في حفظه وقال العجلي ثقة*",
+          "findings": [
+            {
+              "critic": "أحمد بن حنبل، بنقل الأثرم",
+              "quote": "روى أحاديث مناكير",
+              "category": "weak",
+              "label": "روى أحاديث مناكير",
+              "critical": true
+            },
+            {
+              "critic": "يحيى بن معين، بنقل إسحاق بن منصور",
+              "quote": "وقال إسحاق بن منصور عن يحيى بن معين ثقة",
+              "category": "reliability",
+              "label": "ثقة"
+            },
+            {
+              "critic": "أبو حاتم، بنقل ابن حجر",
+              "quote": "لا يحمدونه وليس بقوي",
+              "category": "weak",
+              "label": "لا يحمدونه وليس بقوي",
+              "critical": true
+            },
+            {
+              "critic": "النسائي، بنقل ابن حجر",
+              "quote": "وقال النسائي منكر الحديث",
+              "category": "weak",
+              "label": "منكر الحديث",
+              "critical": true
+            },
+            {
+              "critic": "العجلي، بنقل ابن حجر",
+              "quote": "وقال العجلي ثقة",
+              "category": "reliability",
+              "label": "ثقة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": true,
+          "printedPage": {
+            "file": "part-10",
+            "page": 162
+          }
+        },
+        {
+          "book_id": 8609,
+          "page_id": 459,
+          "entry_number": 6691,
+          "locator": "ص 533",
+          "url": "https://shamela.ws/book/8609/459",
+          "source_text_sha256": "f32f6dd9b6d754b2bbda7688dc1eb5f68245e5b6a802d8e4139c767e04a247ef",
+          "continuation_pages": [],
+          "context": "٦٦٩١- مصعب ابن شيبة ابن جبير ابن شيبة ابن عثمان العبدري المكي الحجبي لين الحديث من الخامسة م ٤",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "لين الحديث",
+              "category": "weak",
+              "label": "لين الحديث",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": true,
+          "printedPage": {
+            "file": "part-01",
+            "page": 540
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "safiyya-bint-shayba",
+      "name": "صفية بنت شيبة",
+      "aliases": [],
+      "categories": [
+        "identity"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 672,
+          "entry_number": 8622,
+          "locator": "ص 749",
+          "url": "https://shamela.ws/book/8609/672",
+          "source_text_sha256": "4e54ffc485f435fe62cdc88c762b240b2c47d858990b91c0ce4499f86c76dbc5",
+          "continuation_pages": [],
+          "context": "٨٦٢٢- صفية بنت شيبة ابن عثمان ابن أبي طلحة العبدرية لها رؤية وحدثت عن عائشة وغيرها من الصحابة وفي البخاري التصريح بسماعها من النبي صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وأنكر الدارقطني إدراكها ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "لها رؤية وحدثت عن عائشة وغيرها من الصحابة وفي البخاري التصريح بسماعها من النبي صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وأنكر الدارقطني إدراكها",
+              "category": "identity",
+              "label": "خلاف في إدراكها للنبي ﷺ",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": true,
+          "printedPage": {
+            "file": "part-01",
+            "page": 756
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "zuhayr-ibn-harb",
+      "name": "زهير بن حرب",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 143,
+          "entry_number": 2042,
+          "locator": "ص 217",
+          "url": "https://shamela.ws/book/8609/143",
+          "source_text_sha256": "4baf1c61f353e2fe6920f1e12b23a2ca27e5f2599069bb108d1bfc7ba92998c1",
+          "continuation_pages": [],
+          "context": "٢٠٤٢- زهير ابن حرب ابن شداد أبو خثيمة [خيثمة] النسائي نزيل بغداد ثقة ثبت روى عنه مسلم أكثر من ألف حديث من العاشرة مات سنة أربع وثلاثين وهو ابن أربع وسبعين خ م د س ق",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة ثبت",
+              "category": "reliability",
+              "label": "ثقة ثبت"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 224
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "shuja-ibn-makhlad",
+      "name": "شجاع بن مخلد",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 190,
+          "entry_number": 2748,
+          "locator": "ص 264",
+          "url": "https://shamela.ws/book/8609/190",
+          "source_text_sha256": "03ed5fe333bb29d6699c3d3d7fbee775415244959cbe56c73c2b19ada09438ac",
+          "continuation_pages": [],
+          "context": "٢٧٤٨- شجاع ابن مخلد الفلاس أبو الفضل البغوي نزيل بغداد صدوق وهم في حديث واحد رفعه وهو موقوف فذكره بسببه العقيلي [في الضعفاء] من العاشرة مات سنة خمس وثلاثين م د ق",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "صدوق وهم في حديث واحد رفعه وهو موقوف",
+              "category": "reliability",
+              "label": "ذكر ابن حجر وهمًا في حديث واحد",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": true,
+          "printedPage": {
+            "file": "part-01",
+            "page": 271
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "abu-hayyan-al-taymi",
+      "name": "يحيى بن سعيد التيمي، أبو حيّان",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 516,
+          "entry_number": 7555,
+          "locator": "ص 590",
+          "url": "https://shamela.ws/book/8609/516",
+          "source_text_sha256": "6b3d7136d366abc2255b337b62fb6f6cb9431e5e95780a33d3269e936ad6086d",
+          "continuation_pages": [],
+          "context": "٧٥٥٥- يحيى ابن سعيد ابن حيان بمهملة وتحتانية أبو حيان التيمي الكوفي ثقة عابد من السادسة مات سنة خمس وأربعين ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة عابد",
+              "category": "reliability",
+              "label": "ثقة عابد"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 597
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "yazid-ibn-hayyan",
+      "name": "يزيد بن حيان التيمي",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 526,
+          "entry_number": 7706,
+          "locator": "ص 600",
+          "url": "https://shamela.ws/book/8609/526",
+          "source_text_sha256": "9d68fb72016768019a5f20d743cd1e1c5d784796f66a8db4dce8b68db399346e",
+          "continuation_pages": [],
+          "context": "٧٧٠٦- يزيد ابن حيان التيمي الكوفي ثقة من الرابعة م د س",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة",
+              "category": "reliability",
+              "label": "ثقة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 607
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "nasr-ibn-abd-al-rahman",
+      "name": "نصر بن عبد الرحمن الكوفي",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 486,
+          "entry_number": 7115,
+          "locator": "ص 560",
+          "url": "https://shamela.ws/book/8609/486",
+          "source_text_sha256": "b88f4ade88f2119063f61a118f63a7ac59f8285220998ec518e66ea46f6144f6",
+          "continuation_pages": [],
+          "context": "٧١١٥- نصر ابن عبد الرحمن ابن بكار الناجي الكوفي الوشاء ثقة من العاشرة مات سنة ثمان وأربعين ت ق",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة",
+              "category": "reliability",
+              "label": "ثقة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 567
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "zayd-al-anmati",
+      "name": "زيد بن الحسن الأنماطي",
+      "aliases": [],
+      "categories": [
+        "weak",
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 3722,
+          "page_id": 4823,
+          "entry_number": 2098,
+          "locator": "10/ 50",
+          "url": "https://shamela.ws/book/3722/4823",
+          "source_text_sha256": "da2a9b58fd3ab42685ac777bef2736332e427518b5b2f386f3de6a360752c336",
+          "continuation_pages": [
+            {
+              "page_id": 4824,
+              "url": "https://shamela.ws/book/3722/4824",
+              "locator": "10/ 51"
+            }
+          ],
+          "context": "٢٠٩٨ - ت: زَيْد بن الْحَسَن الْقُرَشِيّ (٥) ، أَبُو الْحُسَيْن، الْكُوفِيّ، صاحب الأنماط.\nرَوَى عَن: جعفر بْن مُحَمَّد بْن علي بْن الحسين (ت) ، وعلي بْن الْمُبَارَك الهنائي، ومعروف بْن خربوذ.\nرَوَى عَنه: إِسْحَاق بْن راهويه، وسَعِيد بْن سُلَيْمان الواسطي، وعلي ابن الْمَدِينِيّ، ونصر بْن عَبْد الرَّحْمَنِ الوشاء (ت) ، ونصر بْن مزاحم.\nقال أَبُو حاتم (١) : كوفي، قدم بغداد، منكر الحديث.\nوذكره ابنُ حِبَّان في كتاب \"الثقات\" (٢) .\nروى له التِّرْمِذِيّ (٣) حَدِيثًا واحِدًا، عن جَعْفَرُ بْنُ مُحَمَّدٍ، عَن أَبِيهِ، عَنْ جَابِر، قال: رأيت النَّبِيّ صلى الله عليه وسلم فِي حجته يوم عرفة وهُوَ على ناقته القصواء يخطب ... الحديث. وَقَال: غريب.\nوممن يسمى زَيْد بْن الْحَسَن من القرشيين.",
+          "findings": [
+            {
+              "critic": "أبو حاتم، بنقل المزي",
+              "quote": "منكر الحديث",
+              "category": "weak",
+              "label": "منكر الحديث",
+              "critical": true
+            },
+            {
+              "critic": "ابن حبان، بنقل المزي",
+              "quote": "وذكره ابنُ حِبَّان في كتاب \"الثقات\"",
+              "category": "reliability",
+              "label": "ذكره ابن حبان في الثقات"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": true,
+          "printedPage": {
+            "file": "part-10",
+            "page": 51
+          }
+        },
+        {
+          "book_id": 8609,
+          "page_id": 149,
+          "entry_number": 2127,
+          "locator": "ص 223",
+          "url": "https://shamela.ws/book/8609/149",
+          "source_text_sha256": "0ae8e4507a72f71a72dd493020fd20d940cdf42dddc27115a9564b177a4b32b3",
+          "continuation_pages": [],
+          "context": "٢١٢٧- زيد ابن الحسن القرشي أبو الحسين الكوفي صاحب الأنماط ضعيف من الثامنة ت",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ضعيف",
+              "category": "weak",
+              "label": "ضعيف",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": true,
+          "printedPage": {
+            "file": "part-01",
+            "page": 230
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "jafar-al-sadiq",
+      "name": "جعفر بن محمد الصادق",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 67,
+          "entry_number": 950,
+          "locator": "ص 141",
+          "url": "https://shamela.ws/book/8609/67",
+          "source_text_sha256": "8f08eb046a9ad557174aaa796180f4e39dcfa577ab73d5f3ef5ea71c9d1aa573",
+          "continuation_pages": [],
+          "context": "٩٥٠- جعفر ابن محمد ابن علي ابن الحسين ابن علي ابن أبي طالب الهاشمي أبو عبد الله المعروف بالصادق صدوق فقيه إمام من السادسة مات سنة ثمان وأربعين بخ م ٤",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "صدوق فقيه إمام",
+              "category": "reliability",
+              "label": "صدوق فقيه إمام"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 148
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "muhammad-al-baqir",
+      "name": "محمد بن علي الباقر",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 423,
+          "entry_number": 6151,
+          "locator": "ص 497",
+          "url": "https://shamela.ws/book/8609/423",
+          "source_text_sha256": "213cc7fbc084b869d8190a0620816fb3890a53b638eb0dfb00d846942256e5b8",
+          "continuation_pages": [],
+          "context": "٦١٥١- محمد ابن علي ابن الحسين ابن علي ابن أبي طالب [السجاد] أبو جعفر الباقر ثقة فاضل من الرابعة مات سنة بضع عشرة ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة فاضل",
+              "category": "reliability",
+              "label": "ثقة فاضل"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 504
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "jabir-ibn-abdallah",
+      "name": "جابر بن عبد الله الأنصاري",
+      "aliases": [],
+      "categories": [
+        "identity"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 62,
+          "entry_number": 871,
+          "locator": "ص 136",
+          "url": "https://shamela.ws/book/8609/62",
+          "source_text_sha256": "f73374c8fd5c72444504268e0fc26613a432f1f9dd2a2f3af9a8db67c98fd542",
+          "continuation_pages": [],
+          "context": "٨٧١- جابر ابن عبد الله ابن عمرو ابن حرام بمهملة وراء الأنصاري ثم السلمي بفتحتين صحابي ابن صحابي غزا تسع عشرة غزوة ومات بالمدينة بعد السبعين وهو ابن أربع وتسعين ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "صحابي ابن صحابي",
+              "category": "identity",
+              "label": "صحابي ابن صحابي"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 143
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "yahya-ibn-yahya-al-tamimi",
+      "name": "يحيى بن يحيى التميمي",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 524,
+          "entry_number": 7668,
+          "locator": "ص 598",
+          "url": "https://shamela.ws/book/8609/524",
+          "source_text_sha256": "a47edd6f3228dc0dbf37eb4bb7c93ff7834ded1821109aa8aa041e10d34687b4",
+          "continuation_pages": [],
+          "context": "٧٦٦٨- يحيى ابن يحيى ابن بكر ابن عبد الرحمن التميمي أبو زكريا النيسابوري [ريحانة نيسابور] ثقة ثبت إمام من العاشرة مات سنة ست وعشرين على الصحيح خ م ت س",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة ثبت إمام",
+              "category": "reliability",
+              "label": "ثقة ثبت إمام"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 605
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "zirr-ibn-hubaysh",
+      "name": "زِرّ بن حبيش",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 141,
+          "entry_number": 2008,
+          "locator": "ص 215",
+          "url": "https://shamela.ws/book/8609/141",
+          "source_text_sha256": "be1b966cc5d32979c242a7733bfbdc063bedddb429be9fc34d7a2857e7368285",
+          "continuation_pages": [],
+          "context": "٢٠٠٨- زر بكسر أوله وتشديد الراء ابن حبيش بمهملة وموحدة ومعجمة مصغر ابن حباشة بضم المهملة بعدها موحدة ثم معجمة الأسدي الكوفي أبو مريم ثقة جليل مخضرم [من الثانية] مات سنة إحدى أو اثنتين أو ثلاث وثمانين وهو ابن مائة وسبع وعشرين [سنة] ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة جليل مخضرم",
+              "category": "reliability",
+              "label": "ثقة جليل مخضرم"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 222
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "muhammad-ibn-al-husayn-ibn-ishkab",
+      "name": "محمد بن الحسين بن إبراهيم، ابن إشكاب",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 400,
+          "entry_number": 5821,
+          "locator": "ص 474",
+          "url": "https://shamela.ws/book/8609/400",
+          "source_text_sha256": "802fb727a057654d9c06e5dc09f086e14686ff9c51c527734d56255adbfb945e",
+          "continuation_pages": [],
+          "context": "٥٨٢١- محمد ابن الحسين ابن إبراهيم العامري أبو جعفر ابن إشكاب بسكون المعجمة البغدادي الحافظ صدوق من الحادية عشرة مات سنة إحدى وستين خ د س",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "الحافظ صدوق",
+              "category": "reliability",
+              "label": "الحافظ صدوق"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 481
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "husayn-ibn-muhammad-al-marwazi",
+      "name": "حسين بن محمد بن بهرام المروذي",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 94,
+          "entry_number": 1345,
+          "locator": "ص 168",
+          "url": "https://shamela.ws/book/8609/94",
+          "source_text_sha256": "365a3a25e17b3d08fe54526f69952d12640508dabaee8163ef8789d9ca98c198",
+          "continuation_pages": [],
+          "context": "١٣٤٥- الحسين ابن محمد ابن بهرام التميمي أبو أحمد أو أبو علي المروذي بتشديد الراء وبذال معجمة نزيل بغداد ثقة من التاسعة مات سنة ثلاث عشرة أو بعدها بسنة أو سنتين ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة",
+              "category": "reliability",
+              "label": "ثقة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 175
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "jarir-ibn-hazim",
+      "name": "جرير بن حازم",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 64,
+          "entry_number": 911,
+          "locator": "ص 138",
+          "url": "https://shamela.ws/book/8609/64",
+          "source_text_sha256": "2ae5336c2337a6d2e22d7702a200de0e7f2809bc834017f9284adb096f3f93ea",
+          "continuation_pages": [],
+          "context": "٩١١- جرير ابن حازم ابن زيد ابن عبد الله الأزدي أبو النضر البصري والد وهب ثقة لكن في حديثه عن قتادة ضعف وله أوهام إذا حدث من حفظه وهو من السادسة مات سنة سبعين بعد ما اختلط لكن لم يحدث في حال اختلاطه ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة لكن في حديثه عن قتادة ضعف وله أوهام إذا حدث من حفظه",
+              "category": "reliability",
+              "label": "أوهام من حفظه وضعف في حديثه عن قتادة",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": true,
+          "printedPage": {
+            "file": "part-01",
+            "page": 145
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "muhammad-ibn-sirin",
+      "name": "محمد بن سيرين",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 409,
+          "entry_number": 5947,
+          "locator": "ص 483",
+          "url": "https://shamela.ws/book/8609/409",
+          "source_text_sha256": "d1ef70886623e338ea1784866957aec5509aee9a4472df23a6458ac48ff79e82",
+          "continuation_pages": [],
+          "context": "٥٩٤٧- محمد ابن سيرين الأنصاري أبو بكر ابن أبي عمرة البصري ثقة ثبت عابد كبير القدر كان لا يرى الرواية بالمعنى من الثالثة مات سنة عشر ومائة ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة ثبت عابد كبير القدر",
+              "category": "reliability",
+              "label": "ثقة ثبت عابد كبير القدر"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 490
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "anas-ibn-malik",
+      "name": "أنس بن مالك الأنصاري",
+      "aliases": [],
+      "categories": [
+        "identity"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 41,
+          "entry_number": 565,
+          "locator": "ص 115",
+          "url": "https://shamela.ws/book/8609/41",
+          "source_text_sha256": "0e076acc1c6169e2c3d8d9bc4657f9b321b94eec695f8252f7b9285ca70aef27",
+          "continuation_pages": [],
+          "context": "٥٦٥- أنس ابن مالك ابن النضر الأنصاري الخزرجي خادم رسول الله صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ خدمه عشر سنين مشهور [لقبه ذو الأذنين] مات سنة اثنتين وقيل ثلاث وتسعين وقد جاوز المائة ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "خادم رسول الله",
+              "category": "identity",
+              "label": "خادم رسول الله"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 122
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "ibrahim-ibn-al-mundhir",
+      "name": "إبراهيم بن المنذر الحزامي",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 20,
+          "entry_number": 253,
+          "locator": "ص 94",
+          "url": "https://shamela.ws/book/8609/20",
+          "source_text_sha256": "7e0b3a0ec2127210b9f7cb0b382c6e107686eda063772ecda81eaf3f15b8e835",
+          "continuation_pages": [],
+          "context": "٢٥٣- إبراهيم ابن المنذر ابن عبد الله ابن المنذر ابن المغيرة ابن عبد الله ابن خالد ابن حزام الأسدي الحزامي بالزاي صدوق تكلم فيه أحمد لأجل القرآن من العاشرة مات سنة ست وثلاثين خ ت س ق",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "صدوق تكلم فيه أحمد لأجل القرآن",
+              "category": "reliability",
+              "label": "تكلّم فيه أحمد لأجل القرآن",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": true,
+          "printedPage": {
+            "file": "part-01",
+            "page": 101
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "anas-ibn-iyad",
+      "name": "أنس بن عياض الليثي",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 41,
+          "entry_number": 564,
+          "locator": "ص 115",
+          "url": "https://shamela.ws/book/8609/41",
+          "source_text_sha256": "0e076acc1c6169e2c3d8d9bc4657f9b321b94eec695f8252f7b9285ca70aef27",
+          "continuation_pages": [],
+          "context": "٥٦٤- أنس ابن عياض ابن ضمرة أو عبد الرحمن الليثي أبو ضمرة المدني ثقة من الثامنة مات سنة مائتين وله ست وتسعون سنة ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة",
+              "category": "reliability",
+              "label": "ثقة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 122
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "ubaydallah-ibn-umar-al-umari",
+      "name": "عبيد الله بن عمر العمري",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 299,
+          "entry_number": 4324,
+          "locator": "ص 373",
+          "url": "https://shamela.ws/book/8609/299",
+          "source_text_sha256": "712d2db743c9db5f95742dec6ddbec4b5be45b8aad19e743b2418520f8801947",
+          "continuation_pages": [],
+          "context": "٤٣٢٤- عبيد الله ابن عمر ابن حفص ابن عاصم ابن عمر ابن الخطاب العمري المدني أبو عثمان ثقة ثبت قدمه أحمد ابن صالح على مالك في نافع وقدمه ابن معين في القاسم عن عائشة على الزهري عن عروة عنها من الخامسة مات سنة بضع وأربعين ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة ثبت",
+              "category": "reliability",
+              "label": "ثقة ثبت"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 380
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "nafi-mawla-ibn-umar",
+      "name": "نافع مولى ابن عمر",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 485,
+          "entry_number": 7086,
+          "locator": "ص 559",
+          "url": "https://shamela.ws/book/8609/485",
+          "source_text_sha256": "48172281a00f6d9f1a0a56b275210bda8efb64af463aaaf619bba0a51608244a",
+          "continuation_pages": [],
+          "context": "٧٠٨٦- نافع أبو عبد الله المدني مولى ابن عمر ثقة ثبت فقيه مشهور من الثالثة مات سنة سبع عشره ومائة أو بعد ذلك ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة ثبت فقيه مشهور",
+              "category": "reliability",
+              "label": "ثقة ثبت فقيه مشهور"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 566
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "abdallah-ibn-umar",
+      "name": "عبد الله بن عمر بن الخطاب",
+      "aliases": [],
+      "categories": [
+        "identity"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 241,
+          "entry_number": 3490,
+          "locator": "ص 315",
+          "url": "https://shamela.ws/book/8609/241",
+          "source_text_sha256": "313bd41305ff9ae47dd2ac6cc87eaf06ce0c418e77a183d785e5fb171b72530f",
+          "continuation_pages": [],
+          "context": "٣٤٩٠- عبد الله ابن عمر ابن الخطاب العدوي أبو عبد الرحمن ولد بعد المبعث بيسير واستصغر يوم أحد وهو ابن أربع عشرة [سنة] وهو أحد المكثرين من الصحابة والعبادلة وكان من أشد الناس اتباعا للأثر مات سنة ثلاث وسبعين في آخرها أو أول التي تليها ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "وهو أحد المكثرين من الصحابة",
+              "category": "identity",
+              "label": "وهو أحد المكثرين من الصحابة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 322
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "uthman-ibn-salih-al-sahmi",
+      "name": "عثمان بن صالح السهمي",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 310,
+          "entry_number": 4480,
+          "locator": "ص 384",
+          "url": "https://shamela.ws/book/8609/310",
+          "source_text_sha256": "c7126d39b9686c9832e9df87f14b089c15e335afa3b0593775a937c71105d551",
+          "continuation_pages": [],
+          "context": "٤٤٨٠- عثمان ابن صالح ابن صفوان السهمي مولاهم أبو يحيى المصري صدوق من كبار العاشرة وقد ثبت عنه أنه قال رأيت صحابيا من الجن مات سنة تسع عشرة وله خمس وسبعون سنة خ س ق",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "صدوق",
+              "category": "reliability",
+              "label": "صدوق"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 391
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "abdallah-ibn-wahb",
+      "name": "عبد الله بن وهب المصري",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 254,
+          "entry_number": 3694,
+          "locator": "ص 328",
+          "url": "https://shamela.ws/book/8609/254",
+          "source_text_sha256": "4511004227c3df767e308fee0f1ada879b616e45bd3cb2652ad73b4ad74967d9",
+          "continuation_pages": [],
+          "context": "٣٦٩٤- عبد الله ابن وهب ابن مسلم القرشي مولاهم أبو محمد المصري الفقيه ثقة حافظ عابد من التاسعة مات سنة سبع وتسعين [ومائة] وله اثنتان وسبعون سنة ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة حافظ عابد",
+              "category": "reliability",
+              "label": "ثقة حافظ عابد"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 335
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "ibn-jurayj",
+      "name": "عبد الملك بن عبد العزيز، ابن جُريج",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 289,
+          "entry_number": 4193,
+          "locator": "ص 363",
+          "url": "https://shamela.ws/book/8609/289",
+          "source_text_sha256": "e5f22ca6c844b8fd7b9f86020ffc8a23041c683f40093801630cbe9b16946756",
+          "continuation_pages": [],
+          "context": "٤١٩٣- عبد الملك ابن عبد العزيز ابن جريج الأموي مولاهم المكي ثقة فقيه فاضل وكان يدلس ويرسل من السادسة مات سنة خمسين أو بعدها وقد جاز السبعين وقيل جاز المائة ولم يثبت ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة فقيه فاضل وكان يدلس ويرسل",
+              "category": "reliability",
+              "label": "التدليس والإرسال",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 370
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "yahya-ibn-bukayr",
+      "name": "يحيى بن عبد الله بن بُكير",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 518,
+          "entry_number": 7580,
+          "locator": "ص 592",
+          "url": "https://shamela.ws/book/8609/518",
+          "source_text_sha256": "b9ec75afdd2602d1874125113f0505cfe045d9714e3393c3a272767d48917079",
+          "continuation_pages": [],
+          "context": "٧٥٨٠- يحيى ابن عبد الله ابن بكير المخزومي مولاهم المصري وقد ينسب إلى جده ثقة في الليث وتكلموا في سماعه من مالك من كبار العاشرة مات سنة إحدى وثلاثين وله سبع وسبعون خ م ق",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة في الليث وتكلموا في سماعه من مالك",
+              "category": "reliability",
+              "label": "الكلام في سماعه من مالك",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 599
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "urwa-ibn-al-zubayr",
+      "name": "عروة بن الزبير",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 315,
+          "entry_number": 4561,
+          "locator": "ص 389",
+          "url": "https://shamela.ws/book/8609/315",
+          "source_text_sha256": "781e1239ab2a6c94b4c3308d745d4b14c8899f086b72850f7eb9e1952853306e",
+          "continuation_pages": [],
+          "context": "٤٥٦١- عروة ابن الزبير ابن العوام ابن خويلد الأسدي أبو عبد الله المدني ثقة فقيه مشهور من الثالثة مات [قبل المائة] سنة أربع وتسعين على الصحيح ومولده في أوائل خلافة عثمان ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة فقيه مشهور",
+              "category": "reliability",
+              "label": "ثقة فقيه مشهور"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 396
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "muhammad-ibn-ishaq",
+      "name": "محمد بن إسحاق بن يسار",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 393,
+          "entry_number": 5725,
+          "locator": "ص 467",
+          "url": "https://shamela.ws/book/8609/393",
+          "source_text_sha256": "84fcaba6331b4344fa1563097ea338e71de443e19343d44f3c684419caadc04c",
+          "continuation_pages": [],
+          "context": "٥٧٢٥- محمد ابن إسحاق ابن يسار أبو بكر المطلبي مولاهم المدني نزيل العراق إمام المغازي صدوق يدلس ورمي بالتشيع والقدر من صغار الخامسة مات سنة خمسين ومائة ويقال بعدها خت م ٤",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "صدوق يدلس ورمي بالتشيع والقدر",
+              "category": "reliability",
+              "label": "التدليس ووصف التشيع والقدر",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": true,
+          "printedPage": {
+            "file": "part-01",
+            "page": 474
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "muhammad-ibn-jafar-ibn-al-zubayr",
+      "name": "محمد بن جعفر بن الزبير",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 397,
+          "entry_number": 5782,
+          "locator": "ص 471",
+          "url": "https://shamela.ws/book/8609/397",
+          "source_text_sha256": "e71151adede34564976b3447faaa6f81ff113b101d3aacb626aa5af318135ef1",
+          "continuation_pages": [],
+          "context": "٥٧٨٢- محمد ابن جعفر ابن الزبير ابن العوام الأسدي المدني ثقة من السادسة مات سنة بضع عشرة ومائة ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة",
+              "category": "reliability",
+              "label": "ثقة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 478
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "yunus-ibn-abd-al-ala",
+      "name": "يونس بن عبد الأعلى",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 539,
+          "entry_number": 7907,
+          "locator": "ص 613",
+          "url": "https://shamela.ws/book/8609/539",
+          "source_text_sha256": "c1f4914e1a5f0c26c7197bc6473796dd9f1f23b88d16818191fcb579712d1ab8",
+          "continuation_pages": [],
+          "context": "٧٩٠٧- يونس ابن عبد الأعلى ابن ميسرة الصدفي أبو موسى المصري ثقة من صغار العاشرة مات سنة أربع وستين وله ست وتسعون سنة م س ق",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة",
+              "category": "reliability",
+              "label": "ثقة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 620
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "al-rabi-ibn-sulayman",
+      "name": "الربيع بن سليمان المرادي",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 132,
+          "entry_number": 1894,
+          "locator": "ص 206",
+          "url": "https://shamela.ws/book/8609/132",
+          "source_text_sha256": "8fead18ad9412e184860bd886efc67cd81d45c10309f20ec7c31a6659321273b",
+          "continuation_pages": [],
+          "context": "١٨٩٤- الربيع ابن سليمان ابن عبد الجبار المرادي أبو محمد المصري المؤذن صاحب الشافعي ثقة من الحادية عشرة مات سنة سبعين وله ست وتسعون سنة ٤",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "صاحب الشافعي ثقة",
+              "category": "reliability",
+              "label": "صاحب الشافعي ثقة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 213
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "al-shafii",
+      "name": "محمد بن إدريس الشافعي",
+      "aliases": [],
+      "categories": [
+        "identity"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 393,
+          "entry_number": 5717,
+          "locator": "ص 467",
+          "url": "https://shamela.ws/book/8609/393",
+          "source_text_sha256": "84fcaba6331b4344fa1563097ea338e71de443e19343d44f3c684419caadc04c",
+          "continuation_pages": [],
+          "context": "٥٧١٧- محمد ابن إدريس ابن العباس ابن عثمان ابن شافع ابن السائب ابن عبيد ابن عبد يزيد ابن هاشم ابن المطلب المطلبي أبو عبد الله الشافعي المكي نزيل مصر رأس الطبقة التاسعة وهو المجدد لأمر الدين على رأس المائتين مات سنة أربع ومائتين وله أربع وخمسون سنة خت ٤",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "وهو المجدد لأمر الدين على رأس المائتين",
+              "category": "identity",
+              "label": "وهو المجدد لأمر الدين على رأس المائتين"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 474
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "musa-ibn-ismail",
+      "name": "موسى بن إسماعيل التبوذكي",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 475,
+          "entry_number": 6943,
+          "locator": "ص 549",
+          "url": "https://shamela.ws/book/8609/475",
+          "source_text_sha256": "5c40f0c6a5f6dc0334c8d36729464b37ee8c7c59dafa427f717c4795d0074956",
+          "continuation_pages": [],
+          "context": "٦٩٤٣- موسى ابن إسماعيل المنقري بكسر الميم وسكون النون وفتح القاف أبو سلمة التبوذكي بفتح المثناة وضم الموحدة وسكون الواو وفتح المعجمة مشهور بكنيته وباسمه ثقة ثبت من صغار التاسعة ولا التفات إلى قول ابن خراش تكلم الناس فيه مات سنة ثلاث وعشرين ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة ثبت",
+              "category": "reliability",
+              "label": "ثقة ثبت"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 556
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "hazm-ibn-abi-hazm",
+      "name": "حزم بن أبي حزم القطعي",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 83,
+          "entry_number": 1190,
+          "locator": "ص 157",
+          "url": "https://shamela.ws/book/8609/83",
+          "source_text_sha256": "d18954d3b1f8fa14978637afb3c6c11876d99c8dc9bd7faf96df32cfae10403c",
+          "continuation_pages": [],
+          "context": "١١٩٠- حَزْم بسكون الزاي ابن أبي حزم القطعي بضم القاف وفتح الطاء أبو عبد الله البصري صدوق يهم من السابعة مات سنة خمس وسبعين خ",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "صدوق يهم",
+              "category": "reliability",
+              "label": "صدوق يهم، عند ابن حجر",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 164
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "muslim-ibn-mikhraq",
+      "name": "مسلم بن مخراق العبدي",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 456,
+          "entry_number": 6643,
+          "locator": "ص 530",
+          "url": "https://shamela.ws/book/8609/456",
+          "source_text_sha256": "471035a9a6132d6a1c23260e4934a7dd44fe7c342144661b4886f2db4821d3f3",
+          "continuation_pages": [],
+          "context": "٦٦٤٣- مسلم ابن مخراق العبدي القري بضم القاف وتشديد الراء [والد سوادة] البصري يكنى أبا الأسود [ويقال: اسمه عبد الله بن مخراق] ويقال أبو الأسود آخر غيره صدوق من الرابعة م د س",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "صدوق",
+              "category": "reliability",
+              "label": "صدوق"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 537
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "amr-ibn-ali-al-fallas",
+      "name": "عمرو بن علي الفلاس",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 350,
+          "entry_number": 5081,
+          "locator": "ص 424",
+          "url": "https://shamela.ws/book/8609/350",
+          "source_text_sha256": "ca2047ccdd978956304de18e5634a3fdc5063d8551369244651ab2d9429ce2eb",
+          "continuation_pages": [],
+          "context": "٥٠٨١- عمرو ابن علي ابن بحر ابن كنيز بنون وزاي أبو حفص الفلاس الصيرفي الباهلي البصري ثقة حافظ من العاشرة مات سنة تسع وأربعين ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة حافظ",
+              "category": "reliability",
+              "label": "ثقة حافظ"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 431
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "sufyan-al-thawri",
+      "name": "سفيان الثوري",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 170,
+          "entry_number": 2445,
+          "locator": "ص 244",
+          "url": "https://shamela.ws/book/8609/170",
+          "source_text_sha256": "7876fd0a987cc964c199960fe9a7bd768fc901c9b6b46b93c152ef1eb40dc528",
+          "continuation_pages": [],
+          "context": "٢٤٤٥- سفيان ابن سعيد ابن مسروق الثوري أبو عبد الله الكوفي ثقة حافظ فقيه عابد إمام حجة من رؤوس الطبقة السابعة وكان ربما دلس مات سنة إحدى وستين وله أربع وستون ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "وكان ربما دلس",
+              "category": "reliability",
+              "label": "ذكر ابن حجر أنه ربما دلّس",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": true,
+          "printedPage": {
+            "file": "part-01",
+            "page": 251
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "habib-ibn-abi-thabit",
+      "name": "حبيب بن أبي ثابت",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 76,
+          "entry_number": 1084,
+          "locator": "ص 150",
+          "url": "https://shamela.ws/book/8609/76",
+          "source_text_sha256": "50abcaffa890eb4481bc0fb7d7e8e6375aa07987636de6a920ddffbd06c17e65",
+          "continuation_pages": [],
+          "context": "١٠٨٤- حبيب ابن أبي ثابت قيس ويقال هند ابن دينار الأسدي مولاهم أبو يحيى الكوفي ثقة فقيه جليل وكان كثير الإرسال والتدليس من الثالثة مات سنة تسع عشرة ومائة ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة فقيه جليل وكان كثير الإرسال والتدليس",
+              "category": "reliability",
+              "label": "كثرة الإرسال والتدليس",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 157
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "said-ibn-jubayr",
+      "name": "سعيد بن جبير",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 160,
+          "entry_number": 2278,
+          "locator": "ص 234",
+          "url": "https://shamela.ws/book/8609/160",
+          "source_text_sha256": "0fdd7a7aa72a5b0e0e51388213732f48f50896187ef2319e11a05dd9a15cf966",
+          "continuation_pages": [],
+          "context": "٢٢٧٨- سعيد ابن جبير الأسدي مولاهم الكوفي ثقة ثبت فقيه من الثالثة وروايته عن عائشة وأبي موسى ونحوهما مرسلة قتل بين يدي الحجاج [دون المائة] سنة خمس وتسعين ولم يكمل الخمسين ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة ثبت فقيه",
+              "category": "reliability",
+              "label": "ثقة ثبت فقيه"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 241
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "umar-ibn-al-khattab",
+      "name": "عمر بن الخطاب",
+      "aliases": [],
+      "categories": [
+        "identity"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 338,
+          "entry_number": 4888,
+          "locator": "ص 412",
+          "url": "https://shamela.ws/book/8609/338",
+          "source_text_sha256": "0909e2470593dac822a7e699e98e338b2d2456cd972c46a34364a85687c35112",
+          "continuation_pages": [],
+          "context": "٤٨٨٨- عمر ابن الخطاب ابن نفيل بنون وفاء مصغر ابن عبد العزى ابن رياح بتحتانية ابن عبد الله ابن قرط بضم القاف ابن رزاح براء ثم زاي خفيفة ابن عدي ابن كعب القرشي العدوي [يقال له: الفاروق] أمير المؤمنين مشهور جم المناقب استشهد في ذي الحجة سنة ثلاث وعشرين وولي الخلافة عشر سنين ونصفا ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "أمير المؤمنين مشهور جم المناقب",
+              "category": "identity",
+              "label": "أمير المؤمنين مشهور جم المناقب"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 419
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "ibrahim-ibn-musa-al-razi",
+      "name": "إبراهيم بن موسى التميمي الرازي",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 20,
+          "entry_number": 259,
+          "locator": "ص 94",
+          "url": "https://shamela.ws/book/8609/20",
+          "source_text_sha256": "7e0b3a0ec2127210b9f7cb0b382c6e107686eda063772ecda81eaf3f15b8e835",
+          "continuation_pages": [],
+          "context": "٢٥٩- إبراهيم ابن موسى ابن يزيد التميمي أبو إسحاق الفراء الرازي يلقب الصغير ثقة حافظ من العاشرة مات بعد العشرين ومائتين ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة حافظ",
+              "category": "reliability",
+              "label": "ثقة حافظ"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 101
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "abd-al-wahhab-al-thaqafi",
+      "name": "عبد الوهاب بن عبد المجيد الثقفي",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 294,
+          "entry_number": 4261,
+          "locator": "ص 368",
+          "url": "https://shamela.ws/book/8609/294",
+          "source_text_sha256": "456e8f1688abac22ee8549aeed1eb15de519ed9589842710033ec34218219532",
+          "continuation_pages": [],
+          "context": "٤٢٦١- عبد الوهاب ابن عبد المجيد ابن الصلت الثقفي أبو محمد البصري ثقة تغير قبل موته بثلاث سنين من الثامنة مات سنة أربع وتسعين عن نحو من ثمانين سنة ع",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة تغير قبل موته بثلاث سنين",
+              "category": "reliability",
+              "label": "تغيّر قبل وفاته",
+              "critical": true
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": true,
+          "printedPage": {
+            "file": "part-01",
+            "page": 375
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "muhammad-ibn-amr-ibn-jabala",
+      "name": "محمد بن عمرو بن جبلة",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 425,
+          "entry_number": 6186,
+          "locator": "ص 499",
+          "url": "https://shamela.ws/book/8609/425",
+          "source_text_sha256": "81086f642a33750a2ebdbdd90e1df2a2f76c85aafe62968494dd26e52176ba0a",
+          "continuation_pages": [],
+          "context": "٦١٨٦- محمد ابن عمرو ابن عباد ابن جبلة ابن أبي رواد العتكي بفتح المهملة والمثناة [وقد ينسب إلى جد أبيه] أبو جعفر البصري صدوق من الحادية عشرة مات سنة أربع وثلاثين م د",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "صدوق",
+              "category": "reliability",
+              "label": "صدوق"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 506
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "uqba-ibn-mukram",
+      "name": "عقبة بن مكرم العمي",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 321,
+          "entry_number": 4651,
+          "locator": "ص 395",
+          "url": "https://shamela.ws/book/8609/321",
+          "source_text_sha256": "339eb4fbdfcbf0c25a50be7d89db35720bf65976bd22fcc768520636dbcefdc3",
+          "continuation_pages": [],
+          "context": "٤٦٥١- عقبة ابن مكرم بضم الميم وسكون الكاف وفتح الراء العمي بفتح المهملة وتشديد الميم أبو عبد الملك البصري ثقة من الحادية عشرة مات في حدود الخمسين م د ت ق",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة",
+              "category": "reliability",
+              "label": "ثقة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 402
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "abu-bakr-ibn-nafi",
+      "name": "محمد بن أحمد بن نافع، أبو بكر",
+      "aliases": [],
+      "categories": [
+        "reliability"
+      ],
+      "evidence": [
+        {
+          "book_id": 8609,
+          "page_id": 393,
+          "entry_number": 5716,
+          "locator": "ص 467",
+          "url": "https://shamela.ws/book/8609/393",
+          "source_text_sha256": "84fcaba6331b4344fa1563097ea338e71de443e19343d44f3c684419caadc04c",
+          "continuation_pages": [],
+          "context": "٥٧١٦- محمد ابن أحمد ابن نافع العبدي [وقد ينسب إلى جده] أبو بكر البصري مشهور بكنيته صدوق من صغار العاشرة مات بعد الأربعين م ت س",
+          "findings": [
+            {
+              "critic": "ابن حجر",
+              "quote": "صدوق",
+              "category": "reliability",
+              "label": "صدوق"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-01",
+            "page": 474
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": []
+    },
+    {
+      "slug": "talq-ibn-khushaf",
+      "name": "طلق بن خشاف",
+      "aliases": [],
+      "categories": [
+        "identity"
+      ],
+      "evidence": [
+        {
+          "book_id": 2170,
+          "page_id": 2074,
+          "entry_number": 2156,
+          "locator": "4/ 490",
+          "url": "https://shamela.ws/book/2170/2074",
+          "source_text_sha256": "1e9d9513cc35286ef4f81ca6c598c1c3d216a367a2d6f395ec246e6dfa7823bf",
+          "continuation_pages": [],
+          "context": "٢١٥٦ - طلق بن خشاف (٤) بن (٥) بكر بن وائل من بني قيس بن ثعلبة روى عن عثمان وعائشة روى عنه أبو سوادة مسلم سمعت أبي يقول ذلك.",
+          "findings": [
+            {
+              "critic": "أبو حاتم، من رواية ابنه",
+              "quote": "روى عن عثمان وعائشة",
+              "category": "identity",
+              "label": "روى عن عثمان وعائشة"
+            }
+          ],
+          "verification": "electronic_text_checked",
+          "scan_compared": false,
+          "printedPage": {
+            "file": "part-04",
+            "page": 503
+          }
+        }
+      ],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": [
+        "ذكره ابن أبي حاتم في «الجرح والتعديل» فيمن روى عن عثمان وعائشة. وذكر محقق «أخبار المدينة» أن ظاهر عبارة البخاري تدل على صحبته."
+      ],
+      "caseLinks": [
+        {
+          "label": "حاشية محقق أخبار المدينة في ترجمة طلق",
+          "href": "/cases/ali-and-killers#evidence-841"
+        }
+      ]
+    },
+    {
+      "slug": "abd-al-rahman-ibn-uwaym",
+      "name": "عبد الرحمن بن عويم بن ساعدة",
+      "aliases": [],
+      "categories": [],
+      "evidence": [],
+      "scholarly_verdict": null,
+      "hadith_route_identity_linked": true,
+      "caseNotes": [
+        "قال ابن سعد في «الطبقات الكبرى» (5/ 78) «وكان ثقة قليل الحديث». وفي رواية البيهقي أخبره بالخبر رجال من قومه من أصحاب النبي ﷺ، وورد ذكرهم من غير تسمية."
+      ]
+    }
+  ]
+}

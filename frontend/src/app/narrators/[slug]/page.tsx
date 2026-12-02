@@ -3,9 +3,12 @@ import libraryEvidence from "@/content/narrator-library-evidence.json";
 import { proofHref } from "@/lib/evidence-links";
 import { getMediaCatalogue } from "@/lib/media-catalogue";
 import { ProofLink } from "@/components/proof-link";
+import { HighlightedScan } from "@/components/highlighted-scan";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { narrators,referenceBooks,groupedFindings,narratorEvidenceHref } from "@/lib/rijal";
+import { narrators,referenceBooks,groupedFindings,narratorEvidenceHref,affiliationCategories } from "@/lib/rijal";
+import { casesForNarrator } from "@/lib/case-studies";
+import { cases } from "@/lib/research";
 import { PageHeading } from "@/components/research-ui";
 export const dynamic="force-dynamic";
 type Params={params:Promise<{slug:string}>};
@@ -16,24 +19,43 @@ export default async function NarratorPage({params}:Params){
  const catalogue=attachments.length?await getMediaCatalogue():{};
  const documents=await Promise.all(attachments.map(async item=>({...item,href:await proofHref(item.id),title:catalogue[String(item.id)]?.title||"وثيقة من المكتبة"})));
  const linkedDocuments=documents.filter((item,index,all)=>item.href&&all.findIndex(other=>other.href===item.href)===index);
- const critical=person.evidence.flatMap(e=>e.findings.flatMap((finding,index)=>finding.critical?[{e,finding,index}]:[]));
+ const mentionedIn=casesForNarrator(slug);
+ const critical=person.evidence.flatMap(e=>e.findings.flatMap((finding,index)=>
+  finding.critical||(mentionedIn.length&&affiliationCategories.has(finding.category))?[{e,finding,index}]:[]));
+ const contextLinks=person.caseLinks?.length?<ul className="case-citations">{person.caseLinks.map(source=><li key={source.href}><Link className="text-link" href={source.href}>{source.label} ←</Link></li>)}</ul>:null;
  return <><div className="breadcrumb"><Link href="/narrators">الرواة وأقوال النقاد</Link><span>/</span><span>{person.name}</span></div>
  <PageHeading eyebrow="ترجمة موثقة بالنقول" title={person.name} description="أقوال منسوبة إلى نقادها، مع نصها وموضعها وسياقها. النقول المعروضة لا تمثل استقصاءً لجميع المصادر أو حكماً مستقلاً من الموسوعة." />
  {critical.length>0&&<section id="critical-findings" className="article-section narrator-scrutiny" aria-labelledby="critical-title">
- <h2 id="critical-title">أقوال النقاد في ضبط الراوي</h2>
+ <h2 id="critical-title">الأقوال التي نُبّه إليها في الإسناد</h2>
+ {person.caseDocuments?.map(document=>(
+   <article className="narrator-finding" id={document.id} key={document.id}>
+     <h3>{document.critic} · {document.title} · {document.locator}</h3>
+     <blockquote><p><mark>{document.quote}</mark></p></blockquote>
+     <a className="button button-dark" href={document.pdf} target="_blank" rel="noopener">افتح صفحة {document.title} بصيغة PDF ↗</a>
+     <p className="small">{document.note}</p>
+     <details className="quote-context">
+       <summary>عاين العبارة مظللة في صورة الصفحة</summary>
+       <HighlightedScan src={document.image} width={document.width} height={document.height}
+         rectangles={document.rectangles} alt={`${document.title}، ${document.locator}، موضع قول ${document.critic}`} />
+     </details>
+   </article>
+ ))}
  {critical.map(({e,finding,index})=><div key={narratorEvidenceHref(person,e,index)} className="narrator-finding">
  <h3>{finding.critic}</h3>
  <blockquote><p><mark>{finding.quote}</mark></p></blockquote>
  <Link className="text-link" href={narratorEvidenceHref(person,e,index)}>اقرأ الموضع المظلل من {referenceBooks.find(book=>book.id===e.book_id)?.title} — {e.locator} ←</Link>
  </div>)}
  {person.caseNotes?.map(note=><p key={note}>{note.split(/(«[^»]+»)/u).map((part,index)=>index%2===1?<mark key={index}>{part}</mark>:part)}</p>)}
- {person.caseLinks?.length ? <ul className="case-citations">{person.caseLinks.map(source=><li key={source.href}><Link className="text-link" href={source.href}>{source.label} ←</Link></li>)}</ul> : null}
- <Link className="text-link" href="/cases/adult-nursing#texts">موضع الراوي في قضية رضاع الكبير ←</Link>
+ {contextLinks}
  </section>}
- {critical.length===0&&person.caseNotes&&<section className="article-section">
- <h2>موضع الراوي في قضية رضاع الكبير</h2>
+ {critical.length===0&&person.caseNotes?.length ? <section className="article-section">
+ <h2>سياق الرواية</h2>
  {person.caseNotes.map(note=><p key={note}>{note}</p>)}
- <Link className="text-link" href="/cases/adult-nursing#texts">اقرأ الإسناد في القضية ←</Link>
+ {contextLinks}
+ </section> : null}
+ {mentionedIn.length>0&&<section className="article-section">
+ <h2>الأسانيد التي ورد فيها الراوي</h2>
+ <ul className="case-citations">{mentionedIn.map(caseSlug=><li key={caseSlug}><Link className="text-link" href={`/cases/${caseSlug}#texts`}>{cases.find(item=>item.slug===caseSlug)?.title ?? caseSlug} ←</Link></li>)}</ul>
  </section>}
  <section className="article-section"><h2>الأوصاف المفهرسة</h2><p><strong>في التشيع:</strong> <NarratorFindingLinks person={person} affiliation={true}/></p><p><strong>في النقد والتوثيق:</strong> <NarratorFindingLinks person={person} affiliation={false}/></p><p className="small muted">يبقى كل لفظ منسوباً إلى قائله؛ لا يجمع الفهرس الأقوال في درجة رقمية. هوية الراوي في أي إسناد تحتاج مقابلة مستقلة قبل تطبيق الحكم على الطريق.</p></section>
  {person.evidence.map(e=>{const book=referenceBooks.find(b=>b.id===e.book_id)!;return <section className="article-section" key={`${e.book_id}-${e.page_id}`} data-narrator-source={`${e.book_id}/${e.page_id}`}>
