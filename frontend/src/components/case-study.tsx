@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { evidenceAnchor, type Passage, type Study } from "@/lib/case-studies";
 import { getArchive } from "@/lib/archive";
 import { proofHref } from "@/lib/evidence-links";
@@ -79,6 +80,25 @@ export async function CaseStudyEvidence({ study }: { study: Study }) {
         <section className="case-argument" key={section.title}>
           <h3>{section.title}</h3>
           {section.paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+          {section.facsimile && (
+            <figure className="case-evidence" id={section.facsimile.id}>
+              <figcaption>
+                <h4>{section.facsimile.title}</h4>
+                <p>{section.facsimile.attribution}</p>
+              </figcaption>
+              <blockquote>{section.facsimile.excerpt}</blockquote>
+              <div className="case-preview-panel">
+                <Image
+                  src={section.facsimile.image}
+                  alt={`صورة ${section.facsimile.title}`}
+                  width={section.facsimile.width}
+                  height={section.facsimile.height}
+                  unoptimized
+                />
+              </div>
+              <ProofLink href={section.facsimile.pdf} title="الصفحة المصوّرة بصيغة PDF" action="فتح ملف PDF" newTab />
+            </figure>
+          )}
           {section.evidence?.map(evidence => {
             const href = links.get(evidence.id);
             const target = href?.startsWith("/sources/") ? `${href}#media-source-${evidence.id}` : href;

@@ -39,6 +39,16 @@ export type Study = {
     paragraphs: string[];
     evidence?: Evidence[];
     citations?: Citation[];
+    facsimile?: {
+      id: string;
+      title: string;
+      attribution: string;
+      excerpt: string;
+      image: string;
+      width: number;
+      height: number;
+      pdf: string;
+    };
   }[];
 };
 
