@@ -4,7 +4,8 @@ import { usePathname } from "next/navigation";
 import { BookOpen, Menu, X } from "lucide-react";
 import { useState } from "react";
 const links = [
-  ["/topics", "القضايا والأدلة"],
+  ["/cases", "القضايا والأدلة"],
+  ["/topics", "المحاور"],
   ["/library", "المكتبة"],
   ["/narrators", "الرواة"],
   ["/methodology", "المنهج"],
@@ -44,8 +45,7 @@ export default function SiteHeader() {
               key={href}
               href={href}
               aria-current={
-                pathname.startsWith(href) ||
-                (href === "/topics" && pathname.startsWith("/cases"))
+                pathname === href || pathname.startsWith(`${href}/`)
                   ? "page"
                   : undefined
               }
