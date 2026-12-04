@@ -11106,6 +11106,43 @@
           "normalizedTextHash": "d2dfdfec18f48e7dcaefc0c3c349ee340c13da0b0639cc9bbd19df059a126406"
         }
       ]
+    },
+    "ali-physical-description": {
+      "terms": [
+        "صفة علي",
+        "أوصاف علي",
+        "حلية علي",
+        "عريض اللحية",
+        "دحداح"
+      ],
+      "requiredTerms": [
+        "علي"
+      ],
+      "postCount": 3,
+      "distinctTextCount": 2,
+      "posts": [
+        {
+          "id": 454,
+          "matchedTerms": [
+            "صفة علي"
+          ],
+          "normalizedTextHash": "d83bcb9ddababddd4c7d1a781fdac74eaf46d26a9a9e09a5eb9e6b684aa85522"
+        },
+        {
+          "id": 2004,
+          "matchedTerms": [
+            "صفة علي"
+          ],
+          "normalizedTextHash": "2a9657c8c33c45451bfda6a15784d16695b983b43d25ded6352bb0e1f1051360"
+        },
+        {
+          "id": 2208,
+          "matchedTerms": [
+            "صفة علي"
+          ],
+          "normalizedTextHash": "2a9657c8c33c45451bfda6a15784d16695b983b43d25ded6352bb0e1f1051360"
+        }
+      ]
     }
   }
 }
