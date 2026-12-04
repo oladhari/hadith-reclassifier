@@ -48,6 +48,7 @@ export type Study = {
       width: number;
       height: number;
       pdf: string;
+      highlights?: EvidenceHighlight[];
     };
   }[];
 };

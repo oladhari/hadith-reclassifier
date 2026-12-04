@@ -3019,7 +3019,15 @@
           "image": "/evidence/cases/waqat-siffin-harun-p233.webp",
           "width": 1164,
           "height": 1665,
-          "pdf": "/documents/waqat-siffin-harun-p233.pdf"
+          "pdf": "/documents/waqat-siffin-harun-p233.pdf",
+          "highlights": [
+            {
+              "left": 22.5,
+              "top": 16.7,
+              "width": 72.2,
+              "height": 25.9
+            }
+          ]
         }
       },
       {

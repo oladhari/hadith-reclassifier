@@ -87,7 +87,7 @@ export async function CaseStudyEvidence({ study }: { study: Study }) {
                 <p>{section.facsimile.attribution}</p>
               </figcaption>
               <blockquote>{section.facsimile.excerpt}</blockquote>
-              <div className="case-preview-panel">
+              <div className="case-preview-panel case-highlight-page">
                 <Image
                   src={section.facsimile.image}
                   alt={`صورة ${section.facsimile.title}`}
@@ -95,6 +95,14 @@ export async function CaseStudyEvidence({ study }: { study: Study }) {
                   height={section.facsimile.height}
                   unoptimized
                 />
+                {section.facsimile.highlights?.map(({ left, top, width, height }) => (
+                  <span
+                    key={`${left}-${top}`}
+                    className="case-highlight"
+                    aria-hidden="true"
+                    style={{ left: `${left}%`, top: `${top}%`, width: `${width}%`, height: `${height}%` }}
+                  />
+                ))}
               </div>
               <ProofLink href={section.facsimile.pdf} title="الصفحة المصوّرة بصيغة PDF" action="فتح ملف PDF" newTab />
             </figure>
