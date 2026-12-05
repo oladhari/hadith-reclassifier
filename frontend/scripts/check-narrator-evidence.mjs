@@ -65,6 +65,9 @@ for(const person of [...adultNursing.entries,...caseNarrators.entries].filter(pe
   assert.ok(profile.includes(`<mark>${escape(document.quote)}</mark>`));
   assert.ok(profile.includes(`href="${escape(document.pdf)}"`));
   assert.ok(profile.includes(`src="${document.image}"`));
+  const selected=await html('/narrators/'+person.slug+'?witness='+document.id);
+  const card=selected.split(`id="${document.id}"`)[1]?.split('</article>')[0];
+  assert.ok(card?.includes('<details class="quote-context" open=""'),document.id+' selected scan opens');
   for(const r of document.rectangles){
    assert.ok(r.x>=0&&r.y>=0&&r.width>0&&r.height>0&&r.x+r.width<=100&&r.y+r.height<=100,document.id);
   }

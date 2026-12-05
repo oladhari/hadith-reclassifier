@@ -45,3 +45,6 @@ export function groupedFindings(evidence:Evidence){
 export function narratorEvidenceHref(person:Narrator,evidence:Evidence,index=0){
  return `/narrators/${person.slug}/evidence/${evidence.book_id}-${evidence.page_id}?quote=${index}`;
 }
+export function narratorDocumentHref(person:Narrator,documentId:string){
+ return `/narrators/${person.slug}?witness=${documentId}#${documentId}`;
+}

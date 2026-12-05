@@ -43,8 +43,10 @@ function findingPages(person: (typeof narrators)[number], evidence: (typeof narr
 
 type Params={params:Promise<{slug:string}>};
 export async function generateMetadata({params}:Params){const {slug}=await params;return {title:narrators.find(n=>n.slug===slug)?.name||"الترجمة غير موجودة"};}
-export default async function NarratorPage({params}:Params){
+export default async function NarratorPage({params,searchParams}:Params & {searchParams:Promise<{witness?:string}>}){
  const {slug}=await params;const person=narrators.find(n=>n.slug===slug);if(!person)notFound();
+ const {witness}=await searchParams;
+ const selectedDocument=person.caseDocuments?.find(document=>document.id===witness);
  const attachments=(libraryEvidence as Record<string,{id:number;note:string;visual_checked:boolean}[]>)[slug]||[];
  const catalogue=attachments.length?await getMediaCatalogue():{};
  const documents=await Promise.all(attachments.map(async item=>({...item,href:await proofHref(item.id),title:catalogue[String(item.id)]?.title||"وثيقة من المكتبة"})));
@@ -60,7 +62,7 @@ export default async function NarratorPage({params}:Params){
  <h2 id="critical-title">{critical.length ? "الأقوال التي نُبّه إليها في الإسناد" : "أقوال النقاد وشواهدها"}</h2>
  {person.caseDocuments?.map(document=>(
    <NarratorQuoteCard key={document.id} id={document.id} critic={document.critic} title={document.title}
-     locator={document.locator} quote={document.quote} note={document.note} previewOpen={document.previewOpen} pages={[{
+     locator={document.locator} quote={document.quote} note={document.note} previewOpen={selectedDocument ? selectedDocument.id===document.id : document.previewOpen} pages={[{
        pdf: document.pdf, locator: document.locator,
        scan: {
          src: document.image, width: document.width, height: document.height, rectangles: document.rectangles,
