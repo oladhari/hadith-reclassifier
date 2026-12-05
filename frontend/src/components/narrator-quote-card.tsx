@@ -7,7 +7,7 @@ type QuotePage = {
   scan?: ComponentProps<typeof HighlightedScan>;
 };
 
-export function NarratorQuoteCard({ id, critic, title, locator, quote, pages, note, children }: {
+export function NarratorQuoteCard({ id, critic, title, locator, quote, pages, note, previewOpen, children }: {
   id?: string;
   critic: string;
   title: string;
@@ -15,6 +15,7 @@ export function NarratorQuoteCard({ id, critic, title, locator, quote, pages, no
   quote: string;
   pages: QuotePage[];
   note?: string;
+  previewOpen?: boolean;
   children?: ReactNode;
 }) {
   return (
@@ -28,7 +29,7 @@ export function NarratorQuoteCard({ id, critic, title, locator, quote, pages, no
           </a>
           {note && <p className="small">{note}</p>}
           {page.scan && (
-            <details className="quote-context">
+            <details className="quote-context" open={previewOpen}>
               <summary>عاين العبارة مظللة في صورة الصفحة{pages.length > 1 ? ` (${page.locator})` : ""}</summary>
               <HighlightedScan {...page.scan} />
             </details>

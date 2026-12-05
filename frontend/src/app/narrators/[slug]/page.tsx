@@ -34,14 +34,15 @@ export default async function NarratorPage({params}:Params){
  const mentionedIn=casesForNarrator(slug);
  const critical=person.evidence.flatMap(e=>e.findings.flatMap((finding,index)=>
   finding.critical||(mentionedIn.length&&affiliationCategories.has(finding.category))?[{e,finding,index}]:[]));
+ const hasCriticalSection = critical.length > 0 || Boolean(person.caseDocuments?.length);
  const contextLinks=person.caseLinks?.length?<ul className="case-citations">{person.caseLinks.map(source=><li key={source.href}><Link className="text-link" href={source.href}>{source.label} ←</Link></li>)}</ul>:null;
  return <><div className="breadcrumb"><Link href="/narrators">الرواة وأقوال النقاد</Link><span>/</span><span>{person.name}</span></div>
  <PageHeading eyebrow="ترجمة موثقة بالنقول" title={person.name} description="أقوال منسوبة إلى نقادها، مع نصها وموضعها وسياقها. النقول المعروضة لا تمثل استقصاءً لجميع المصادر أو حكماً مستقلاً من الموسوعة." />
- {critical.length>0&&<section id="critical-findings" className="article-section narrator-scrutiny" aria-labelledby="critical-title">
- <h2 id="critical-title">الأقوال التي نُبّه إليها في الإسناد</h2>
+ {hasCriticalSection&&<section id="critical-findings" className="article-section narrator-scrutiny" aria-labelledby="critical-title">
+ <h2 id="critical-title">{critical.length ? "الأقوال التي نُبّه إليها في الإسناد" : "أقوال النقاد وشواهدها"}</h2>
  {person.caseDocuments?.map(document=>(
    <NarratorQuoteCard key={document.id} id={document.id} critic={document.critic} title={document.title}
-     locator={document.locator} quote={document.quote} note={document.note} pages={[{
+     locator={document.locator} quote={document.quote} note={document.note} previewOpen={document.previewOpen} pages={[{
        pdf: document.pdf, locator: document.locator,
        scan: {
          src: document.image, width: document.width, height: document.height, rectangles: document.rectangles,
@@ -73,7 +74,7 @@ export default async function NarratorPage({params}:Params){
  {person.caseNotes?.map(note=><p key={note}>{note.split(/(«[^»]+»)/u).map((part,index)=>index%2===1?<mark key={index}>{part}</mark>:part)}</p>)}
  {contextLinks}
  </section>}
- {critical.length===0&&person.caseNotes?.length ? <section className="article-section">
+ {!hasCriticalSection&&person.caseNotes?.length ? <section className="article-section">
  <h2>سياق الرواية</h2>
  {person.caseNotes.map(note=><p key={note}>{note}</p>)}
  {contextLinks}

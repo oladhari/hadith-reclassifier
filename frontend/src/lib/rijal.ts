@@ -27,6 +27,7 @@ export type Narrator=Omit<DirectoryNarrator, "evidence"> & {
    width: number;
    height: number;
    rectangles: ScanRectangle[];
+   previewOpen?: boolean;
  }[];
 };
 export const narrators:Narrator[]=[...data.entries,...adultNursing.entries,...caseNarrators.entries];
