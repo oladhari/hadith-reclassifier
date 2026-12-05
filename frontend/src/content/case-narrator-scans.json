@@ -892,5 +892,2001 @@
       "verification": "page_location_checked",
       "quote_sha256": "e234e699593752c7320a44bd6a140393d3611fa00d6febbfe988e919597958ca"
     }
+  ],
+  "abd-al-quddus-ibn-al-hajjaj/8609-286/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 367,
+      "printed_locator": "ص 360",
+      "image": "/evidence/narrators/c1bf84338c71c93f-367.webp",
+      "width": 1421,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "2706cd3c6cdd4953b454abbe473c2e234e2e1139c54cce3f684240e1ecb798cf",
+      "rectangles": [
+        {
+          "x": 30.753,
+          "y": 64.25,
+          "width": 3.8705,
+          "height": 1.5
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/286",
+      "verification": "page_location_checked",
+      "quote_sha256": "1f9bb38320cd4f835e9ddfc7a5c660bc018b9b3ce9613e2f34a84cc468eae6d6"
+    }
+  ],
+  "al-walid-ibn-sulayman/8609-508/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 589,
+      "printed_locator": "ص 582",
+      "image": "/evidence/narrators/c1bf84338c71c93f-589.webp",
+      "width": 1423,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "d6cd4c3f59d5d25c931f601b95b8cbf6192d67b856e645063bbc4b8e712252bd",
+      "rectangles": [
+        {
+          "x": 3.0218,
+          "y": 33.1,
+          "width": 91.0049,
+          "height": 2.4
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/508",
+      "verification": "page_location_checked",
+      "quote_sha256": "1f9bb38320cd4f835e9ddfc7a5c660bc018b9b3ce9613e2f34a84cc468eae6d6",
+      "entry_highlight": true
+    }
+  ],
+  "rabia-ibn-yazid/8609-134/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 215,
+      "printed_locator": "ص 208",
+      "image": "/evidence/narrators/c1bf84338c71c93f-215.webp",
+      "width": 1414,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "166971fc79e2411e92c6297c1eabc9eaa8f616b5a149592a824c632e8e913584",
+      "rectangles": [
+        {
+          "x": 31.3296,
+          "y": 33.7,
+          "width": 7.4257,
+          "height": 1.75
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/134",
+      "verification": "page_location_checked",
+      "quote_sha256": "1be1b4050c27d6431c78bb100b0014be47bed1675ca6bd0a30980b777dfa0c7e"
+    }
+  ],
+  "abdallah-ibn-amir-al-yahsubi/8609-235/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 316,
+      "printed_locator": "ص 309",
+      "image": "/evidence/narrators/c1bf84338c71c93f-316.webp",
+      "width": 1413,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "b60be2e07863701c39c837889c4112fa9a76ef64862d8665ba02b9dcafacd55e",
+      "rectangles": [
+        {
+          "x": 2.9724,
+          "y": 25.0,
+          "width": 91.012,
+          "height": 6.75
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/235",
+      "verification": "page_location_checked",
+      "quote_sha256": "1f9bb38320cd4f835e9ddfc7a5c660bc018b9b3ce9613e2f34a84cc468eae6d6",
+      "entry_highlight": true
+    }
+  ],
+  "al-numan-ibn-bashir/8609-489/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 570,
+      "printed_locator": "ص 563",
+      "image": "/evidence/narrators/c1bf84338c71c93f-570.webp",
+      "width": 1420,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "cf4a175a364c38734b082741a0b1ddaa17a8d49d6498e85854135aa807c1842f",
+      "rectangles": [
+        {
+          "x": 28.662,
+          "y": 15.95,
+          "width": 12.8873,
+          "height": 2.45
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/489",
+      "verification": "page_location_checked",
+      "quote_sha256": "2d0eca885ed24373853d2281a2eb290b369e298f0d325bcf7f31e852c4ed4668"
+    }
+  ],
+  "muhammad-ibn-bakr-al-bursani/8609-396/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 477,
+      "printed_locator": "ص 470",
+      "image": "/evidence/narrators/c1bf84338c71c93f-477.webp",
+      "width": 1423,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "7df19a71c92cbc6c7df4f1149bb05659a4055b68222eeb1e7f419b854301a004",
+      "rectangles": [
+        {
+          "x": 67.0415,
+          "y": 24.2,
+          "width": 14.6873,
+          "height": 2.1
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/396",
+      "verification": "page_location_checked",
+      "quote_sha256": "78d2e2ebb7972c2bf5b03db034ffbafb54c79fefc3910545ad4ea6b0dc10a243"
+    }
+  ],
+  "ayyub-al-sakhtiyani/8609-43/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 124,
+      "printed_locator": "ص 117",
+      "image": "/evidence/narrators/c1bf84338c71c93f-124.webp",
+      "width": 1418,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "67e41bbb2ddca0daa89c72abcb3e64f4573579b531ee74f0a7189ef847ba5bb7",
+      "rectangles": [
+        {
+          "x": 3.0324,
+          "y": 77.0,
+          "width": 90.9732,
+          "height": 7.25
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/43",
+      "verification": "page_location_checked",
+      "quote_sha256": "8133cafc67a42f6a2fe45ccf386671f56c03348348745d65d487b9d3537b4e2b",
+      "entry_highlight": true
+    }
+  ],
+  "abu-al-ashath-al-sanani/8609-190/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 271,
+      "printed_locator": "ص 264",
+      "image": "/evidence/narrators/c1bf84338c71c93f-271.webp",
+      "width": 1425,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "e494fc96f1c630149b94705ada5252995d3ebb392f1dd58b29b163a7fe027d09",
+      "rectangles": [
+        {
+          "x": 3.0175,
+          "y": 89.0,
+          "width": 91.0175,
+          "height": 5.25
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/190",
+      "verification": "page_location_checked",
+      "quote_sha256": "1f9bb38320cd4f835e9ddfc7a5c660bc018b9b3ce9613e2f34a84cc468eae6d6",
+      "entry_highlight": true
+    }
+  ],
+  "murra-ibn-kab/8609-388/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 469,
+      "printed_locator": "ص 462",
+      "image": "/evidence/narrators/c1bf84338c71c93f-469.webp",
+      "width": 1423,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "269c0b11099aa748e7821c4f4bb205fa93cd5fd4fcc05fa418e7e0c062400f5f",
+      "rectangles": [
+        {
+          "x": 39.7048,
+          "y": 9.05,
+          "width": 7.3085,
+          "height": 2.15
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/388",
+      "verification": "page_location_checked",
+      "quote_sha256": "ae6874200df4b79e149e20c906e17c2d5ec2f647704f8198d5810ad568c0ed72"
+    }
+  ],
+  "abdallah-al-musnadi/8609-247/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 328,
+      "printed_locator": "ص 321",
+      "image": "/evidence/narrators/c1bf84338c71c93f-328.webp",
+      "width": 1419,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "cea1705ce80b0d51132ed1a03ffd66db1acf9e1ebf8715257664085a5b1e0a05",
+      "rectangles": [
+        {
+          "x": 3.0303,
+          "y": 36.15,
+          "width": 90.9796,
+          "height": 4.4
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/247",
+      "verification": "page_location_checked",
+      "quote_sha256": "43f501d37129aa1006112ffda4d0f8839b57cdca0d6946faefcaea41194c336d",
+      "entry_highlight": true
+    }
+  ],
+  "yahya-ibn-adam/8609-513/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 594,
+      "printed_locator": "ص 587",
+      "image": "/evidence/narrators/c1bf84338c71c93f-594.webp",
+      "width": 1420,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "e622edcef1cddc5dbbab2e5e1ea9b205a2630fb9dcd778402e6f50b52577644d",
+      "rectangles": [
+        {
+          "x": 24.0845,
+          "y": 48.55,
+          "width": 12.8873,
+          "height": 2.05
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/513",
+      "verification": "page_location_checked",
+      "quote_sha256": "bc50d82cc5008cdf28ceec57b8f107ffa23b381a4052fc491dc97451e053b41a"
+    }
+  ],
+  "abu-bakr-ibn-ayyash/8609-549/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 631,
+      "printed_locator": "ص 624",
+      "image": "/evidence/narrators/c1bf84338c71c93f-631.webp",
+      "width": 1426,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "ee1f8f7cfe2bdbda73baaed928b007df04844d05b3d8a9f9252d2d2af981d808",
+      "rectangles": [
+        {
+          "x": 3.0154,
+          "y": 24.5,
+          "width": 90.9537,
+          "height": 13.0
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/549",
+      "verification": "page_location_checked",
+      "quote_sha256": "8c2f86b906910c15397d9277bb00a6b85a78e2c0f9d4e4b97ba4d1b12b98a895",
+      "entry_highlight": true
+    }
+  ],
+  "abu-maryam-al-asadi/8609-229/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 310,
+      "printed_locator": "ص 303",
+      "image": "/evidence/narrators/c1bf84338c71c93f-310.webp",
+      "width": 1419,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "9c9b0b70f3957132f9d863260433ba8ea899958993e1e96388d3fef7bbb5c148",
+      "rectangles": [
+        {
+          "x": 46.2297,
+          "y": 83.3,
+          "width": 3.3122,
+          "height": 1.5
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/229",
+      "verification": "page_location_checked",
+      "quote_sha256": "1f9bb38320cd4f835e9ddfc7a5c660bc018b9b3ce9613e2f34a84cc468eae6d6"
+    }
+  ],
+  "ali-ibn-abi-talib/8609-328/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 409,
+      "printed_locator": "ص 402",
+      "image": "/evidence/narrators/c1bf84338c71c93f-409.webp",
+      "width": 1423,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "59111564b62d12898098cb36a97fd5c639e450791daca0ceae6dceeb51037901",
+      "rectangles": [
+        {
+          "x": 3.0218,
+          "y": 65.4,
+          "width": 91.0049,
+          "height": 10.1
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/328",
+      "verification": "page_location_checked",
+      "quote_sha256": "9a0edfecbb7f467c9c215dc76b72cf075f78f3060f6aecf4cdac90fb5d16f242",
+      "entry_highlight": true
+    }
+  ],
+  "ismail-abu-mamar/8609-31/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 112,
+      "printed_locator": "ص 105",
+      "image": "/evidence/narrators/c1bf84338c71c93f-112.webp",
+      "width": 1413,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "27f21e730c0f97400f43482ba15ae844202405358e448534dbd818eabd10798a",
+      "rectangles": [
+        {
+          "x": 14.0835,
+          "y": 56.45,
+          "width": 8.2803,
+          "height": 2.15
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/31",
+      "verification": "page_location_checked",
+      "quote_sha256": "434699f9915d23f10b4492294e590287dcad61fec1ee2c2cb01813bcec63e057"
+    }
+  ],
+  "ibn-ulayya/8609-31/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 112,
+      "printed_locator": "ص 105",
+      "image": "/evidence/narrators/c1bf84338c71c93f-112.webp",
+      "width": 1413,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "27f21e730c0f97400f43482ba15ae844202405358e448534dbd818eabd10798a",
+      "rectangles": [
+        {
+          "x": 13.942,
+          "y": 61.4,
+          "width": 7.9264,
+          "height": 3.2
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/31",
+      "verification": "page_location_checked",
+      "quote_sha256": "43f501d37129aa1006112ffda4d0f8839b57cdca0d6946faefcaea41194c336d"
+    }
+  ],
+  "yunus-ibn-ubayd/8609-539/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 620,
+      "printed_locator": "ص 613",
+      "image": "/evidence/narrators/c1bf84338c71c93f-620.webp",
+      "width": 1422,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "828937e6be6db7e196e4a8952f58dcf7f902aff75087e0069a5a0c93c2a6918d",
+      "rectangles": [
+        {
+          "x": 3.0239,
+          "y": 66.4,
+          "width": 90.9986,
+          "height": 4.7
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/539",
+      "verification": "page_location_checked",
+      "quote_sha256": "c0728a87261fec1f47c5025f5e4276a2586af4408df5a84f5e331686e83642dd",
+      "entry_highlight": true
+    }
+  ],
+  "qays-ibn-abbad/8609-383/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 464,
+      "printed_locator": "ص 457",
+      "image": "/evidence/narrators/c1bf84338c71c93f-464.webp",
+      "width": 1416,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "ee067a1e304c039a57dfaed5040929eaf2b7a5d501583bdb85ef10f13523f51c",
+      "rectangles": [
+        {
+          "x": 58.7571,
+          "y": 59.05,
+          "width": 19.5621,
+          "height": 2.3
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/383",
+      "verification": "page_location_checked",
+      "quote_sha256": "964c787214817a991007cc85c8fe5275a168e4bd112617f49fb68557f50bec16"
+    }
+  ],
+  "israil-ibn-musa/8609-30/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 111,
+      "printed_locator": "ص 104",
+      "image": "/evidence/narrators/c1bf84338c71c93f-111.webp",
+      "width": 1423,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "579cb1303c1b64ccaa34cd11b9ee916dd7d0edbffa814676acbc3bd9bff24568",
+      "rectangles": [
+        {
+          "x": 3.0218,
+          "y": 55.25,
+          "width": 91.0049,
+          "height": 3.15
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/30",
+      "verification": "page_location_checked",
+      "quote_sha256": "1f9bb38320cd4f835e9ddfc7a5c660bc018b9b3ce9613e2f34a84cc468eae6d6",
+      "entry_highlight": true
+    }
+  ],
+  "abu-bakra-al-thaqafi/8609-491/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 572,
+      "printed_locator": "ص 565",
+      "image": "/evidence/narrators/c1bf84338c71c93f-572.webp",
+      "width": 1413,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "a1b2d66a557c15d70549d51887ded47207ea9551bfd7f9731ee455b0bc4bd380",
+      "rectangles": [
+        {
+          "x": 14.2251,
+          "y": 74.45,
+          "width": 18.1883,
+          "height": 2.3
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/491",
+      "verification": "page_location_checked",
+      "quote_sha256": "ce2d27088802857b509fd4373b7a44a0a3ff6e0b96ec05e6e045d6a8da4ce75e"
+    }
+  ],
+  "mahmud-ibn-ghaylan/8609-448/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 529,
+      "printed_locator": "ص 522",
+      "image": "/evidence/narrators/c1bf84338c71c93f-529.webp",
+      "width": 1426,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "5a65a273594a6dac12ef806e2ef683d00a1d01dd192e58aa7811cd5cd42b676e",
+      "rectangles": [
+        {
+          "x": 24.6844,
+          "y": 78.85,
+          "width": 3.2959,
+          "height": 1.55
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/448",
+      "verification": "page_location_checked",
+      "quote_sha256": "1f9bb38320cd4f835e9ddfc7a5c660bc018b9b3ce9613e2f34a84cc468eae6d6"
+    }
+  ],
+  "hujayn-ibn-al-muthanna/8609-80/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 161,
+      "printed_locator": "ص 154",
+      "image": "/evidence/narrators/c1bf84338c71c93f-161.webp",
+      "width": 1424,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "fd4af8048a344f54f85218efb0cf3d646f20f63e3163f3f99d0ad62565a7dcda",
+      "rectangles": [
+        {
+          "x": 70.3652,
+          "y": 42.5,
+          "width": 3.2303,
+          "height": 1.5
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/80",
+      "verification": "page_location_checked",
+      "quote_sha256": "1f9bb38320cd4f835e9ddfc7a5c660bc018b9b3ce9613e2f34a84cc468eae6d6"
+    }
+  ],
+  "ali-al-tanafisi/8609-331/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 412,
+      "printed_locator": "ص 405",
+      "image": "/evidence/narrators/c1bf84338c71c93f-412.webp",
+      "width": 1415,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "0a53a4f4afb7d654be8dd54826424c1852b85cd0f13137e152ace75f14e20bd4",
+      "rectangles": [
+        {
+          "x": 2.9682,
+          "y": 22.95,
+          "width": 91.0247,
+          "height": 4.55
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/331",
+      "verification": "page_location_checked",
+      "quote_sha256": "1be1b4050c27d6431c78bb100b0014be47bed1675ca6bd0a30980b777dfa0c7e",
+      "entry_highlight": true
+    }
+  ],
+  "abu-muawiya-al-darir/8609-401/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 482,
+      "printed_locator": "ص 475",
+      "image": "/evidence/narrators/c1bf84338c71c93f-482.webp",
+      "width": 1420,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "c877f4c16f5f378f12f79ece65c560bc089396e927c7e9a58c7c5514d6a98b70",
+      "rectangles": [
+        {
+          "x": 3.0282,
+          "y": 75.5,
+          "width": 90.9859,
+          "height": 8.25
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/401",
+      "verification": "page_location_checked",
+      "quote_sha256": "c5ea600e3ccb2e6ce51e8fc3cb6e7c8d0ccb4e49068dc75f758a255a931597f3",
+      "entry_highlight": true
+    }
+  ],
+  "yahya-al-qattan/8609-517/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 598,
+      "printed_locator": "ص 591",
+      "image": "/evidence/narrators/c1bf84338c71c93f-598.webp",
+      "width": 1414,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "151eca9adb38dcbc5cdee0083a56e22964f8bf7efe5c326a074e692e909061ee",
+      "rectangles": [
+        {
+          "x": 46.1103,
+          "y": 17.75,
+          "width": 19.9434,
+          "height": 2.2
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/517",
+      "verification": "page_location_checked",
+      "quote_sha256": "3ecae39cef069faf61695a9e65450d1aa60a19053a73610f64f3026a3eb8e104"
+    }
+  ],
+  "ismail-ibn-abi-khalid/8609-33/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 114,
+      "printed_locator": "ص 107",
+      "image": "/evidence/narrators/c1bf84338c71c93f-114.webp",
+      "width": 1422,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "06d6e53a05de446927e2f9b94cbddd2664345d43cb8123baf8edd9f180e6c570",
+      "rectangles": [
+        {
+          "x": 35.443,
+          "y": 22.85,
+          "width": 7.2433,
+          "height": 1.8
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/33",
+      "verification": "page_location_checked",
+      "quote_sha256": "1b61d4fa62ff4703b1c38a7b8085963e7bf5755fc0af8ccf95646e1298d59326"
+    }
+  ],
+  "isam-ibn-qudama/8609-316/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 397,
+      "printed_locator": "ص 390",
+      "image": "/evidence/narrators/c1bf84338c71c93f-397.webp",
+      "width": 1418,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "d1d8891485e05922250c4bb85f825a2d2cd3a7ba39c4e568d5683da5743670bc",
+      "rectangles": [
+        {
+          "x": 3.0324,
+          "y": 89.6,
+          "width": 90.9732,
+          "height": 2.9
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/316",
+      "verification": "page_location_checked",
+      "quote_sha256": "8e10b4964660f1e4b349955db9ca34141edb9e393306ea516787fcbd7dd47908",
+      "entry_highlight": true
+    }
+  ],
+  "ikrima-mawla-ibn-abbas/8609-323/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 404,
+      "printed_locator": "ص 397",
+      "image": "/evidence/narrators/c1bf84338c71c93f-404.webp",
+      "width": 1420,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "c94b52e029389f0d4852256a2315122ab8a99feab004e6acecbf7d80700d7c2b",
+      "rectangles": [
+        {
+          "x": 3.0282,
+          "y": 10.0,
+          "width": 90.9859,
+          "height": 4.95
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/323",
+      "verification": "page_location_checked",
+      "quote_sha256": "3a8db3ef96e281f644fe8702534c9b139a80d5cc082d5c962d99455f470878e7",
+      "entry_highlight": true
+    }
+  ],
+  "abdallah-ibn-abbas/8609-235/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 316,
+      "printed_locator": "ص 309",
+      "image": "/evidence/narrators/c1bf84338c71c93f-316.webp",
+      "width": 1413,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "b60be2e07863701c39c837889c4112fa9a76ef64862d8665ba02b9dcafacd55e",
+      "rectangles": [
+        {
+          "x": 2.9724,
+          "y": 45.65,
+          "width": 91.012,
+          "height": 9.0
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/235",
+      "verification": "page_location_checked",
+      "quote_sha256": "64b4371bdf2eef45bf7cc521e8c4be174e74995e4e2cd2a7fc5770ec8230d9ad",
+      "entry_highlight": true
+    }
+  ],
+  "musaddad-ibn-musarhad/8609-454/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 535,
+      "printed_locator": "ص 528",
+      "image": "/evidence/narrators/c1bf84338c71c93f-535.webp",
+      "width": 1422,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "e48a2f4cbf94fa650bbdbf1d82bade638b63ed79b0677d9fcf2bc5019798aeba",
+      "rectangles": [
+        {
+          "x": 20.9564,
+          "y": 9.25,
+          "width": 7.5246,
+          "height": 3.0
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/454",
+      "verification": "page_location_checked",
+      "quote_sha256": "43f501d37129aa1006112ffda4d0f8839b57cdca0d6946faefcaea41194c336d"
+    }
+  ],
+  "abd-al-aziz-ibn-al-mukhtar/8609-285/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 366,
+      "printed_locator": "ص 359",
+      "image": "/evidence/narrators/c1bf84338c71c93f-366.webp",
+      "width": 1419,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "85ed344d963d280438a1de39f4362f6dd4c9a82b1dfdc730fe835137a9d4e71b",
+      "rectangles": [
+        {
+          "x": 32.2763,
+          "y": 11.0,
+          "width": 3.2417,
+          "height": 1.5
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/285",
+      "verification": "page_location_checked",
+      "quote_sha256": "1f9bb38320cd4f835e9ddfc7a5c660bc018b9b3ce9613e2f34a84cc468eae6d6"
+    }
+  ],
+  "abu-said-al-khudri/8609-158/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 239,
+      "printed_locator": "ص 232",
+      "image": "/evidence/narrators/c1bf84338c71c93f-239.webp",
+      "width": 1424,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "007e15675dbb222670f72c535f191146df3b4fe62acdefe638eb804d935cbd25",
+      "rectangles": [
+        {
+          "x": 21.4888,
+          "y": 33.2,
+          "width": 12.5702,
+          "height": 3.15
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/158",
+      "verification": "page_location_checked",
+      "quote_sha256": "034850661609ec4e91f2cdb2ba0d9735ec228d9154a492c45e8efa61aeee0168"
+    }
+  ],
+  "muhammad-ibn-jafar-ghundar/8609-398/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 479,
+      "printed_locator": "ص 472",
+      "image": "/evidence/narrators/c1bf84338c71c93f-479.webp",
+      "width": 1423,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "281aa5be524f3c9da589c568ccc1f717f9b21076059259fa795a56f5ea96c80b",
+      "rectangles": [
+        {
+          "x": 3.0218,
+          "y": 20.8,
+          "width": 91.0049,
+          "height": 4.85
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/398",
+      "verification": "page_location_checked",
+      "quote_sha256": "4e62221345957fc4a4fae983b97d5204176f27053cb14d582c512b37e31dc607",
+      "entry_highlight": true
+    }
+  ],
+  "said-ibn-abi-al-hasan/8609-160/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 241,
+      "printed_locator": "ص 234",
+      "image": "/evidence/narrators/c1bf84338c71c93f-241.webp",
+      "width": 1425,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "d768d5eb470d8221ea8a7cbccfcec997872b1c69acc2ae287da049b1199bacca",
+      "rectangles": [
+        {
+          "x": 42.807,
+          "y": 52.9,
+          "width": 3.2281,
+          "height": 1.45
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/160",
+      "verification": "page_location_checked",
+      "quote_sha256": "1f9bb38320cd4f835e9ddfc7a5c660bc018b9b3ce9613e2f34a84cc468eae6d6"
+    }
+  ],
+  "muhammad-ibn-bashshar/8609-395/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 476,
+      "printed_locator": "ص 469",
+      "image": "/evidence/narrators/c1bf84338c71c93f-476.webp",
+      "width": 1421,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "b24754c9ffa1c58afe764232f20ecd7d495944661cf92cf09d4aebcd3ed2fcee",
+      "rectangles": [
+        {
+          "x": 33.8494,
+          "y": 72.35,
+          "width": 3.2372,
+          "height": 1.5
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/395",
+      "verification": "page_location_checked",
+      "quote_sha256": "1f9bb38320cd4f835e9ddfc7a5c660bc018b9b3ce9613e2f34a84cc468eae6d6"
+    }
+  ],
+  "salama-ibn-kuhayl/8609-174/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 255,
+      "printed_locator": "ص 248",
+      "image": "/evidence/narrators/c1bf84338c71c93f-255.webp",
+      "width": 1424,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "c2244e1f258e0187e1c6b5e3f9a4f6996e9b749f2105d242abf679b030573f67",
+      "rectangles": [
+        {
+          "x": 3.0197,
+          "y": 52.05,
+          "width": 91.0112,
+          "height": 2.7
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/174",
+      "verification": "page_location_checked",
+      "quote_sha256": "1f9bb38320cd4f835e9ddfc7a5c660bc018b9b3ce9613e2f34a84cc468eae6d6",
+      "entry_highlight": true
+    }
+  ],
+  "abu-al-tufayl/8609-214/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 295,
+      "printed_locator": "ص 288",
+      "image": "/evidence/narrators/c1bf84338c71c93f-295.webp",
+      "width": 1426,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "711deea6544eb9ef7aec829a3a28477655945b32d4fa14ef2f41b9af32a6a377",
+      "rectangles": [
+        {
+          "x": 47.2651,
+          "y": 86.9,
+          "width": 22.0898,
+          "height": 2.8
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/214",
+      "verification": "page_location_checked",
+      "quote_sha256": "0ee1accfbe5ee6e710df22a40afc63b587e44da18a006a797f1b421cf17099fe"
+    }
+  ],
+  "abu-sariha/8609-80/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 161,
+      "printed_locator": "ص 154",
+      "image": "/evidence/narrators/c1bf84338c71c93f-161.webp",
+      "width": 1424,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "fd4af8048a344f54f85218efb0cf3d646f20f63e3163f3f99d0ad62565a7dcda",
+      "rectangles": [
+        {
+          "x": 3.0197,
+          "y": 61.1,
+          "width": 91.0112,
+          "height": 4.8
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/80",
+      "verification": "page_location_checked",
+      "quote_sha256": "03a627e32b096c9f63b66c5c44b6aa4fc6094ecfaf92082023ab50fdf5938341",
+      "entry_highlight": true
+    }
+  ],
+  "zayd-ibn-arqam/8609-148/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 229,
+      "printed_locator": "ص 222",
+      "image": "/evidence/narrators/c1bf84338c71c93f-229.webp",
+      "width": 1418,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "9ce6f9422af12f425947961989382fd33c0aea5c2d5ea577b98c72246a042bf0",
+      "rectangles": [
+        {
+          "x": 28.2087,
+          "y": 13.8,
+          "width": 12.7645,
+          "height": 2.15
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/148",
+      "verification": "page_location_checked",
+      "quote_sha256": "59980ae434d7ecdd8cf25a1556e076c16c3fc47d2f74b3fc1eb0fb1c763fb9fb"
+    }
+  ],
+  "abu-bakr-ibn-abi-shayba/8609-246/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 327,
+      "printed_locator": "ص 320",
+      "image": "/evidence/narrators/c1bf84338c71c93f-327.webp",
+      "width": 1424,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "bab6fcf20fa51cd067ed72b9b9b35275c403238fe0cd4753528a2fd8b238ef61",
+      "rectangles": [
+        {
+          "x": 3.0197,
+          "y": 64.0,
+          "width": 91.0112,
+          "height": 5.1
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/246",
+      "verification": "page_location_checked",
+      "quote_sha256": "4d86df59748224f08229eb4e9792e8def143b5b8f6ba2667b487067b8893ba7b",
+      "entry_highlight": true
+    }
+  ],
+  "muhammad-ibn-abdallah-ibn-numayr/8609-416/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 497,
+      "printed_locator": "ص 490",
+      "image": "/evidence/narrators/c1bf84338c71c93f-497.webp",
+      "width": 1420,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "8af30461cf1832c46dcb096945e9635cf7e527815d6f7855fe079db151b24069",
+      "rectangles": [
+        {
+          "x": 9.6479,
+          "y": 56.75,
+          "width": 13.8028,
+          "height": 3.25
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/416",
+      "verification": "page_location_checked",
+      "quote_sha256": "bc50d82cc5008cdf28ceec57b8f107ffa23b381a4052fc491dc97451e053b41a"
+    }
+  ],
+  "muhammad-ibn-bishr-al-abdi/8609-395/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 476,
+      "printed_locator": "ص 469",
+      "image": "/evidence/narrators/c1bf84338c71c93f-476.webp",
+      "width": 1421,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "b24754c9ffa1c58afe764232f20ecd7d495944661cf92cf09d4aebcd3ed2fcee",
+      "rectangles": [
+        {
+          "x": 42.7164,
+          "y": 81.2,
+          "width": 9.1485,
+          "height": 1.55
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/395",
+      "verification": "page_location_checked",
+      "quote_sha256": "43f501d37129aa1006112ffda4d0f8839b57cdca0d6946faefcaea41194c336d"
+    }
+  ],
+  "zuhayr-ibn-harb/8609-143/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 224,
+      "printed_locator": "ص 217",
+      "image": "/evidence/narrators/c1bf84338c71c93f-224.webp",
+      "width": 1420,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "44bc0bc62f934c7bca2d46856e6296da87cba2a928bd994d9a33d65ee15e8391",
+      "rectangles": [
+        {
+          "x": 3.0282,
+          "y": 47.65,
+          "width": 90.9859,
+          "height": 4.75
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/143",
+      "verification": "page_location_checked",
+      "quote_sha256": "1b61d4fa62ff4703b1c38a7b8085963e7bf5755fc0af8ccf95646e1298d59326",
+      "entry_highlight": true
+    }
+  ],
+  "abu-hayyan-al-taymi/8609-516/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 597,
+      "printed_locator": "ص 590",
+      "image": "/evidence/narrators/c1bf84338c71c93f-597.webp",
+      "width": 1421,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "4614e2d00953b07930ed6064d6d5ce4d6aac85a452662910314db7b10359282f",
+      "rectangles": [
+        {
+          "x": 18.5785,
+          "y": 88.55,
+          "width": 7.2484,
+          "height": 1.75
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/516",
+      "verification": "page_location_checked",
+      "quote_sha256": "1be1b4050c27d6431c78bb100b0014be47bed1675ca6bd0a30980b777dfa0c7e"
+    }
+  ],
+  "yazid-ibn-hayyan/8609-526/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 607,
+      "printed_locator": "ص 600",
+      "image": "/evidence/narrators/c1bf84338c71c93f-607.webp",
+      "width": 1423,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "408c94c06e60334802006a87a2bf295e5c4be108e43f36ebbf111802e304a4a3",
+      "rectangles": [
+        {
+          "x": 54.2516,
+          "y": 66.1,
+          "width": 3.2326,
+          "height": 1.55
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/526",
+      "verification": "page_location_checked",
+      "quote_sha256": "1f9bb38320cd4f835e9ddfc7a5c660bc018b9b3ce9613e2f34a84cc468eae6d6"
+    }
+  ],
+  "nasr-ibn-abd-al-rahman/8609-486/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 567,
+      "printed_locator": "ص 560",
+      "image": "/evidence/narrators/c1bf84338c71c93f-567.webp",
+      "width": 1423,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "ff31beb69d34e8ca5af890cbf7b8d198d5a93cfbb41a7f4a99f8f025eade66a6",
+      "rectangles": [
+        {
+          "x": 32.9585,
+          "y": 77.65,
+          "width": 3.8651,
+          "height": 1.5
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/486",
+      "verification": "page_location_checked",
+      "quote_sha256": "1f9bb38320cd4f835e9ddfc7a5c660bc018b9b3ce9613e2f34a84cc468eae6d6"
+    }
+  ],
+  "jafar-al-sadiq/8609-67/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 148,
+      "printed_locator": "ص 141",
+      "image": "/evidence/narrators/c1bf84338c71c93f-148.webp",
+      "width": 1415,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "f4555bb762ab7304b550b0b03e40621c8bde2399a6be92c24bb1ae43b8c08336",
+      "rectangles": [
+        {
+          "x": 65.159,
+          "y": 26.05,
+          "width": 12.5795,
+          "height": 2.75
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/67",
+      "verification": "page_location_checked",
+      "quote_sha256": "04b88a498fce2390e7c519eeb5d4a8d3b363a5e9fbdd93033a14b6b734533440"
+    }
+  ],
+  "muhammad-al-baqir/8609-423/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 504,
+      "printed_locator": "ص 497",
+      "image": "/evidence/narrators/c1bf84338c71c93f-504.webp",
+      "width": 1420,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "b6a995c8e41f5a78e00ad01ae8b385e3781ff572b0a9bd8c258b95289eb5d331",
+      "rectangles": [
+        {
+          "x": 23.8732,
+          "y": 45.0,
+          "width": 7.8873,
+          "height": 2.95
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/423",
+      "verification": "page_location_checked",
+      "quote_sha256": "a396d65c54989cf75f20b1093852906774e9df12080d0fdda07d7f23177de2dc"
+    }
+  ],
+  "jabir-ibn-abdallah/8609-62/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 143,
+      "printed_locator": "ص 136",
+      "image": "/evidence/narrators/c1bf84338c71c93f-143.webp",
+      "width": 1418,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "b5e69262a2fd4ebba32821c54210bf7e95913d60bc08e99ad49180f3ef2c2a69",
+      "rectangles": [
+        {
+          "x": 6.9111,
+          "y": 60.75,
+          "width": 9.732,
+          "height": 2.15
+        },
+        {
+          "x": 76.2341,
+          "y": 64.0,
+          "width": 5.9944,
+          "height": 2.5
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/62",
+      "verification": "page_location_checked",
+      "quote_sha256": "e7831c2fc1ff7ac2e7a31757d749a6d3e5404d67b2a0d8b6ddc8463fe68cb71b"
+    }
+  ],
+  "yahya-ibn-yahya-al-tamimi/8609-524/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 605,
+      "printed_locator": "ص 598",
+      "image": "/evidence/narrators/c1bf84338c71c93f-605.webp",
+      "width": 1421,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "3248deb69c0e82fa2cf6178e14ebe210349c3e342176101b18a179236dbed795",
+      "rectangles": [
+        {
+          "x": 18.2266,
+          "y": 33.05,
+          "width": 10.9078,
+          "height": 2.95
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/524",
+      "verification": "page_location_checked",
+      "quote_sha256": "02d1b871ef165027e5d507fb20e910521754e25ad246f263282401bdfe31c36d"
+    }
+  ],
+  "zirr-ibn-hubaysh/8609-141/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 222,
+      "printed_locator": "ص 215",
+      "image": "/evidence/narrators/c1bf84338c71c93f-222.webp",
+      "width": 1421,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "a03656e23dace8748c9766b87065c25657577ea6640cbd31b9cd5fbc0d7208dd",
+      "rectangles": [
+        {
+          "x": 19.7748,
+          "y": 13.05,
+          "width": 15.5524,
+          "height": 2.15
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/141",
+      "verification": "page_location_checked",
+      "quote_sha256": "3cd16225de8329cf895cb24375e1e7e40a939f3161fbc9d513238637dd9f04d8"
+    }
+  ],
+  "muhammad-ibn-al-husayn-ibn-ishkab/8609-400/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 481,
+      "printed_locator": "ص 474",
+      "image": "/evidence/narrators/c1bf84338c71c93f-481.webp",
+      "width": 1418,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "4cf052a8c602cdb5a0c1744dd6c8ef44041f034983807363887fa7fa630dcfe1",
+      "rectangles": [
+        {
+          "x": 3.0324,
+          "y": 45.45,
+          "width": 90.9732,
+          "height": 4.95
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/400",
+      "verification": "page_location_checked",
+      "quote_sha256": "4e882463cff9401ff9b713cd57987838717ed88f95ec7a50248bb7e83bcd7b97",
+      "entry_highlight": true
+    }
+  ],
+  "husayn-ibn-muhammad-al-marwazi/8609-94/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 175,
+      "printed_locator": "ص 168",
+      "image": "/evidence/narrators/c1bf84338c71c93f-175.webp",
+      "width": 1422,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "85331073c959e91dac7c487885a0c70741a304e674ec99f8a0ee53baa55266b3",
+      "rectangles": [
+        {
+          "x": 3.0239,
+          "y": 37.7,
+          "width": 90.9986,
+          "height": 4.9
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/94",
+      "verification": "page_location_checked",
+      "quote_sha256": "1f9bb38320cd4f835e9ddfc7a5c660bc018b9b3ce9613e2f34a84cc468eae6d6",
+      "entry_highlight": true
+    }
+  ],
+  "muhammad-ibn-sirin/8609-409/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 490,
+      "printed_locator": "ص 483",
+      "image": "/evidence/narrators/c1bf84338c71c93f-490.webp",
+      "width": 1420,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "ec57d4db9332257ce7d1a6b1eed0b6720d62ee6e7b45b32fba9fbdbc9207cc61",
+      "rectangles": [
+        {
+          "x": 18.662,
+          "y": 13.35,
+          "width": 18.0986,
+          "height": 2.95
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/409",
+      "verification": "page_location_checked",
+      "quote_sha256": "29889ce78b06bcc0a723f9e32cc5ef5c01998e18d2a53ac10177733c577f99dd"
+    }
+  ],
+  "anas-ibn-malik/8609-41/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 122,
+      "printed_locator": "ص 115",
+      "image": "/evidence/narrators/c1bf84338c71c93f-122.webp",
+      "width": 1422,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "833370455dc727cdf1f89ff70840a73338584a53ff8422fc06374be957ae2792",
+      "rectangles": [
+        {
+          "x": 3.0239,
+          "y": 50.95,
+          "width": 90.9986,
+          "height": 5.15
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/41",
+      "verification": "page_location_checked",
+      "quote_sha256": "1c151aa512e2ba136e4c295c5cd0c8e83c7f3df4b605dffcec1ae0371afb0960",
+      "entry_highlight": true
+    }
+  ],
+  "anas-ibn-iyad/8609-41/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 122,
+      "printed_locator": "ص 115",
+      "image": "/evidence/narrators/c1bf84338c71c93f-122.webp",
+      "width": 1422,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "833370455dc727cdf1f89ff70840a73338584a53ff8422fc06374be957ae2792",
+      "rectangles": [
+        {
+          "x": 27.4965,
+          "y": 46.15,
+          "width": 3.2349,
+          "height": 1.5
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/41",
+      "verification": "page_location_checked",
+      "quote_sha256": "1f9bb38320cd4f835e9ddfc7a5c660bc018b9b3ce9613e2f34a84cc468eae6d6"
+    }
+  ],
+  "ubaydallah-ibn-umar-al-umari/8609-299/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 380,
+      "printed_locator": "ص 373",
+      "image": "/evidence/narrators/c1bf84338c71c93f-380.webp",
+      "width": 1414,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "ed470f9eb9399860384b8953ab5c18a903e409a33a13522f2c8d69648fb60de4",
+      "rectangles": [
+        {
+          "x": 2.9703,
+          "y": 58.8,
+          "width": 91.0184,
+          "height": 8.2
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/299",
+      "verification": "page_location_checked",
+      "quote_sha256": "1b61d4fa62ff4703b1c38a7b8085963e7bf5755fc0af8ccf95646e1298d59326",
+      "entry_highlight": true
+    }
+  ],
+  "nafi-mawla-ibn-umar/8609-485/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 566,
+      "printed_locator": "ص 559",
+      "image": "/evidence/narrators/c1bf84338c71c93f-566.webp",
+      "width": 1421,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "517703c9233e605256779a34cbc4ae4ed8eb499abbd2a1a7dbc79e821d9568a1",
+      "rectangles": [
+        {
+          "x": 34.6939,
+          "y": 18.35,
+          "width": 17.5229,
+          "height": 2.95
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/485",
+      "verification": "page_location_checked",
+      "quote_sha256": "0ed41855517ebe656ae84bfca8dc56365309af49cd1ee353a2085d61f126f57c"
+    }
+  ],
+  "abdallah-ibn-umar/8609-241/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 322,
+      "printed_locator": "ص 315",
+      "image": "/evidence/narrators/c1bf84338c71c93f-322.webp",
+      "width": 1419,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "27844178f06877088fe0e357b2e58f4cf70265a1bffa4d1aeafad9a0000a0bbd",
+      "rectangles": [
+        {
+          "x": 46.723,
+          "y": 12.05,
+          "width": 24.031,
+          "height": 3.3
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/241",
+      "verification": "page_location_checked",
+      "quote_sha256": "af0d8cb17a8996597c4672d8c227f3d02c91457d3739fa8b5f002d15b357a1e6"
+    }
+  ],
+  "uthman-ibn-salih-al-sahmi/8609-310/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 391,
+      "printed_locator": "ص 384",
+      "image": "/evidence/narrators/c1bf84338c71c93f-391.webp",
+      "width": 1418,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "908ec1fefa8b079b941008790d06ec62615044bdda47cb406d7d1ea1549f22d1",
+      "rectangles": [
+        {
+          "x": 3.0324,
+          "y": 36.15,
+          "width": 90.9732,
+          "height": 5.0
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/310",
+      "verification": "page_location_checked",
+      "quote_sha256": "8e10b4964660f1e4b349955db9ca34141edb9e393306ea516787fcbd7dd47908",
+      "entry_highlight": true
+    }
+  ],
+  "abdallah-ibn-wahb/8609-254/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 335,
+      "printed_locator": "ص 328",
+      "image": "/evidence/narrators/c1bf84338c71c93f-335.webp",
+      "width": 1420,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "0ec35affe6010c91ad84afa81f8a4df27c296fcd627fe946d63ff0bb47b339d7",
+      "rectangles": [
+        {
+          "x": 10.0704,
+          "y": 78.6,
+          "width": 12.5352,
+          "height": 1.85
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/254",
+      "verification": "page_location_checked",
+      "quote_sha256": "9bce3b4599b0fc28908e2b5bfe1d1ab4f94217974684745d17f887d0579c6003"
+    }
+  ],
+  "ibn-jurayj/8609-289/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 370,
+      "printed_locator": "ص 363",
+      "image": "/evidence/narrators/c1bf84338c71c93f-370.webp",
+      "width": 1418,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "a82c4bf8179cd4bdd858d32a8aa0a81f8f01c6613e16abf5417f9d2434eef00d",
+      "rectangles": [
+        {
+          "x": 3.0324,
+          "y": 75.35,
+          "width": 90.9732,
+          "height": 4.7
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/289",
+      "verification": "page_location_checked",
+      "quote_sha256": "9870fa0f1ae50896c26920a1b7fae43a5240c8c4776580b280decaaf199a3fee",
+      "entry_highlight": true
+    }
+  ],
+  "yahya-ibn-bukayr/8609-518/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 599,
+      "printed_locator": "ص 592",
+      "image": "/evidence/narrators/c1bf84338c71c93f-599.webp",
+      "width": 1420,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "6a591543a66ab6edf248c4e6b29744d1d4ca185e8c3429b2d8957a318a1b019f",
+      "rectangles": [
+        {
+          "x": 3.0282,
+          "y": 65.0,
+          "width": 90.9859,
+          "height": 6.4
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/518",
+      "verification": "page_location_checked",
+      "quote_sha256": "6e8c78ed3e3b538ed7c3fd0f8de307ed515ec6640d8f6da4a94a927bd416a262",
+      "entry_highlight": true
+    }
+  ],
+  "urwa-ibn-al-zubayr/8609-315/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 396,
+      "printed_locator": "ص 389",
+      "image": "/evidence/narrators/c1bf84338c71c93f-396.webp",
+      "width": 1416,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "66661fce3e01887f567d7fb328aa6b64762c6a74b0b17a4a16ce2075a435648a",
+      "rectangles": [
+        {
+          "x": 2.9661,
+          "y": 56.6,
+          "width": 91.0311,
+          "height": 4.9
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/315",
+      "verification": "page_location_checked",
+      "quote_sha256": "cbf592ced20a52877f7e97a488b80f70a575f7428fcf05a970ab6a347f408577",
+      "entry_highlight": true
+    }
+  ],
+  "muhammad-ibn-jafar-ibn-al-zubayr/8609-397/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 478,
+      "printed_locator": "ص 471",
+      "image": "/evidence/narrators/c1bf84338c71c93f-478.webp",
+      "width": 1420,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "4ec9bbba6099321adb551feef8226078a3111684725e3d1dee4bfca5e5c4b221",
+      "rectangles": [
+        {
+          "x": 38.5915,
+          "y": 78.7,
+          "width": 3.3099,
+          "height": 1.5
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/397",
+      "verification": "page_location_checked",
+      "quote_sha256": "1f9bb38320cd4f835e9ddfc7a5c660bc018b9b3ce9613e2f34a84cc468eae6d6"
+    }
+  ],
+  "yunus-ibn-abd-al-ala/8609-539/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 620,
+      "printed_locator": "ص 613",
+      "image": "/evidence/narrators/c1bf84338c71c93f-620.webp",
+      "width": 1422,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "828937e6be6db7e196e4a8952f58dcf7f902aff75087e0069a5a0c93c2a6918d",
+      "rectangles": [
+        {
+          "x": 3.0239,
+          "y": 57.5,
+          "width": 90.9986,
+          "height": 4.85
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/539",
+      "verification": "page_location_checked",
+      "quote_sha256": "1f9bb38320cd4f835e9ddfc7a5c660bc018b9b3ce9613e2f34a84cc468eae6d6",
+      "entry_highlight": true
+    }
+  ],
+  "al-rabi-ibn-sulayman/8609-132/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 213,
+      "printed_locator": "ص 206",
+      "image": "/evidence/narrators/c1bf84338c71c93f-213.webp",
+      "width": 1424,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "848440d14b64d727f3a87e66caa520940a8c1315ccb3ac998084d61b2dc8fb36",
+      "rectangles": [
+        {
+          "x": 9.6208,
+          "y": 63.8,
+          "width": 17.1348,
+          "height": 2.25
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/132",
+      "verification": "page_location_checked",
+      "quote_sha256": "1fad7a9455779d57d8fb7f165cd079e7b0fdf210c959e426889f3dd8e617c98b"
+    }
+  ],
+  "al-shafii/8609-393/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 474,
+      "printed_locator": "ص 467",
+      "image": "/evidence/narrators/c1bf84338c71c93f-474.webp",
+      "width": 1415,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "c78f9e3e752a3d159869014a5c8d21605c2d19e59803019fe0d0c0a42b190d40",
+      "rectangles": [
+        {
+          "x": 9.3993,
+          "y": 38.05,
+          "width": 12.5795,
+          "height": 3.05
+        },
+        {
+          "x": 65.2297,
+          "y": 40.75,
+          "width": 18.5866,
+          "height": 3.05
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/393",
+      "verification": "page_location_checked",
+      "quote_sha256": "72af80c74df1381fa1a656a68a177dec0e5507e56ddd24aa378c799d4efa0a14"
+    }
+  ],
+  "musa-ibn-ismail/8609-475/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 556,
+      "printed_locator": "ص 549",
+      "image": "/evidence/narrators/c1bf84338c71c93f-556.webp",
+      "width": 1420,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "ac31ded5c5e3fa1f318c1945156813d525451a90a5a5051c784eac171b8a6717",
+      "rectangles": [
+        {
+          "x": 18.5915,
+          "y": 71.95,
+          "width": 7.0423,
+          "height": 1.8
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/475",
+      "verification": "page_location_checked",
+      "quote_sha256": "1b61d4fa62ff4703b1c38a7b8085963e7bf5755fc0af8ccf95646e1298d59326"
+    }
+  ],
+  "hazm-ibn-abi-hazm/8609-83/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 164,
+      "printed_locator": "ص 157",
+      "image": "/evidence/narrators/c1bf84338c71c93f-164.webp",
+      "width": 1421,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "b47d3dd54de2ba7eb3d6d41e3198b8d84f9a4a1ce99dbae203f3cb4dee9ce8d6",
+      "rectangles": [
+        {
+          "x": 3.026,
+          "y": 32.35,
+          "width": 90.9923,
+          "height": 5.4
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/83",
+      "verification": "page_location_checked",
+      "quote_sha256": "5a2fa0d1ce4c6150d62582873c6e032fc0ec1ae125bfdfd76a29c1a4918b8781",
+      "entry_highlight": true
+    }
+  ],
+  "muslim-ibn-mikhraq/8609-456/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 537,
+      "printed_locator": "ص 530",
+      "image": "/evidence/narrators/c1bf84338c71c93f-537.webp",
+      "width": 1427,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "6a9e6a2c86a8d5503face56c2f52d5c48900cf7e9f3807e301173906ecb4650d",
+      "rectangles": [
+        {
+          "x": 60.9671,
+          "y": 62.95,
+          "width": 6.0266,
+          "height": 1.75
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/456",
+      "verification": "page_location_checked",
+      "quote_sha256": "8e10b4964660f1e4b349955db9ca34141edb9e393306ea516787fcbd7dd47908"
+    }
+  ],
+  "amr-ibn-ali-al-fallas/8609-350/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 431,
+      "printed_locator": "ص 424",
+      "image": "/evidence/narrators/c1bf84338c71c93f-431.webp",
+      "width": 1423,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "725529845740c87b6ebaaf406761ff5e09390709f363c0cc8921e893356b8f5a",
+      "rectangles": [
+        {
+          "x": 3.0218,
+          "y": 82.05,
+          "width": 91.0049,
+          "height": 5.35
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/350",
+      "verification": "page_location_checked",
+      "quote_sha256": "43f501d37129aa1006112ffda4d0f8839b57cdca0d6946faefcaea41194c336d",
+      "entry_highlight": true
+    }
+  ],
+  "habib-ibn-abi-thabit/8609-76/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 157,
+      "printed_locator": "ص 150",
+      "image": "/evidence/narrators/c1bf84338c71c93f-157.webp",
+      "width": 1424,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "e3e778c53557ce16b7cd4ff7bd4fad526f6ef0223a0c042dc26f2a32ba586f49",
+      "rectangles": [
+        {
+          "x": 3.0197,
+          "y": 49.55,
+          "width": 91.0112,
+          "height": 4.8
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/76",
+      "verification": "page_location_checked",
+      "quote_sha256": "7f8a170471c2ca967d6767175934d73affe3a50babed80bc829589a5757278b1",
+      "entry_highlight": true
+    }
+  ],
+  "said-ibn-jubayr/8609-160/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 241,
+      "printed_locator": "ص 234",
+      "image": "/evidence/narrators/c1bf84338c71c93f-241.webp",
+      "width": 1425,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "d768d5eb470d8221ea8a7cbccfcec997872b1c69acc2ae287da049b1199bacca",
+      "rectangles": [
+        {
+          "x": 3.0175,
+          "y": 22.6,
+          "width": 91.0175,
+          "height": 4.5
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/160",
+      "verification": "page_location_checked",
+      "quote_sha256": "470bb6d06bb0de2cbaaaf9ed2337bbf450f4e58edd52394d5dec245e158f8f08",
+      "entry_highlight": true
+    }
+  ],
+  "umar-ibn-al-khattab/8609-338/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 419,
+      "printed_locator": "ص 412",
+      "image": "/evidence/narrators/c1bf84338c71c93f-419.webp",
+      "width": 1417,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "5249a06c7deed330d81c1b147db16a55151d1ed2244adb30468c9fca57dbf835",
+      "rectangles": [
+        {
+          "x": 5.9986,
+          "y": 12.75,
+          "width": 3.1052,
+          "height": 2.15
+        },
+        {
+          "x": 55.4693,
+          "y": 15.3,
+          "width": 25.0529,
+          "height": 2.35
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/338",
+      "verification": "page_location_checked",
+      "quote_sha256": "0b29c29e8ef343617caade8eafc0bd31f3ddef0e01ced3d3ad15b183dedf8708"
+    }
+  ],
+  "ibrahim-ibn-musa-al-razi/8609-20/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 101,
+      "printed_locator": "ص 94",
+      "image": "/evidence/narrators/c1bf84338c71c93f-101.webp",
+      "width": 1415,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "ee6390f97687d6976019648de82214dc637f8d55161a7ee96725eea75c20ef82",
+      "rectangles": [
+        {
+          "x": 17.3145,
+          "y": 69.45,
+          "width": 8.1979,
+          "height": 2.75
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/20",
+      "verification": "page_location_checked",
+      "quote_sha256": "43f501d37129aa1006112ffda4d0f8839b57cdca0d6946faefcaea41194c336d"
+    }
+  ],
+  "muhammad-ibn-amr-ibn-jabala/8609-425/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 506,
+      "printed_locator": "ص 499",
+      "image": "/evidence/narrators/c1bf84338c71c93f-506.webp",
+      "width": 1420,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "7f02c7b2720c9212de6a25aec71c584dc97e4419d38ebebaf7a63d105457800e",
+      "rectangles": [
+        {
+          "x": 3.0282,
+          "y": 53.95,
+          "width": 90.9859,
+          "height": 4.75
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/425",
+      "verification": "page_location_checked",
+      "quote_sha256": "8e10b4964660f1e4b349955db9ca34141edb9e393306ea516787fcbd7dd47908",
+      "entry_highlight": true
+    }
+  ],
+  "uqba-ibn-mukram/8609-321/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 402,
+      "printed_locator": "ص 395",
+      "image": "/evidence/narrators/c1bf84338c71c93f-402.webp",
+      "width": 1416,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "dc7a83e48d6032a1e4afaeffe4be5deaed1d110d6dadb76b562bf281ce68568c",
+      "rectangles": [
+        {
+          "x": 2.9661,
+          "y": 70.7,
+          "width": 91.0311,
+          "height": 4.65
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/321",
+      "verification": "page_location_checked",
+      "quote_sha256": "1f9bb38320cd4f835e9ddfc7a5c660bc018b9b3ce9613e2f34a84cc468eae6d6",
+      "entry_highlight": true
+    }
+  ],
+  "abu-bakr-ibn-nafi/8609-393/0": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 474,
+      "printed_locator": "ص 467",
+      "image": "/evidence/narrators/c1bf84338c71c93f-474.webp",
+      "width": 1415,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "c78f9e3e752a3d159869014a5c8d21605c2d19e59803019fe0d0c0a42b190d40",
+      "rectangles": [
+        {
+          "x": 28.1272,
+          "y": 31.05,
+          "width": 6.0071,
+          "height": 1.75
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/393",
+      "verification": "page_location_checked",
+      "quote_sha256": "8e10b4964660f1e4b349955db9ca34141edb9e393306ea516787fcbd7dd47908"
+    }
+  ],
+  "talq-ibn-khushaf/2170-2074/0": [
+    {
+      "book_id": 2170,
+      "file_id": "part-04",
+      "pdf_page": 503,
+      "printed_locator": "4/ 490",
+      "image": "/evidence/narrators/c137359049f0c089-503.webp",
+      "width": 1414,
+      "height": 2000,
+      "sha256": "c137359049f0c0892047a125e4e2bb7c712e46691b7740e181e9b806c8188478",
+      "image_sha256": "31325e66eaff52cf6c257ce7c8b62a5fbfa4b5ab5d855ce2ebc51da25795e03d",
+      "rectangles": [
+        {
+          "x": 60.4668,
+          "y": 56.9,
+          "width": 18.529,
+          "height": 2.2
+        }
+      ],
+      "source_url": "https://shamela.ws/book/2170/2074",
+      "verification": "page_location_checked",
+      "quote_sha256": "f7aeb83d3bb5fff07052ad54f7cfc8da7a6e2ab5359007cdd007a274af69bf15"
+    }
+  ],
+  "sufyan-al-thawri/8609-170/1": [
+    {
+      "book_id": 8609,
+      "file_id": "part-01",
+      "pdf_page": 251,
+      "printed_locator": "ص 244",
+      "image": "/evidence/narrators/c1bf84338c71c93f-251.webp",
+      "width": 1418,
+      "height": 2000,
+      "sha256": "c1bf84338c71c93f9219cdee436c29b0fa96c196ea95ceea5d1f724eafc627e1",
+      "image_sha256": "e0715cd88f338f98aff2b8acc34a8b46bd9f669b1e86aa94585414bef91e02d3",
+      "rectangles": [
+        {
+          "x": 15.6,
+          "y": 56.6,
+          "width": 23.1,
+          "height": 2.55
+        }
+      ],
+      "source_url": "https://shamela.ws/book/8609/170",
+      "verification": "page_location_checked",
+      "quote_sha256": "3fabecf9a1872b12eaf16d33b4b0099fbc2e68bdf4a5c35329146c7c74f853b6"
+    }
   ]
 }

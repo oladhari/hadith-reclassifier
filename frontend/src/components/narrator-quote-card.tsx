@@ -4,6 +4,7 @@ import { HighlightedScan } from "./highlighted-scan";
 type QuotePage = {
   pdf: string;
   locator: string;
+  highlightScope?: "entry";
   scan?: ComponentProps<typeof HighlightedScan>;
 };
 
@@ -30,7 +31,7 @@ export function NarratorQuoteCard({ id, critic, title, locator, quote, pages, no
           {note && <p className="small">{note}</p>}
           {page.scan && (
             <details className="quote-context" open={previewOpen}>
-              <summary>عاين العبارة مظللة في صورة الصفحة{pages.length > 1 ? ` (${page.locator})` : ""}</summary>
+              <summary>{page.highlightScope === "entry" ? "عاين الترجمة مظللة في صورة الصفحة" : "عاين العبارة مظللة في صورة الصفحة"}{pages.length > 1 ? ` (${page.locator})` : ""}</summary>
               <HighlightedScan {...page.scan} />
             </details>
           )}

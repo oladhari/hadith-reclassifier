@@ -3550,7 +3550,7 @@
     {
       "slug": "sufyan-al-thawri",
       "name": "سفيان الثوري",
-      "aliases": [],
+      "aliases": ["سفيان بن سعيد بن مسروق الثوري", "أبو عبد الله الثوري"],
       "categories": [
         "reliability"
       ],
@@ -3571,6 +3571,12 @@
               "category": "reliability",
               "label": "ذكر ابن حجر أنه ربما دلّس",
               "critical": true
+            },
+            {
+              "critic": "ابن حجر",
+              "quote": "ثقة حافظ فقيه عابد إمام حجة",
+              "category": "reliability",
+              "label": "ثقة حافظ فقيه عابد إمام حجة"
             }
           ],
           "verification": "electronic_text_checked",
@@ -3583,7 +3589,202 @@
       ],
       "scholarly_verdict": null,
       "hadith_route_identity_linked": true,
-      "caseNotes": []
+      "caseNotes": [
+        "تتعدد النقول عن رأي الثوري في ترتيب الفضل. وأما حكم ابن حجر على ضبطه فيجمع بين التوثيق والتنبيه إلى أنه ربما دلّس."
+      ],
+      "caseDocuments": [
+        {
+          "id": "lalakai-thawri",
+          "category": "tashayyu",
+          "critic": "الفلكي، بنقل اللالكائي",
+          "title": "شرح أصول اعتقاد أهل السنّة والجماعة",
+          "locator": "ج 1، ص 63، رقم 42",
+          "quote": "فخرج سفيان إلى البصرة فلقي أيوب وابن عون فترك التشيع.",
+          "note": "ذكر الفلكي الثوري في جماعة وُصفت بالتشيّع، ثم ذكر رجوعه بعد لقاء أيوب السختياني وابن عون. لم يفصّل الخبر ترتيب التفضيل الذي رجع عنه.",
+          "pdf": "/api/media/864#page=3&view=FitH",
+          "source": "/library/814",
+          "image": "/evidence/narrators/thawri-lalakai-p63.webp",
+          "width": 1166,
+          "height": 1650,
+          "previewOpen": true,
+          "rectangles": [
+            {
+              "x": 13.8,
+              "y": 13.3,
+              "width": 77,
+              "height": 2.8
+            },
+            {
+              "x": 77.3,
+              "y": 16.75,
+              "width": 13.7,
+              "height": 2.8
+            }
+          ]
+        },
+        {
+          "id": "yahya-ibn-adam-thawri",
+          "critic": "يحيى بن آدم، بنقل ابن عساكر",
+          "title": "تاريخ مدينة دمشق",
+          "locator": "ج 42، ص 530",
+          "quote": "وما استثنى أحدًا غير سفيان الثوري.",
+          "note": "نقل يحيى بن معين عن يحيى بن آدم أنه استثنى الثوري ممن أدركهم من أهل الكوفة يبدؤون بتفضيل عليّ. وفي الصفحة نفسها نقل آخر عن معمر.",
+          "pdf": "/evidence/narrators/thawri-tarikh-dimashq-p530-531.pdf#page=1&view=FitH",
+          "source": "https://archive.org/download/fp24037_202501/42.pdf#page=530",
+          "image": "/evidence/narrators/thawri-tarikh-dimashq-p530.webp",
+          "width": 1088,
+          "height": 1550,
+          "rectangles": [
+            {
+              "x": 8.6,
+              "y": 62.2,
+              "width": 83.8,
+              "height": 3.0
+            },
+            {
+              "x": 63,
+              "y": 65.3,
+              "width": 29.5,
+              "height": 2.9
+            }
+          ]
+        },
+        {
+          "id": "mamar-thawri",
+          "critic": "معمر بن راشد، بنقل عبد الرزاق عند ابن عساكر",
+          "title": "تاريخ مدينة دمشق",
+          "locator": "ج 42، ص 530",
+          "quote": "يفضل عليًّا على أبي بكر وعمر، منهم سفيان الثوري.",
+          "note": "حكى معمر هذا القول عن أهل الكوفة وذكر الثوري فيهم. الصورة الكاملة تُظهر أيضًا رواية يحيى بن آدم في السطور السابقة.",
+          "pdf": "/evidence/narrators/thawri-tarikh-dimashq-p530-531.pdf#page=1&view=FitH",
+          "source": "https://archive.org/download/fp24037_202501/42.pdf#page=530",
+          "image": "/evidence/narrators/thawri-tarikh-dimashq-p530.webp",
+          "width": 1088,
+          "height": 1550,
+          "rectangles": [
+            {
+              "x": 8.6,
+              "y": 75.15,
+              "width": 84,
+              "height": 3.1
+            },
+            {
+              "x": 51,
+              "y": 78.0,
+              "width": 41.7,
+              "height": 3.1
+            }
+          ]
+        },
+        {
+          "id": "waki-thawri",
+          "critic": "وكيع بن الجراح، بنقل عبد الرزاق عند ابن عساكر",
+          "title": "تاريخ مدينة دمشق",
+          "locator": "ج 42، ص 531",
+          "quote": "أخشى أن يكون ذلك طعنًا على أبي بكر وعمر، ولكنّا نقف.",
+          "note": "تابع عبد الرزاق في الصفحة التالية بما رواه وكيع عن سؤال الثوري عن تفضيل علي على أبي بكر وعمر. هذه رواية وكيع لجواب الثوري، وفيها التوقف.",
+          "pdf": "/evidence/narrators/thawri-tarikh-dimashq-p530-531.pdf#page=2&view=FitH",
+          "source": "https://archive.org/download/fp24037_202501/42.pdf#page=531",
+          "image": "/evidence/narrators/thawri-tarikh-dimashq-p531.webp",
+          "width": 1086,
+          "height": 1550,
+          "rectangles": [
+            {
+              "x": 7.8,
+              "y": 20,
+              "width": 52,
+              "height": 3.25
+            },
+            {
+              "x": 86,
+              "y": 23.2,
+              "width": 6,
+              "height": 2.5
+            }
+          ]
+        },
+        {
+          "id": "zayd-ibn-al-hubab-thawri",
+          "critic": "زيد بن الحباب، بنقل أبي نعيم الأصبهاني",
+          "title": "حلية الأولياء وطبقات الأصفياء",
+          "locator": "ج 7، ص 31",
+          "quote": "فلما صار إلى البصرة رجع عنها، وهو يفضل أبا بكر وعمر على علي ويفضل عليًّا على عثمان.",
+          "note": "يذكر زيد أن الثوري كان يقدّم عليًّا على أبي بكر وعمر قبل قدومه البصرة. ثم يصف ترتيب التفضيل بعد الرجوع على الوجه الوارد في الاقتباس.",
+          "pdf": "/evidence/narrators/thawri-hilyat-al-awliya-p31.pdf",
+          "source": "https://archive.org/download/waq54172/07_54179.pdf#page=31",
+          "image": "/evidence/narrators/thawri-hilyat-al-awliya-p31.webp",
+          "width": 1072,
+          "height": 1550,
+          "rectangles": [
+            {
+              "x": 17.8,
+              "y": 35.9,
+              "width": 26,
+              "height": 3.1
+            },
+            {
+              "x": 33.5,
+              "y": 39.0,
+              "width": 52,
+              "height": 3.0
+            }
+          ]
+        },
+        {
+          "id": "firyabi-thawri",
+          "critic": "محمد بن يوسف الفريابي، بنقل أبي نعيم الأصبهاني",
+          "title": "حلية الأولياء وطبقات الأصفياء",
+          "locator": "ج 7، ص 31",
+          "quote": "من قال عليّ أحق بالولاية من أبي بكر وعمر فقد خطّأ…",
+          "note": "يذكر الفريابي موقف الثوري من أحقية الولاية، وهي المسألة التي يصرّح بها هذا النص. وفي أعلى الصفحة ورد نقل زيد بن الحباب في ترتيب الفضل.",
+          "pdf": "/evidence/narrators/thawri-hilyat-al-awliya-p31.pdf",
+          "source": "https://archive.org/download/waq54172/07_54179.pdf#page=31",
+          "image": "/evidence/narrators/thawri-hilyat-al-awliya-p31.webp",
+          "width": 1072,
+          "height": 1550,
+          "rectangles": [
+            {
+              "x": 18,
+              "y": 53.9,
+              "width": 48,
+              "height": 3.0
+            },
+            {
+              "x": 73,
+              "y": 57.0,
+              "width": 12.2,
+              "height": 2.9
+            }
+          ]
+        },
+        {
+          "id": "thawri-on-jabir",
+          "critic": "سفيان الثوري، بنقل ابن أبي حاتم",
+          "title": "تقدمة الجرح والتعديل",
+          "locator": "ص 202، رقم 361",
+          "quote": "ما رأيت أورع من جابر الجعفي في الحديث.",
+          "note": "هذا قول الثوري في جابر بن يزيد الجعفي. ويجمع ملف الأرشيف في صفحاته الأخرى أقوال نقاد خالفوه في تقييم جابر.",
+          "pdf": "/api/media/864#page=1&view=FitH",
+          "source": "/library/864",
+          "image": "/evidence/narrators/thawri-jarh-p202.webp",
+          "width": 1166,
+          "height": 1650,
+          "rectangles": [
+            {
+              "x": 9,
+              "y": 24.2,
+              "width": 60.5,
+              "height": 4.1
+            },
+            {
+              "x": 63,
+              "y": 27.9,
+              "width": 34,
+              "height": 3.9
+            }
+          ]
+        }
+      ]
     },
     {
       "slug": "habib-ibn-abi-thabit",

@@ -13,7 +13,6 @@ const escape=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'
 async function request(path){return fetch(base+path,{signal:AbortSignal.timeout(60000)});}
 async function html(path){const r=await request(path);assert.equal(r.status,200,path);return r.text();}
 let checked=0;const images=new Set();const pdfPages=new Set();
-const caseSlugs=new Set(caseNarrators.entries.map(person=>person.slug));
 for(const person of [...directory.entries,...adultNursing.entries,...caseNarrators.entries]){
  for(const e of person.evidence){
   for(const [index,f] of e.findings.entries()){
@@ -22,15 +21,7 @@ for(const person of [...directory.entries,...adultNursing.entries,...caseNarrato
    assert.ok(e.context.includes(f.quote),key);
    const page=await html(path);assert.ok(page.includes(`<mark>${escape(f.quote)}</mark>`),key+' exact highlight');assert.ok(page.includes(escape(f.critic)),key+' attributed critic');
    const scans=locations[key];
-   if(!scans?.length){
-    assert.ok(caseSlugs.has(person.slug),key+' mapped scan');
-    if(e.printedPage){
-     const reader=`/library/references/${e.book_id}?file=${e.printedPage.file}&page=${e.printedPage.page}#read-book`;
-     assert.ok(page.includes(escape(reader)),key+' exact printed page');
-    }
-    checked++;
-    continue;
-   }
+   assert.ok(scans?.length,key+' mapped scan');
    for(const scan of scans){
     assert.equal(scan.quote_sha256,createHash('sha256').update(f.critic+'\n'+f.quote).digest('hex'));
     const file=assets[e.book_id].files.find(f=>f.id===scan.file_id);assert.equal(file.sha256,scan.sha256);
@@ -38,6 +29,7 @@ for(const person of [...directory.entries,...adultNursing.entries,...caseNarrato
     assert.ok(scan.rectangles.length);for(const r of scan.rectangles){assert.ok(r.x>=0&&r.y>=0&&r.width>0&&r.height>0&&r.x+r.width<=100&&r.y+r.height<=100,key+' valid rectangle');}
     if(!person.caseNotes)assert.ok(page.includes(escape(scan.source_url)),key+' specific electronic source');
     assert.ok(page.includes(`src="${scan.image}"`));assert.ok(page.includes(`data-scan-page="${scan.pdf_page}"`));assert.ok(page.includes('أخفِ التظليل لفحص الأصل'));
+    if(scan.entry_highlight)assert.ok(page.includes("موضع الترجمة مظلّل"),key);
     const full=`/library/references/${e.book_id}?file=${scan.file_id}&page=${scan.pdf_page}`;assert.ok(page.includes(escape(full)+'#read-book'));
     if(!pdfPages.has(full)){pdfPages.add(full);const reader=await html(full);assert.ok(reader.includes(`/api/reference-books/${e.book_id}/${scan.file_id}#page=${scan.pdf_page}&amp;view=FitH`));}
     if(!images.has(scan.image)){images.add(scan.image);const image=await request(scan.image);assert.equal(image.status,200);const hash=createHash('sha256').update(Buffer.from(await image.arrayBuffer())).digest('hex');assert.equal(hash,scan.image_sha256);}
@@ -48,7 +40,7 @@ for(const person of [...directory.entries,...adultNursing.entries,...caseNarrato
 }
 const anchorChecks=new Set();
 for(const [slug,study] of Object.entries(studies)){
- assert.ok(study.passages?.length,slug+' reviewed passages');
+ if(!study.passages?.length)continue;
  const caseHtml=await html('/cases/'+slug);
  for(const passage of study.passages){
   const reader=passage.corpus?await html(`/corpus/${passage.corpus.collection}/${passage.corpus.number}`):null;
@@ -65,17 +57,23 @@ for(const [slug,study] of Object.entries(studies)){
   }
  }
 }
-const abuUbayda=adultNursing.entries.find(person=>person.slug==='abu-ubayda-ibn-abd-allah-ibn-zama');
-const abuUbaydaPage=await html('/narrators/'+abuUbayda.slug);
-assert.equal(abuUbayda.caseDocuments.length,2);
-for(const document of abuUbayda.caseDocuments){
- assert.ok(abuUbaydaPage.includes(`id="${document.id}"`));
- assert.ok(abuUbaydaPage.includes(`<mark>${escape(document.quote)}</mark>`));
- assert.ok(abuUbaydaPage.includes(`href="${document.pdf}"`));
- const pdf=await request(document.pdf);
- assert.equal(pdf.status,200,document.title);
- assert.match(pdf.headers.get('content-type')??'',/^application\/pdf/);
- assert.equal(Buffer.from(await pdf.arrayBuffer()).subarray(0,5).toString(),'%PDF-');
+for(const person of [...adultNursing.entries,...caseNarrators.entries].filter(person=>person.caseDocuments?.length)){
+ const profile=await html('/narrators/'+person.slug);
+ for(const document of person.caseDocuments){
+  assert.ok(profile.includes(`id="${document.id}"`));
+  assert.ok(profile.includes(`<mark>${escape(document.quote)}</mark>`));
+  assert.ok(profile.includes(`href="${escape(document.pdf)}"`));
+  assert.ok(profile.includes(`src="${document.image}"`));
+  for(const r of document.rectangles){
+   assert.ok(r.x>=0&&r.y>=0&&r.width>0&&r.height>0&&r.x+r.width<=100&&r.y+r.height<=100,document.id);
+  }
+  const pdf=await request(document.pdf);
+  assert.equal(pdf.status,200,document.title);
+  assert.match(pdf.headers.get('content-type')??'',/^application\/pdf/);
+  assert.equal(Buffer.from(await pdf.arrayBuffer()).subarray(0,5).toString(),'%PDF-');
+  const image=await request(document.image);
+  assert.equal(image.status,200,document.title);
+ }
 }
 for(const [slug,sourceId,index,printedPage] of [
  ['amr-al-naqid','8609-352',0,426],

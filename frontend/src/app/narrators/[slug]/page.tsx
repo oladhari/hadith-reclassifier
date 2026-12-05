@@ -23,6 +23,24 @@ function quotePdfHref(bookId: number, fileId: string, page: number) {
   ?? `${referenceFileHref(bookId,fileId)}#page=${page}&view=FitH`;
 }
 
+function findingPages(person: (typeof narrators)[number], evidence: (typeof narrators)[number]["evidence"][number], index: number, title: string) {
+ const finding = evidence.findings[index];
+ const scans = narratorScans(person.slug, `${evidence.book_id}-${evidence.page_id}`, index, finding);
+ if (scans.length) return scans.map(scan => ({
+   pdf: quotePdfHref(scan.book_id, scan.file_id, scan.pdf_page),
+   locator: scan.printed_locator,
+   highlightScope: scan.entry_highlight ? "entry" as const : undefined,
+   scan: {
+     src: scan.image, width: scan.width, height: scan.height, rectangles: scan.rectangles,
+     alt: `${title}، ${scan.printed_locator}، موضع قول ${finding.critic}`,
+   },
+ }));
+ const printed = evidence.printedPage;
+ const file = printed && referenceFile(String(evidence.book_id), printed.file);
+ return printed && file && printed.page >= 1 && printed.page <= file.pages
+   ? [{ pdf: quotePdfHref(evidence.book_id, printed.file, printed.page), locator: evidence.locator }] : [];
+}
+
 type Params={params:Promise<{slug:string}>};
 export async function generateMetadata({params}:Params){const {slug}=await params;return {title:narrators.find(n=>n.slug===slug)?.name||"الترجمة غير موجودة"};}
 export default async function NarratorPage({params}:Params){
@@ -53,20 +71,10 @@ export default async function NarratorPage({params}:Params){
  {critical.map(({e,finding,index})=>{
    const title=referenceBooks.find(book=>book.id===e.book_id)!.title;
    const evidenceHref=narratorEvidenceHref(person,e,index);
-   const scans=narratorScans(slug,`${e.book_id}-${e.page_id}`,index,finding);
-   const printed=e.printedPage;
-   const printedFile=printed&&referenceFile(String(e.book_id),printed.file);
-   const pages=scans.length ? scans.map(scan=>({
-     pdf: quotePdfHref(scan.book_id,scan.file_id,scan.pdf_page), locator: scan.printed_locator,
-     scan: {
-       src: scan.image, width: scan.width, height: scan.height, rectangles: scan.rectangles,
-       alt: `${title}، ${scan.printed_locator}، موضع قول ${finding.critic}`,
-     },
-   })) : printed&&printedFile&&printed.page>=1&&printed.page<=printedFile.pages
-     ? [{pdf:quotePdfHref(e.book_id,printed.file,printed.page),locator:e.locator}] : [];
    return (
      <NarratorQuoteCard key={evidenceHref} critic={finding.critic} title={title} locator={e.locator}
-       quote={finding.quote} pages={pages}>
+       quote={finding.quote} pages={findingPages(person,e,index,title)}
+       previewOpen={!person.caseDocuments?.length&&critical[0]?.e===e&&critical[0]?.index===index}>
        <p><Link className="text-link" href={evidenceHref}>اقرأ سياق الاقتباس في {title} ←</Link></p>
      </NarratorQuoteCard>
    );
@@ -86,10 +94,20 @@ export default async function NarratorPage({params}:Params){
  <section className="article-section"><h2>الأوصاف المفهرسة</h2><p><strong>في التشيع:</strong> <NarratorFindingLinks person={person} affiliation={true}/></p><p><strong>في النقد والتوثيق:</strong> <NarratorFindingLinks person={person} affiliation={false}/></p><p className="small muted">يبقى كل لفظ منسوباً إلى قائله؛ لا يجمع الفهرس الأقوال في درجة رقمية. هوية الراوي في أي إسناد تحتاج مقابلة مستقلة قبل تطبيق الحكم على الطريق.</p></section>
  {person.evidence.map(e=>{const book=referenceBooks.find(b=>b.id===e.book_id)!;return <section className="article-section" key={`${e.book_id}-${e.page_id}`} data-narrator-source={`${e.book_id}/${e.page_id}`}>
  <h2>{book.title} — {e.locator}</h2><dl className="metadata-list"><div><dt>المؤلف</dt><dd>{book.author}</dd></div><div><dt>الطبعة المنقول عنها</dt><dd>{book.edition}</dd></div><div><dt>رقم الترجمة</dt><dd>{e.entry_number}</dd></div></dl>
- {groupedFindings(e).map((f,index)=><div className="narrator-finding" key={index}><h3>{f.critic}</h3><blockquote><p><Link href={narratorEvidenceHref(person,e,e.findings.findIndex(item=>item.quote===f.quote&&item.critic===f.critic))}>{f.quote}</Link></p></blockquote><p><Link className="text-link" href={narratorEvidenceHref(person,e,e.findings.findIndex(item=>item.quote===f.quote&&item.critic===f.critic))}>تحقق من الاقتباس المظلل والصورة المطبوعة ←</Link></p><p className="small muted">الألفاظ المفهرسة: {[...new Set(f.labels)].join(" · ")}</p></div>)}
+ {groupedFindings(e).map(f=>{
+   const index=e.findings.findIndex(item=>item.quote===f.quote&&item.critic===f.critic);
+   const href=narratorEvidenceHref(person,e,index);
+   const featured=critical.some(item=>item.e===e&&item.index===index);
+   return <NarratorQuoteCard key={href} critic={f.critic} title={book.title} locator={e.locator}
+     quote={f.quote} pages={featured?[]:findingPages(person,e,index,book.title)}
+     previewOpen={!hasCriticalSection&&e===person.evidence[0]&&index===0}>
+     <p><Link className="text-link" href={href}>اقرأ سياق الاقتباس وموضعه ←</Link></p>
+     <p className="small muted">الألفاظ المفهرسة: {[...new Set(f.labels)].join(" · ")}</p>
+   </NarratorQuoteCard>;
+ })}
  <p><Link className="text-link" href={`/library/references/${book.id}`}>بطاقة الكتاب وطرق القراءة ←</Link> {!person.caseNotes&&<a className="button button-dark" href={e.url} target="_blank" rel="noopener noreferrer">افتح النص في موضعه بالشاملة ↗</a>}</p>
  {!person.caseNotes&&e.continuation_pages?.map(page=><p key={page.page_id}><a className="text-link" href={page.url} target="_blank" rel="noopener noreferrer">تابع الترجمة في صفحة المصدر التالية ({page.page_id}) ↗</a></p>)}
- <details><summary>سياق الترجمة في الصفحة</summary><p className="source-context">{e.context}</p></details><p className="small muted">النقول مقابلة بالنص الإلكتروني. افتح «تحقق من الاقتباس» لرؤية موضعه المظلل في الصورة المطبوعة؛ وقد تمتد الترجمة إلى صفحات أخرى.</p>
+ <details><summary>سياق الترجمة في الصفحة</summary><p className="source-context">{e.context}</p></details>
  </section>;})}
  {linkedDocuments.length>0&&<section className="article-section" data-narrator-library-evidence={linkedDocuments.length}><h2>الوثائق والصور المرتبطة في مكتبتنا</h2><p>جُمعت الوثائق بحسب الراوي، مع إبقاء تعليقات المصدر في صفحاتها. ربط الوثيقة هنا لا يعني اعتماد كل ما ورد فيها أو مقابلة جميع صورها؛ تظهر ملاحظة المقابلة لكل ملف.</p>{linkedDocuments.map(item=><ProofLink key={item.id} href={item.href!} title={item.title} description={item.note} />)}</section>}
  <Link className="text-link" href="/narrators">العودة إلى جدول الرواة ←</Link></>;

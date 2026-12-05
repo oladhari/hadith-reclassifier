@@ -21,6 +21,7 @@ export type Narrator=Omit<DirectoryNarrator, "evidence"> & {
    locator: string;
    quote: string;
    note: string;
+   category?: string;
    pdf: string;
    source: string;
    image: string;
