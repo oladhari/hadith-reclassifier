@@ -4132,13 +4132,36 @@
     {
       "slug": "abd-al-rahman-ibn-uwaym",
       "name": "عبد الرحمن بن عويم بن ساعدة",
-      "aliases": [],
+      "aliases": [
+        "عبد الرحمن بن عويم الأنصاري"
+      ],
       "categories": [],
       "evidence": [],
       "scholarly_verdict": null,
       "hadith_route_identity_linked": true,
       "caseNotes": [
-        "قال ابن سعد في «الطبقات الكبرى» (5/ 78) «وكان ثقة قليل الحديث». وفي رواية البيهقي أخبره بالخبر رجال من قومه من أصحاب النبي ﷺ، وورد ذكرهم من غير تسمية."
+        "في رواية البيهقي أخبره بالخبر رجال من قومه من أصحاب النبي ﷺ، وورد ذكرهم من غير تسمية."
+      ],
+      "caseDocuments": [
+        {
+          "id": "ibn-sad-uwaym",
+          "category": "reliability",
+          "critic": "ابن سعد",
+          "title": "الطبقات الكبرى",
+          "locator": "ج 5، ص 78، طبعة دار صادر",
+          "quote": "وكان ثقة قليل الحديث",
+          "note": "هذا نص ابن سعد في ترجمة عبد الرحمن بن عويم بن ساعدة. وتبدأ ترجمة أخيه سويد بعده في الصفحة نفسها.",
+          "pdf": "/evidence/narrators/uwaym-tabaqat-p78.pdf",
+          "source": "https://islamdoc.com/BIO-Taba9at-Ibn-Saad-AutreEdition/%d8%a7%d9%84%d8%b7%d8%a8%d9%82%d8%a7%d8%aa%20%d8%a7%d9%84%d9%83%d8%a8%d8%b1%d9%89%20%d9%84%d8%a5%d8%a8%d9%86%20%d8%b3%d8%b9%d8%af%20%e2%80%93%20%d8%af%d8%a7%d8%b1%20%d8%b5%d8%a7%d8%af%d8%b1%20%e2%80%93%20%d8%ac%d9%84%d8%af%2005.pdf#page=78",
+          "image": "/evidence/narrators/uwaym-tabaqat-p78.webp",
+          "width": 1158,
+          "height": 1698,
+          "previewOpen": true,
+          "rectangles": [
+            { "x": 11.7, "y": 62.45, "width": 21.4, "height": 3.1 },
+            { "x": 77.0, "y": 66.05, "width": 9.75, "height": 2.55 }
+          ]
+        }
       ]
     }
   ]

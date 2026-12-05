@@ -14,6 +14,7 @@ async function request(path){return fetch(base+path,{signal:AbortSignal.timeout(
 async function html(path){const r=await request(path);assert.equal(r.status,200,path);return r.text();}
 let checked=0;const images=new Set();const pdfPages=new Set();
 for(const person of [...directory.entries,...adultNursing.entries,...caseNarrators.entries]){
+ assert.ok(person.evidence.some(e=>e.findings.length)||person.caseDocuments?.length,person.slug+' has a source scan');
  for(const e of person.evidence){
   for(const [index,f] of e.findings.entries()){
    const key=`${person.slug}/${e.book_id}-${e.page_id}/${index}`;
