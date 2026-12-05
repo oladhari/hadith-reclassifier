@@ -59,6 +59,7 @@ export default async function LibraryPage({ searchParams }: {
       {Object.entries(sectionNames).map(([key, label]) => <Link className={section === key ? "selected" : ""} aria-current={section === key ? "page" : undefined} key={key} href={`/library?section=${key}`}>
         {label}<span>{ar((key === "all" ? library.length : library.filter(item => librarySection(item, catalogue[String(item.id)]) === key).length) + ((key==="all"||key==="books")?referenceBooks.length-library.filter(item=>seriesMembers.has(item.id)&&librarySection(item,catalogue[String(item.id)])==="books").length:0))}</span>
       </Link>)}
+      <Link href="/library/hadith-books">كتب الحديث ←</Link>
     </nav>
     {(section==="books"||section==="all")&&<nav className="book-theme-nav" aria-label="موضوعات الكتب"><Link className={!theme?"selected":""} href={`/library?section=${section}`}>جميع الموضوعات</Link>{Object.entries(bookThemes).map(([key,label])=><Link key={key} className={theme===key?"selected":""} href={`/library?section=${section}&theme=${key}`}>{label}</Link>)}</nav>}
     {section === "books" && <section className="book-index" aria-labelledby="book-index-title">

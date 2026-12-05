@@ -35,6 +35,7 @@ export default async function CorpusPage({ searchParams }: {
   ] as const;
   return <>
     <PageHeading eyebrow="مكتبة الحديث" title="ابحث عن حديث واقرأ نصّه" description="اكتب كلمات من الحديث أو رقمه، واختر كتابًا إن أردت. يمكنك كذلك كتابة اسم الكتاب مع الرقم، مثل: البخاري 1. تظهر نصوص الروايات مباشرة مع مراجعها." />
+    <p className="related-actions"><Link className="text-link" href="/library/hadith-books">تصفّح فهرس كتب الحديث ←</Link></p>
     <section className="article-section" id="corpus-search"><h2>كلمات من الحديث أو رقمه</h2>
       <form action="/corpus" className="filter-bar corpus-filter">
         <label>نص الحديث أو رقمه<input name="q" defaultValue={q} maxLength={160} placeholder="إنما الأعمال بالنيات، أو 1، أو البخاري 1…" /></label>
