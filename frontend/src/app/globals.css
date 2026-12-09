@@ -2635,6 +2635,11 @@ a, button, summary {
   align-items: center;
 }
 
+.case-reply-actions button:disabled {
+  opacity: 0.65;
+  cursor: default;
+}
+
 .case-citations {
   padding-inline-start: 1.4rem;
   list-style: disc;
