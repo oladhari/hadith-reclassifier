@@ -5,6 +5,7 @@ import { cases } from "@/lib/research";
 import { topics } from "@/lib/topics";
 import { caseStudies } from "@/lib/case-studies";
 import { CasePassages, CaseStudyEvidence } from "@/components/case-study";
+import { CopyCaseReply } from "@/components/copy-case-reply";
 import { StatusNote } from "@/components/research-ui";
 import { ThemedLibrary } from "@/components/themed-library";
 export function generateStaticParams() {
@@ -65,6 +66,7 @@ export default async function CasePage({
             <p>{study.objection}</p>
             <h2>الردّ المختصر</h2>
             <p>{study.finding}</p>
+            <CopyCaseReply reply={study.finding} caseHref={`/cases/${slug}`} />
           </section>
           <CaseStudyEvidence study={study} />
           {study.passages?.length ? (

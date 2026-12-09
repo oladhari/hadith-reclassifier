@@ -2607,6 +2607,34 @@ a, button, summary {
   margin-block: 8px 14px;
 }
 
+.case-argument[id] {
+  scroll-margin-top: 6rem;
+}
+
+.case-argument .case-argument-answer {
+  font-weight: 700;
+}
+
+.case-argument-nav {
+  display: grid;
+  gap: 6px;
+  padding-inline-start: 1.4rem;
+}
+
+.case-reply-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px 16px;
+  flex-wrap: wrap;
+  margin-block-start: 14px;
+}
+
+.case-reply-actions button {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+}
+
 .case-citations {
   padding-inline-start: 1.4rem;
   list-style: disc;

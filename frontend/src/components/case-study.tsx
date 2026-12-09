@@ -122,9 +122,19 @@ export async function CaseStudyEvidence({ study }: { study: Study }) {
   return (
     <section id="archive-matches" className="article-section case-arguments">
       <h2>شرح الحجة وأدلتها</h2>
+      {study.sections.length > 1 && (
+        <nav aria-label="أسئلة القضية">
+          <ul className="case-argument-nav">
+            {study.sections.map(section => (
+              <li key={section.id}><a className="text-link" href={`#${section.id}`}>{section.title}</a></li>
+            ))}
+          </ul>
+        </nav>
+      )}
       {study.sections.map(section => (
-        <section className="case-argument" key={section.title}>
+        <section className="case-argument" id={section.id} key={section.id}>
           <h3>{section.title}</h3>
+          <p className="case-argument-answer">{section.answer}</p>
           {section.paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
           {section.facsimile && (
             <figure className="case-evidence" id={section.facsimile.id}>

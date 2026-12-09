@@ -38,7 +38,9 @@ export type Study = {
   finding: string;
   passages?: Passage[];
   sections: {
+    id: string;
     title: string;
+    answer: string;
     paragraphs: string[];
     evidence?: Evidence[];
     citations?: Citation[];

@@ -85,7 +85,15 @@ for (const [slug, study] of Object.entries(studies)) {
   const html = await page(`/cases/${slug}`, "شرح الحجة وأدلتها");
   assert.ok(html.includes(study.objection), slug);
   assert.ok(html.includes(study.finding), slug);
+  assert.ok(html.includes("نسخ الردّ"), slug);
   assert.ok(html.indexOf(study.finding) < html.indexOf('id="archive-matches"'), slug);
+  const sectionIds = new Set();
+  for (const { id, answer } of study.sections) {
+    assert.ok(id && answer && !sectionIds.has(id), `${slug}: missing or duplicate reply anchor ${id}`);
+    sectionIds.add(id);
+    assert.ok(html.includes(`id="${id}"`) && html.includes(answer), `${slug}: missing reply for ${id}`);
+    if (study.sections.length > 1) assert.ok(html.includes(`href="#${id}"`), `${slug}: missing navigation to ${id}`);
+  }
   assert.doesNotMatch(JSON.stringify(study), /القناة/u, `${slug}: speak in the website's editorial voice`);
   const evidence = study.sections.flatMap(section => section.evidence || []);
   const firstEvidence = new Set(study.sections.map(section => section.evidence?.[0]));
