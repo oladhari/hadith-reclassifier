@@ -8,12 +8,14 @@ import type { EvidenceHighlight } from "@/lib/case-studies";
 export function CaseEvidencePreview({
   title,
   original,
+  initiallyOpen = false,
   pdfPageImage,
   highlights = [],
   children,
 }: {
   title: string;
   original: string;
+  initiallyOpen?: boolean;
   pdfPageImage?: string;
   highlights?: EvidenceHighlight[];
   children: ReactNode;
@@ -22,7 +24,7 @@ export function CaseEvidencePreview({
   const trigger = useRef<HTMLButtonElement>(null);
   const viewport = useRef<HTMLDivElement>(null);
   const firstHighlight = useRef<HTMLSpanElement>(null);
-  const [preview, setPreview] = useState<"image" | "pdf" | null>(null);
+  const [preview, setPreview] = useState<"image" | "pdf" | null>(initiallyOpen ? "image" : null);
   const [inlinePdf, setInlinePdf] = useState(false);
   const hasHighlights = highlights.length > 0;
   const leftEdge = Math.min(100, ...highlights.map(({ left }) => left));
@@ -57,7 +59,7 @@ export function CaseEvidencePreview({
           {preview ? "إغلاق المعاينة" : "عرض الدليل هنا"}
         </button>
         <a className="text-link" href={original} target="_blank" rel="noopener noreferrer">
-          فتح الأصل في تبويب جديد <ArrowUpLeft size={16} aria-hidden="true" />
+          {pdfPageImage ? "فتح ملف PDF" : "فتح الصورة الأصلية"} <ArrowUpLeft size={16} aria-hidden="true" />
         </a>
       </div>
       <div id={panelId} className="case-preview-panel" hidden={!preview}>
@@ -75,7 +77,7 @@ export function CaseEvidencePreview({
             tabIndex={hasHighlights ? 0 : undefined} role={hasHighlights ? "region" : undefined}
             aria-label={hasHighlights ? `صفحة الشاهد: ${title}` : undefined}>
             <div className="case-highlight-page" style={{ "--case-page-width": `${pageWidth}%` } as CSSProperties}>
-              <img src={pdfPageImage || original} alt={title} onLoad={showHighlight} />
+              <img src={pdfPageImage || original} alt={title} loading="lazy" onLoad={showHighlight} />
               {highlights.map(({ left, top, width, height }, index) => (
                 <span key={index} ref={index === 0 ? firstHighlight : undefined}
                   className="case-highlight" aria-hidden="true"

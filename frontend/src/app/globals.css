@@ -2621,7 +2621,8 @@ a, button, summary {
   scroll-margin-top: 5rem;
 }
 
-.case-evidence h4 {
+.case-evidence h4,
+.case-evidence .case-evidence-title {
   margin: 0 0 4px;
   font-size: 1.08rem;
 }
@@ -2731,4 +2732,51 @@ a, button, summary {
   .case-highlight-page {
     width: var(--case-page-width, 100%);
   }
+}
+
+.question-box h2:not(:first-child) {
+  margin-block-start: 20px;
+}
+
+.topic-questions {
+  display: flex;
+  gap: 8px 24px;
+  flex-wrap: wrap;
+  padding-block: 12px;
+  border-block-end: 1px solid #d8dee6;
+}
+
+.page-heading:has(+ .topic-questions) {
+  padding-block: 20px;
+}
+
+.topic-answers {
+  max-width: 860px;
+}
+
+.topic-answers .case-argument {
+  scroll-margin-top: 6rem;
+}
+
+.topic-answers h2 {
+  margin: 0 0 10px;
+  font-size: clamp(1.3rem, 3vw, 2rem);
+}
+
+.topic-answers p {
+  line-height: 1.85;
+}
+
+.topic-answers p strong {
+  margin-inline-end: 0.5em;
+}
+
+.topic-archive {
+  margin-block: 24px;
+}
+
+.topic-archive > summary {
+  cursor: pointer;
+  font-weight: 700;
+  padding-block: 12px;
 }

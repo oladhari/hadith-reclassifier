@@ -4,7 +4,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { topics } from "@/lib/topics";
 import { cases } from "@/lib/research";
-import { CaseCard, PageHeading } from "@/components/research-ui";
+import { caseStudies } from "@/lib/case-studies";
+import { TopicStudyEvidence } from "@/components/case-study";
+import { PageHeading } from "@/components/research-ui";
 import { ArchiveMatches } from "@/components/archive-matches";
 import { ThemedLibrary } from "@/components/themed-library";
 export function generateStaticParams() {
@@ -31,9 +33,7 @@ export default async function TopicPage({
   const { page = "1" } = await searchParams;
   const topic = topics.find((t) => t.slug === slug);
   if (!topic) notFound();
-  const related = topic.cases
-    .map((slug) => cases.find((c) => c.slug === slug)!)
-    .filter(Boolean);
+  const related = topic.cases.flatMap(caseSlug => cases.filter(item => item.slug === caseSlug));
   return (
     <>
       <div className="breadcrumb">
@@ -42,28 +42,39 @@ export default async function TopicPage({
         <span>{topic.title}</span>
       </div>
       <PageHeading
-        eyebrow="القضايا والروايات والأدلة"
         title={topic.title}
         description={topic.description}
       />
-      <div className="section-heading">
-        <h2>الملفات المرتبطة بالمحور</h2>
-
+      <nav className="topic-questions" aria-label="أسئلة المحور">
+        {related.map(item => <a className="text-link" key={item.slug} href={`#reply-${item.slug}`}>
+          {caseStudies[item.slug].topicTitle ?? item.title}
+        </a>)}
+      </nav>
+      <div className="topic-answers">
+        {related.map(item => {
+          const study = caseStudies[item.slug];
+          return (
+            <section className="case-argument" id={`reply-${item.slug}`} key={item.slug}>
+              <h2>{study.topicTitle ?? item.title}</h2>
+              <p><strong>الشبهة</strong> {study.objection}</p>
+              <p><strong>الردّ المختصر</strong> {study.finding}</p>
+              <Link className="text-link" href={`/cases/${item.slug}`}>اقرأ الردّ المفصّل وأدلته ←</Link>
+              <TopicStudyEvidence study={study} caseSlug={item.slug} />
+            </section>
+          );
+        })}
       </div>
-      <div className="case-grid">
-        {related.map((item) => (
-          <CaseCard key={item.slug} item={item} />
-        ))}
-      </div>
-      <ArchiveMatches
-        matches={topic}
-        extraIds={related.flatMap((item) => [...item.posts, ...item.evidence])}
-        page={Number.parseInt(page) || 1}
-        baseURL={`/topics/${slug}`}
-      />
-      <BundleLinks topic={slug} />
-      <ThemedLibrary topic={slug} />
-
+      <details className="topic-archive">
+        <summary>المصادر ومواد الأرشيف المرتبطة بالمحور</summary>
+        <ArchiveMatches
+          matches={topic}
+          extraIds={related.flatMap((item) => [...item.posts, ...item.evidence])}
+          page={Number.parseInt(page) || 1}
+          baseURL={`/topics/${slug}`}
+        />
+        <BundleLinks topic={slug} />
+        <ThemedLibrary topic={slug} />
+      </details>
     </>
   );
 }

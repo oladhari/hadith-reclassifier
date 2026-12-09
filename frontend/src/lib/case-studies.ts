@@ -10,6 +10,7 @@ type Evidence = {
   explanation: string;
   page?: number;
   highlights?: EvidenceHighlight[];
+  featured?: boolean;
 };
 type ChainNarrator = {
   slug?: string;
@@ -32,6 +33,8 @@ export type Passage = {
   };
 };
 export type Study = {
+  topicTitle?: string;
+  objection: string;
   finding: string;
   passages?: Passage[];
   sections: {
@@ -54,6 +57,10 @@ export type Study = {
 };
 
 export const caseStudies: Record<string, Study> = studies;
+
+export function featuredEvidence(study: Study): Evidence[] {
+  return study.sections.flatMap(section => section.evidence?.filter(item => item.featured) ?? []);
+}
 
 export function reviewedCasePassages(collection: string, number: string) {
   const matches = Object.values(caseStudies).flatMap(study => study.passages ?? []).filter(passage =>

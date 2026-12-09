@@ -38,8 +38,8 @@ export default async function CasePage({
         <aside className="case-sidebar">
           <span className="eyebrow">في هذا الملف</span>
           <a href="#question">موضع النزاع</a>
-          {study.passages?.length ? <a href="#texts">النص والتخريج</a> : null}
           <a href="#archive-matches">الأدلة وشرحها</a>
+          {study.passages?.length ? <a href="#texts">النص والتخريج</a> : null}
           <a href="#review">استكمال البحث</a>
         </aside>
         <article className="case-body">
@@ -61,16 +61,18 @@ export default async function CasePage({
             <p>{item.subtitle}</p>
           </div>
           <section className="question-box" id="question">
-            <h2>موضع النزاع</h2>
+            <h2>الشبهة</h2>
+            <p>{study.objection}</p>
+            <h2>الردّ المختصر</h2>
             <p>{study.finding}</p>
           </section>
+          <CaseStudyEvidence study={study} />
           {study.passages?.length ? (
             <section id="texts" className="article-section">
               <h2>النص والتخريج</h2>
               <CasePassages study={study} />
             </section>
           ) : null}
-          <CaseStudyEvidence study={study} />
           <section id="review" className="article-section">
             <h2>استكمال البحث</h2>
             <StatusNote>{item.note}</StatusNote>

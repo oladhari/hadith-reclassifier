@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { evidenceAnchor, type Passage, type Study } from "@/lib/case-studies";
+import { evidenceAnchor, featuredEvidence, type Passage, type Study } from "@/lib/case-studies";
 import { getArchive } from "@/lib/archive";
 import { proofHref } from "@/lib/evidence-links";
 import { hadithHref } from "@/lib/hadith-query";
@@ -65,14 +65,60 @@ export function CasePassages({ study }: { study: Study }) {
   ));
 }
 
-export async function CaseStudyEvidence({ study }: { study: Study }) {
-  const ids = [...new Set(study.sections.flatMap(section => section.evidence?.map(item => item.id) ?? []))];
+type CaseEvidenceItem = NonNullable<Study["sections"][number]["evidence"]>[number];
+
+async function resolveCaseEvidence(ids: number[]) {
   const [archive, proofLinks] = await Promise.all([
     getArchive(),
-    Promise.all(ids.map(async id => [id, await proofHref(id)] as const)),
+    Promise.all([...new Set(ids)].map(async id => [id, await proofHref(id)] as const)),
   ]);
-  const links = new Map(proofLinks);
-  const media = new Map(archive.map(item => [item.id, item]));
+  return {
+    links: new Map(proofLinks),
+    media: new Map(archive.map(item => [item.id, item])),
+  };
+}
+
+function CaseEvidenceCard({ anchor, evidence, resolved, initiallyOpen, headingLevel = "h4" }: {
+  anchor: string;
+  evidence: CaseEvidenceItem;
+  resolved: Awaited<ReturnType<typeof resolveCaseEvidence>>;
+  initiallyOpen: boolean;
+  headingLevel?: "h3" | "h4";
+}) {
+  const { id, page = 1 } = evidence;
+  const href = resolved.links.get(id);
+  const target = href?.startsWith("/sources/") ? `${href}#media-source-${id}` : href;
+  const kind = resolved.media.get(id)?.kind;
+  const original = `/api/media/${id}${kind === "pdf" ? `#page=${page}` : ""}`;
+  const Heading = headingLevel;
+  return (
+    <div id={anchor} className="case-evidence">
+      <Heading className="case-evidence-title">{evidence.title}</Heading>
+      <p>{evidence.explanation}</p>
+      {target && (kind === "pdf" || kind === "image") ? (
+        <CaseEvidencePreview title={evidence.title} original={original} highlights={evidence.highlights}
+          initiallyOpen={initiallyOpen}
+          pdfPageImage={kind === "pdf" ? `/evidence/cases/${id}-${page}.webp` : undefined}>
+          <ProofLink href={target} title="بيانات المرجع وصفحاته" action="عرض المرجع" newTab />
+        </CaseEvidencePreview>
+      ) : target && <ProofLink href={target} title="بيانات المرجع وصفحاته" action="عرض المرجع" newTab />}
+    </div>
+  );
+}
+
+export async function TopicStudyEvidence({ study, caseSlug }: { study: Study; caseSlug: string }) {
+  const evidence = featuredEvidence(study);
+  if (!evidence.length) return null;
+  const resolved = await resolveCaseEvidence(evidence.map(item => item.id));
+  return evidence.map((item, index) => {
+    const anchor = `${caseSlug}-${evidenceAnchor(study, item)}`;
+    return <CaseEvidenceCard key={anchor} anchor={anchor} evidence={item}
+      resolved={resolved} initiallyOpen={index === 0} headingLevel="h3" />;
+  });
+}
+
+export async function CaseStudyEvidence({ study }: { study: Study }) {
+  const resolved = await resolveCaseEvidence(study.sections.flatMap(section => section.evidence?.map(item => item.id) ?? []));
   return (
     <section id="archive-matches" className="article-section case-arguments">
       <h2>شرح الحجة وأدلتها</h2>
@@ -107,25 +153,10 @@ export async function CaseStudyEvidence({ study }: { study: Study }) {
               <ProofLink href={section.facsimile.pdf} title="الصفحة المصوّرة بصيغة PDF" action="فتح ملف PDF" newTab />
             </figure>
           )}
-          {section.evidence?.map(evidence => {
-            const href = links.get(evidence.id);
-            const target = href?.startsWith("/sources/") ? `${href}#media-source-${evidence.id}` : href;
-            const kind = media.get(evidence.id)?.kind;
-            const page = evidence.page ?? 1;
-            const original = `/api/media/${evidence.id}${kind === "pdf" ? `#page=${page}` : ""}`;
+          {section.evidence?.map((evidence, index) => {
             const anchor = evidenceAnchor(study, evidence);
-            return (
-              <div key={anchor} id={anchor} className="case-evidence">
-                <h4>{evidence.title}</h4>
-                <p>{evidence.explanation}</p>
-                {target && (kind === "pdf" || kind === "image") ? (
-                  <CaseEvidencePreview title={evidence.title} original={original} highlights={evidence.highlights}
-                    pdfPageImage={kind === "pdf" ? `/evidence/cases/${evidence.id}-${page}.webp` : undefined}>
-                    <ProofLink href={target} title="بيانات المرجع وصفحاته" action="عرض المرجع" newTab />
-                  </CaseEvidencePreview>
-                ) : target && <ProofLink href={target} title="بيانات المرجع وصفحاته" action="عرض المرجع" newTab />}
-              </div>
-            );
+            return <CaseEvidenceCard key={anchor} anchor={anchor} evidence={evidence}
+              resolved={resolved} initiallyOpen={index === 0} />;
           })}
           {section.citations?.length && <ul className="case-citations">{section.citations.map(citation => (
             <li key={citation.url}><a className="text-link" href={citation.url}>{citation.label} ←</a></li>

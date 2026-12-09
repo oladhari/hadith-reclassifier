@@ -56,6 +56,11 @@ for (const slug of Object.keys(themes.cases))
 const overview = await page("/topics", "المحاور الرئيسية");
 assert.ok(!overview.includes("كيف استخرجنا"));
 const topicPage = await page("/topics/camel", "الأدلة وصفحات الكتب");
+for (const slug of ["camel", "hawab", "ammar", "allegiance"])
+  assert.ok(topicPage.includes(`id="reply-${slug}"`), `Missing response on the Camel topic: ${slug}`);
+assert.ok(topicPage.indexOf('id="reply-camel"') < topicPage.indexOf('id="archive-matches"'));
+for (const original of ["/api/media/1000774", "/api/media/737#page=3", "/api/media/2069#page=3"])
+  assert.ok(topicPage.includes(`href="${original}"`), `Missing primary evidence on the Camel topic: ${original}`);
 assert.ok(topicPage.includes("/api/media/220"));
 assert.ok(topicPage.includes("/api/media/25"));
 assert.ok(!topicPage.includes("/api/media/1316"), "Unrelated shirt evidence must not leak into camel topic");
@@ -78,13 +83,17 @@ assert.deepEqual(Object.keys(studies).sort(), Object.keys(themes.cases).sort());
 assert.deepEqual(Object.keys(studies).sort(), seed.cases.map(item => item.slug).sort());
 for (const [slug, study] of Object.entries(studies)) {
   const html = await page(`/cases/${slug}`, "شرح الحجة وأدلتها");
+  assert.ok(html.includes(study.objection), slug);
   assert.ok(html.includes(study.finding), slug);
+  assert.ok(html.indexOf(study.finding) < html.indexOf('id="archive-matches"'), slug);
   assert.doesNotMatch(JSON.stringify(study), /القناة/u, `${slug}: speak in the website's editorial voice`);
   const evidence = study.sections.flatMap(section => section.evidence || []);
+  const firstEvidence = new Set(study.sections.map(section => section.evidence?.[0]));
   const ids = new Set(evidence.map(item => item.id));
   const visited = new Set();
   for (const id of selected.cases[slug] || []) assert.ok(ids.has(id), `${slug}: missing existing evidence ${id}`);
-  for (const { id, page: pdfPage = 1, highlights } of evidence) {
+  for (const item of evidence) {
+    const { id, page: pdfPage = 1, highlights } = item;
     const target = catalogue[id]?.visible ? `/library/${catalogue[id].canonical_id}` : `/sources/${id}#media-source-${id}`;
     assert.ok(html.includes(`href="${target}"`), `${slug}: missing evidence link ${target}`);
     const kind = archiveIndex.get(id)?.kind;
@@ -102,13 +111,13 @@ for (const [slug, study] of Object.entries(studies)) {
       const start = html.indexOf(locator);
       assert.ok(start >= 0 && html.indexOf(locator, start + locator.length) < 0, `${slug}: expected one ${anchor}`);
       const card = html.slice(start, html.indexOf('class="case-preview-panel"', start));
-      assert.match(card, /aria-expanded="false"/, `${slug}: evidence ${id} should start collapsed`);
+      assert.ok(card.includes(`aria-expanded="${firstEvidence.has(item)}"`), `${slug}: wrong initial state for evidence ${id}`);
       assert.ok(card.includes(`href="${original}" target="_blank"`), `${slug}: missing original in new tab ${id}`);
       if (kind === "pdf") await readFile(new URL(`../public/evidence/cases/${id}-${pdfPage}.webp`, import.meta.url));
     }
   }
   for (const passage of study.passages || []) {
-    assert.ok(html.indexOf(passage.chain) < html.indexOf('id="archive-matches"'), slug);
+    assert.ok(html.indexOf('id="archive-matches"') < html.indexOf('id="texts"'), slug);
     if (passage.corpus) assert.ok(html.includes(`href="/corpus/${passage.corpus.collection}/${passage.corpus.number}"`));
   }
 }
